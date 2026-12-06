@@ -1,0 +1,549 @@
+{
+  "lastUpdated": "2026-12-06",
+  "platforms": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "logoFile": "netflix.svg",
+      "logoBg": "#140608",
+      "category": "Cine y Series",
+      "accentColor": "#E50914",
+      "glowColor": "rgba(229, 9, 20, 0.35)",
+      "badge": "Más Vendida",
+      "quality": "4K Ultra HD",
+      "screenInfo": "1 Pantalla",
+      "highlight": "El catálogo más grande de series originales, realities, documentales F1 y estrenos mundiales.",
+      "famousTitles": [
+        "Stranger Things",
+        "El Juego del Calamar",
+        "Merlina",
+        "One Piece",
+        "La Casa de Papel"
+      ],
+      "perks": [
+        "Plan Ahorro o Plan Confort disponibles",
+        "Compatible Smart TV, Celular y PC",
+        "Entrega rápida por WhatsApp"
+      ],
+      "plans": [
+        {
+          "id": "ahorro-1m",
+          "label": "Plan Ahorro · 1 Mes",
+          "shortLabel": "Ahorro",
+          "price": 19000,
+          "note": "Plan Ahorro: opción económica para 1 dispositivo fijo; puede requerir código de verificación ocasional."
+        },
+        {
+          "id": "confort-1m",
+          "label": "Plan Confort · 1 Mes",
+          "shortLabel": "Confort",
+          "price": 22000,
+          "note": "Plan Confort: mayor estabilidad sin interrupciones de hogar, ideal para TV o cambiar de dispositivo."
+        }
+      ]
+    },
+    {
+      "id": "disney",
+      "name": "Disney+",
+      "logoFile": "disney.png",
+      "logoBg": "#061826",
+      "category": "Cine y Series",
+      "accentColor": "#06B6D4",
+      "glowColor": "rgba(6, 182, 212, 0.35)",
+      "badge": "Incluye ESPN",
+      "quality": "4K HDR10",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Todo Disney, Pixar, Marvel, Star Wars, Star+ (FX/Hulu) y deportes en vivo por ESPN.",
+      "famousTitles": [
+        "The Mandalorian",
+        "Daredevil: Born Again",
+        "The Bear",
+        "Intensamente 2",
+        "Fútbol & NBA ESPN"
+      ],
+      "perks": [
+        "Deportes en vivo ESPN",
+        "Calidad 4K IMAX Enhanced",
+        "Modo infantil seguro"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 17000 }
+      ]
+    },
+    {
+      "id": "max",
+      "name": "MAX (HBO)",
+      "logoFile": "max.svg",
+      "logoBg": "#081433",
+      "category": "Cine y Series",
+      "accentColor": "#3B82F6",
+      "glowColor": "rgba(59, 130, 246, 0.35)",
+      "badge": "Estrenos & Fútbol",
+      "quality": "4K Dolby Vision",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Las producciones más premiadas de HBO, universo DC, Warner Bros y UEFA Champions League.",
+      "famousTitles": [
+        "The Last of Us",
+        "House of the Dragon",
+        "El Pingüino",
+        "Dune: La Profecía",
+        "Champions League"
+      ],
+      "perks": [
+        "Audio Dolby Atmos",
+        "Estrenos recién salidos de cine",
+        "Perfil personal"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 10000 }
+      ]
+    },
+    {
+      "id": "prime",
+      "name": "Prime Video",
+      "logoFile": "prime.png",
+      "logoBg": "#071824",
+      "category": "Cine y Series",
+      "accentColor": "#00A8E1",
+      "glowColor": "rgba(0, 168, 225, 0.35)",
+      "badge": "Mejor Precio",
+      "quality": "4K HDR",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Acción sin filtros, ciencia ficción de alto presupuesto, comedias y cine de estreno.",
+      "famousTitles": [
+        "The Boys",
+        "Fallout",
+        "Invincible",
+        "Los Anillos de Poder",
+        "Reacher"
+      ],
+      "perks": [
+        "X-Ray datos de escenas",
+        "Sin cortes comerciales",
+        "Entrega en minutos"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 10000 }
+      ]
+    },
+    {
+      "id": "universal",
+      "name": "Universal+",
+      "logoFile": "universal.png",
+      "logoBg": "#061524",
+      "category": "Cine y Series",
+      "accentColor": "#0EA5E9",
+      "glowColor": "rgba(14, 165, 233, 0.35)",
+      "badge": "Canales & Series",
+      "quality": "Full HD / 4K",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Todas las sagas de acción, realities y dramas policiacos de Universal TV, Studio Universal y SYFY.",
+      "famousTitles": [
+        "Chicago Fire / PD / Med",
+        "La Ley y el Orden",
+        "Dr. House",
+        "Rápidos y Furiosos",
+        "The Office"
+      ],
+      "perks": [
+        "Canales en vivo y On Demand",
+        "Series médicas y de acción",
+        "Doblaje latino completo"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 10000 }
+      ]
+    },
+    {
+      "id": "paramount",
+      "name": "Paramount+",
+      "logoFile": "paramount.svg",
+      "logoBg": "#071436",
+      "category": "Cine y Series",
+      "accentColor": "#2563EB",
+      "glowColor": "rgba(37, 99, 235, 0.35)",
+      "badge": "Fútbol & Acción",
+      "quality": "4K / HD",
+      "screenInfo": "1 Pantalla",
+      "highlight": "El hogar de Yellowstone, Halo, Misión Imposible, Nickelodeon y Premier League / Libertadores.",
+      "famousTitles": [
+        "Yellowstone",
+        "Tulsa King",
+        "Halo",
+        "South Park",
+        "Misión Imposible"
+      ],
+      "perks": [
+        "Catálogo Nickelodeon y MTV",
+        "Estrenos Paramount Pictures",
+        "Deportes en vivo incluidos"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 10000 }
+      ]
+    },
+    {
+      "id": "appletv",
+      "name": "Apple TV+",
+      "logoFile": "appletv.svg",
+      "logoBg": "#140D26",
+      "category": "Cine y Series",
+      "accentColor": "#A855F7",
+      "glowColor": "rgba(168, 85, 247, 0.35)",
+      "badge": "Calidad Cine",
+      "quality": "4K Dolby Vision",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Ciencia ficción de culto, thrillers premium y producciones originales con estética cinematográfica.",
+      "famousTitles": [
+        "Severance (Separación)",
+        "Silo",
+        "Ted Lasso",
+        "F1: La Película",
+        "Monarch"
+      ],
+      "perks": [
+        "Bitrate 4K superior",
+        "Audio espacial Dolby Atmos",
+        "Compatible con Smart TV y Web"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 10000 }
+      ]
+    },
+    {
+      "id": "vix",
+      "name": "ViX Premium",
+      "logoFile": "vix.png",
+      "logoBg": "#1E0E05",
+      "category": "Cine y Series",
+      "accentColor": "#F97316",
+      "glowColor": "rgba(249, 115, 22, 0.35)",
+      "badge": "Español & Liga MX",
+      "quality": "Full HD",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Novelas, cine latino, series originales en español, TUDN y partidos exclusivos en vivo.",
+      "famousTitles": [
+        "El Gallo de Oro",
+        "La Rosa de Guadalupe",
+        "Liga MX en Vivo",
+        "Cine Latino",
+        "TUDN Deportes"
+      ],
+      "perks": [
+        "Contenido 100% en español",
+        "Sin anuncios en plan Premium",
+        "Canales en vivo"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 10000 }
+      ]
+    },
+    {
+      "id": "plex",
+      "name": "Plex Premium",
+      "logoFile": "plex.svg",
+      "logoBg": "#1B1605",
+      "category": "Cine y Series",
+      "accentColor": "#EAB308",
+      "glowColor": "rgba(234, 179, 8, 0.35)",
+      "badge": "Catálogo Extenso",
+      "quality": "4K / Full HD",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Biblioteca privada masiva de películas, estrenos de cartelera y series de múltiples estudios.",
+      "famousTitles": [
+        "Estrenos de Cartelera",
+        "Clásicos del Cine",
+        "Series Multi-Plataforma",
+        "Colecciones 4K"
+      ],
+      "perks": [
+        "Miles de títulos reunidos",
+        "App disponible en Smart TV",
+        "Subtítulos y audio latino"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 10000 }
+      ]
+    },
+    {
+      "id": "crunchyroll",
+      "name": "Crunchyroll",
+      "logoFile": "crunchyroll.svg",
+      "logoBg": "#1F0E04",
+      "category": "Anime",
+      "accentColor": "#F47521",
+      "glowColor": "rgba(244, 117, 33, 0.35)",
+      "badge": "Mega Fan",
+      "quality": "Full HD 1080p",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Simulcast directo desde Japón una hora después de su emisión y doblaje latino.",
+      "famousTitles": [
+        "Solo Leveling",
+        "Demon Slayer",
+        "Jujutsu Kaisen",
+        "One Piece",
+        "Chainsaw Man"
+      ],
+      "perks": [
+        "Sin anuncios",
+        "Subtítulos y doblaje latino",
+        "Capítulos el mismo día de estreno"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 10000 }
+      ]
+    },
+    {
+      "id": "winsports",
+      "name": "Win Sports+",
+      "logoFile": "winsports.png",
+      "logoBg": "#210715",
+      "category": "Deportes y TV",
+      "accentColor": "#EC4899",
+      "glowColor": "rgba(236, 72, 153, 0.35)",
+      "badge": "Fútbol Colombiano",
+      "quality": "Full HD en Vivo",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Todos los partidos del fútbol profesional colombiano, Liga BetPlay, Copa y programas deportivos.",
+      "famousTitles": [
+        "Liga BetPlay Dimayor",
+        "Copa Colombia",
+        "Torneo BetPlay",
+        "Saque Largo",
+        "Win+ Noticias"
+      ],
+      "perks": [
+        "Transmisión en vivo sin cortes",
+        "Señal oficial HD",
+        "Celular, PC y Smart TV"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 25000 }
+      ]
+    },
+    {
+      "id": "directvgo",
+      "name": "DirecTV GO (DGO)",
+      "logoFile": "directvgo.png",
+      "logoBg": "#061529",
+      "category": "Deportes y TV",
+      "accentColor": "#0284C7",
+      "glowColor": "rgba(2, 132, 199, 0.35)",
+      "badge": "TV en Vivo + Deportes",
+      "quality": "Full HD en Vivo",
+      "screenInfo": "1 Pantalla",
+      "highlight": "Decenas de canales de TV en vivo, DSports, noticias, cine y fútbol internacional sin decodificador.",
+      "famousTitles": [
+        "DSports en Vivo",
+        "Canales Nacionales",
+        "ESPN / Fox Sports",
+        "Cine & Noticias 24/7"
+      ],
+      "perks": [
+        "TV en vivo por internet",
+        "Contenido On Demand",
+        "Compatible con TV Box y Smart TV"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 20000 }
+      ]
+    },
+    {
+      "id": "iptv",
+      "name": "IPTV Premium",
+      "logoFile": null,
+      "logoBg": "#061D1A",
+      "category": "Deportes y TV",
+      "accentColor": "#14B8A6",
+      "glowColor": "rgba(20, 184, 166, 0.35)",
+      "badge": "+Canales & VOD",
+      "quality": "HD / FHD",
+      "screenInfo": "1 Dispositivo",
+      "highlight": "Canales internacionales, deportes del mundo, TV nacional, películas y series en un solo lugar.",
+      "famousTitles": [
+        "Fútbol Mundial en Vivo",
+        "Canales Latinos y USA",
+        "PPV Eventos Especiales",
+        "Catálogo VOD"
+      ],
+      "perks": [
+        "Miles de canales en vivo",
+        "Guía de instalación incluida",
+        "Estable para Smart TV y Android"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes · 1 Pantalla", "shortLabel": "1 Mes", "price": 10000 }
+      ]
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify Premium",
+      "logoFile": "spotify.svg",
+      "logoBg": "#051B0E",
+      "category": "Música y Video",
+      "accentColor": "#1DB954",
+      "glowColor": "rgba(29, 185, 84, 0.35)",
+      "badge": "Audio HD",
+      "quality": "320 kbps / Sin Ads",
+      "screenInfo": "1 Cuenta",
+      "highlight": "Tu música favorita sin anuncios, saltos ilimitados, letras sincronizadas y modo sin conexión.",
+      "famousTitles": [
+        "Playlists Virales Top 50",
+        "Podcasts Exclusivos",
+        "Modo Offline",
+        "AI DJ Personalizado"
+      ],
+      "perks": [
+        "Cero interrupciones",
+        "Descargas ilimitadas",
+        "Plan de 1 Mes o 3 Meses con ahorro"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes", "shortLabel": "1 Mes", "price": 15000 },
+        { "id": "3m", "label": "3 Meses (Ahorro)", "shortLabel": "3 Meses", "price": 35000, "savingsBadge": "-22%" }
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube Premium",
+      "logoFile": "youtube.svg",
+      "logoBg": "#21060C",
+      "category": "Música y Video",
+      "accentColor": "#FF2D55",
+      "glowColor": "rgba(255, 45, 85, 0.35)",
+      "badge": "2 en 1 + YT Music",
+      "quality": "4K Bitrate Alto",
+      "screenInfo": "1 Cuenta",
+      "highlight": "Elimina el 100% de anuncios en TV y móvil, reproduce con pantalla apagada e incluye YT Music.",
+      "famousTitles": [
+        "Cero Anuncios en Smart TV",
+        "YouTube Music Incluido",
+        "Reproducción 2do Plano",
+        "Descargas Offline"
+      ],
+      "perks": [
+        "Funciona en Smart TV, iOS y Android",
+        "Incluye YouTube Music",
+        "Plan de 1 Mes o 3 Meses con ahorro"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes", "shortLabel": "1 Mes", "price": 15000 },
+        { "id": "3m", "label": "3 Meses (Ahorro)", "shortLabel": "3 Meses", "price": 35000, "savingsBadge": "-22%" }
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva Pro",
+      "logoFile": "canva.png",
+      "logoBg": "#140A26",
+      "category": "Software y VPN",
+      "accentColor": "#8B5CF6",
+      "glowColor": "rgba(139, 92, 246, 0.35)",
+      "badge": "Diseño + IA",
+      "quality": "Herramientas Pro",
+      "screenInfo": "1 Cuenta",
+      "highlight": "Plantillas premium ilimitadas, quitafondos en 1 clic, Estudio Mágico con IA y kit de marca.",
+      "famousTitles": [
+        "Estudio Mágico IA",
+        "Quitar Fondos Pro",
+        "Plantillas Redes & Reels",
+        "Fuentes y Fotos Premium"
+      ],
+      "perks": [
+        "Activación en tu correo o acceso directo",
+        "Exportación sin marca de agua",
+        "Opción 1 Mes o 6 Meses"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes", "shortLabel": "1 Mes", "price": 10000 },
+        { "id": "6m", "label": "6 Meses (Oferta)", "shortLabel": "6 Meses", "price": 30000, "savingsBadge": "-50%" }
+      ]
+    },
+    {
+      "id": "office365",
+      "name": "Office 365",
+      "logoFile": "office365.png",
+      "logoBg": "#210C05",
+      "category": "Software y VPN",
+      "accentColor": "#EA580C",
+      "glowColor": "rgba(234, 88, 12, 0.35)",
+      "badge": "Plan Anual",
+      "quality": "Licencia 1 Año",
+      "screenInfo": "Multi-dispositivo",
+      "highlight": "Word, Excel, PowerPoint, Outlook y almacenamiento en la nube OneDrive durante todo un año.",
+      "famousTitles": [
+        "Excel & Word Completos",
+        "PowerPoint + Diseñador",
+        "OneDrive Nube",
+        "Windows, Mac y Móvil"
+      ],
+      "perks": [
+        "12 meses completos de acceso",
+        "Actualizaciones oficiales",
+        "Ideal para estudio y trabajo"
+      ],
+      "plans": [
+        { "id": "1y", "label": "1 Año Completo", "shortLabel": "1 Año", "price": 25000 }
+      ]
+    },
+    {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "logoFile": "expressvpn.svg",
+      "logoBg": "#210709",
+      "category": "Software y VPN",
+      "accentColor": "#EF4444",
+      "glowColor": "rgba(239, 68, 68, 0.35)",
+      "badge": "Privacidad & Catálogos",
+      "quality": "Alta Velocidad",
+      "screenInfo": "1 Dispositivo",
+      "highlight": "Navega cifrado, protege tu red Wi-Fi y desbloquea catálogos de streaming de otros países.",
+      "famousTitles": [
+        "Servidores en +100 Países",
+        "Desbloqueo de Catálogos",
+        "Cifrado Militar",
+        "Baja Latencia"
+      ],
+      "perks": [
+        "Compatible con PC, Móvil y TV",
+        "Conexión rápida para 4K",
+        "Privacidad total"
+      ],
+      "plans": [
+        { "id": "1m", "label": "1 Mes", "shortLabel": "1 Mes", "price": 12000 }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "id": "combo-cine-total",
+      "name": "Combo Cine Total",
+      "description": "Netflix (Ahorro) + MAX (HBO) · 1 Mes",
+      "platformIds": ["netflix", "max"],
+      "accentColor": "#EC4899",
+      "price1m": 26000,
+      "regularPrice1m": 29000,
+      "tag": "Ahorras $3.000 COP"
+    },
+    {
+      "id": "combo-maraton",
+      "name": "Combo Maratón 3X",
+      "description": "Disney+ + Prime Video + MAX (HBO) · 1 Mes",
+      "platformIds": ["disney", "prime", "max"],
+      "accentColor": "#06B6D4",
+      "price1m": 33000,
+      "regularPrice1m": 37000,
+      "tag": "Ahorras $4.000 COP"
+    },
+    {
+      "id": "combo-otaku-beats",
+      "name": "Combo Otaku & Beats",
+      "description": "Crunchyroll + Spotify Premium · 1 Mes",
+      "platformIds": ["crunchyroll", "spotify"],
+      "accentColor": "#F47521",
+      "price1m": 22000,
+      "regularPrice1m": 25000,
+      "tag": "Ahorras $3.000 COP"
+    }
+  ]
+}

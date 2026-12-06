@@ -1,0 +1,23 @@
+{
+  "brandName": "Marketplace SOLTECH",
+  "shortBrand": "SOLTECH",
+  "tagline": "Streaming Premium · Estrenos & Entrega Inmediata",
+  "whatsappNumber": "573012878516",
+  "currency": "COP",
+  "locale": "es-CO",
+  "supportSchedule": "Todos los días · 8:00 AM – 11:00 PM",
+  "deliveryTime": "5 a 15 minutos",
+  "paymentMethods": [
+    "Nequi",
+    "Bancolombia",
+    "Daviplata",
+    "Bre-B / Llave",
+    "Binance Pay (USDT)"
+  ],
+  "tickerNotices": [
+    "Entrega inmediata garantizada",
+    "Plataformas desde $10.000 COP",
+    "Tendencias actualizadas vía API TMDB",
+    "Cierra tu compra directo por WhatsApp"
+  ]
+}
