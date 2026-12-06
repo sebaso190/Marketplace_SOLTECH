@@ -32,33 +32,10 @@ export default function PlatformCard({ platform, onAddToCart }) {
 
       {/* Top content */}
       <div className="flex flex-col">
-        {/* Header: Logo + Name + Badge */}
-        <div className="flex items-start justify-between gap-2.5">
-          <div className="flex items-center gap-3 min-w-0">
-            <PlatformMark
-              platformId={platform.id}
-              platformName={platform.name}
-              logoFile={platform.logoFile}
-              accentColor={platform.accentColor}
-              className="w-12 h-12"
-            />
-            <div className="min-w-0">
-              <h3 className="font-display text-base sm:text-lg font-bold text-white leading-tight truncate">
-                {platform.name}
-              </h3>
-              <div className="mt-1 flex flex-wrap items-center gap-1 text-[11px] text-slate-400">
-                <span className="inline-flex items-center gap-1">
-                  <Monitor className="h-3 w-3 text-cyan-400 shrink-0" />
-                  {platform.screenInfo}
-                </span>
-                <span>·</span>
-                <span className="font-mono-num text-slate-300">{platform.quality}</span>
-              </div>
-            </div>
-          </div>
-
+        {/* Top meta row: uniform height across all cards */}
+        <div className="flex items-center justify-between gap-2 mb-3.5">
           <span
-            className="shrink-0 rounded-full px-2 py-0.5 font-mono-num text-[9px] font-bold uppercase tracking-wider text-white text-center"
+            className="truncate rounded-full px-2.5 py-0.5 font-mono-num text-[10px] font-bold uppercase tracking-wider text-white"
             style={{
               backgroundColor: `${platform.accentColor}28`,
               border: `1px solid ${platform.accentColor}66`,
@@ -66,16 +43,39 @@ export default function PlatformCard({ platform, onAddToCart }) {
           >
             {platform.badge}
           </span>
+          <span className="shrink-0 font-mono-num text-[10px] font-medium text-slate-400">
+            {platform.quality}
+          </span>
         </div>
 
-        {/* Highlight summary */}
-        <p className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
+        {/* Logo + Full Platform Name (aligned uniformly in every card) */}
+        <div className="flex items-center gap-3 min-h-[52px]">
+          <PlatformMark
+            platformId={platform.id}
+            platformName={platform.name}
+            logoFile={platform.logoFile}
+            accentColor={platform.accentColor}
+            className="w-12 h-12"
+          />
+          <div className="min-w-0 flex-1">
+            <h3 className="font-display text-base font-bold text-white leading-snug">
+              {platform.name}
+            </h3>
+            <p className="mt-0.5 inline-flex items-center gap-1 text-[11px] text-slate-400">
+              <Monitor className="h-3 w-3 text-cyan-400 shrink-0" />
+              <span>{platform.screenInfo}</span>
+            </p>
+          </div>
+        </div>
+
+        {/* Highlight summary with uniform min-height for row alignment */}
+        <p className="mt-4 min-h-[60px] text-xs text-slate-300 leading-relaxed line-clamp-3">
           {platform.highlight}
         </p>
 
         {/* Famous series / key features */}
-        <div className="mt-4 rounded-2xl border border-white/10 bg-slate-950/60 p-3">
-          <div className="mb-2 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-cyan-300">
+        <div className="mt-3 rounded-2xl border border-white/10 bg-slate-950/60 p-3 min-h-[112px]">
+          <div className="mb-2 flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-cyan-300">
             <Tv className="h-3.5 w-3.5 shrink-0" />
             Series y lo más destacado
           </div>
@@ -102,7 +102,7 @@ export default function PlatformCard({ platform, onAddToCart }) {
         </ul>
       </div>
 
-      {/* Symmetrical bottom block: Plan selector + Optional plan note + Price + Full-width CTA */}
+      {/* Symmetrical bottom block */}
       <div className="mt-5 border-t border-white/10 pt-4 space-y-3">
         {plans.length > 1 ? (
           <div
@@ -138,7 +138,6 @@ export default function PlatformCard({ platform, onAddToCart }) {
           </div>
         )}
 
-        {/* Plan difference note (e.g., Netflix Ahorro vs Confort) */}
         {activePlan?.note && (
           <div className="flex items-start gap-2 rounded-xl border border-cyan-400/20 bg-cyan-500/[0.06] px-3 py-2 text-[11px] leading-snug text-slate-300">
             <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-cyan-300" />
@@ -146,13 +145,12 @@ export default function PlatformCard({ platform, onAddToCart }) {
           </div>
         )}
 
-        {/* Symmetrical Price + Full-width Button */}
         <div className="flex items-center justify-between gap-2 px-0.5">
-          <span className="text-[11px] font-medium uppercase tracking-wider text-slate-400">
+          <span className="text-[11px] font-medium uppercase tracking-wider text-slate-400 truncate">
             {activePlan?.label}
           </span>
           <div className="flex items-baseline gap-1 shrink-0">
-            <span className="font-mono-num text-xl sm:text-2xl font-bold text-white">
+            <span className="font-mono-num text-xl font-bold text-white">
               {formatCOP(activePlan?.price || 0)}
             </span>
             <span className="text-[11px] font-medium text-slate-400">COP</span>

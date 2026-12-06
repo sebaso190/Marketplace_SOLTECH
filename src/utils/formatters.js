@@ -17,16 +17,13 @@ export function buildWhatsAppOrderUrl({
   items,
   total,
   customerName,
-  customerCity,
   paymentMethod,
-  notes,
 }) {
   const lines = [
     '*NUEVO PEDIDO — MARKETPLACE SOLTECH*',
     '-----------------------------------',
     `*Cliente:* ${customerName.trim()}`,
-    customerCity.trim() ? `*Ciudad / Contacto:* ${customerCity.trim()}` : null,
-    `*Método de pago preferido:* ${paymentMethod}`,
+    `*Método de pago:* ${paymentMethod}`,
     '',
     '*Detalle del pedido:*',
     ...items.map(
@@ -37,10 +34,9 @@ export function buildWhatsAppOrderUrl({
     ),
     '',
     `*TOTAL A PAGAR:* ${formatCOP(total)}`,
-    notes.trim() ? `*Nota:* ${notes.trim()}` : null,
     '',
     'Quedo atento para realizar el pago y recibir los accesos.',
-  ].filter((line) => line !== null);
+  ];
 
   const encoded = encodeURIComponent(lines.join('\n'));
   return `https://wa.me/${whatsappNumber}?text=${encoded}`;

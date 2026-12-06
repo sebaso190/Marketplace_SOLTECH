@@ -428,7 +428,7 @@
       ],
       "plans": [
         { "id": "1m", "label": "1 Mes", "shortLabel": "1 Mes", "price": 15000 },
-        { "id": "3m", "label": "3 Meses (Ahorro)", "shortLabel": "3 Meses", "price": 35000, "savingsBadge": "-22%" }
+        { "id": "3m", "label": "3 Meses (Ahorro)", "shortLabel": "3 Meses", "price": 40000, "savingsBadge": "-11%" }
       ]
     },
     {
