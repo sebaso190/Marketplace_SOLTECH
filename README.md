@@ -36,6 +36,7 @@ El Hero de estrenos, tendencias y tráilers se conecta a TMDB (`src/services/tmd
 > Mientras no haya una clave configurada, la tienda usa la cartelera local de respaldo en `src/data/trailers.json`.
 
 ## Cómo actualizar precios y servicios
-Edita los archivos JSON en `src/data/`:
+Edita los archivos de configuración en `src/data/`:
+- `src/data/promoConfig.ts`: promoción semanal (título, plataforma, `%` de descuento, fecha de expiración en UTC-5 y comportamiento al expirar).
 - `src/data/platforms.json`: precios en COP, planes (`plans`) y combos (`combos`).
 - `src/data/storeConfig.json`: número de WhatsApp (`whatsappNumber`), métodos de pago y avisos.

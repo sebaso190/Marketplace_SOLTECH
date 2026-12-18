@@ -46,7 +46,7 @@ export default function HeroShowcase({
   }, [isPaused, trailers.length]);
 
   const activeTrailer = trailers[activeIndex] || trailers[0];
-  const activePlatform = platformsMap[activeTrailer?.platformId];
+  const activePlatform = activeTrailer?.platformId ? platformsMap[activeTrailer.platformId] : null;
   const activeDefaultPlan = activePlatform?.plans?.[0];
 
   const handlePrev = () => {
@@ -153,7 +153,7 @@ export default function HeroShowcase({
 
               <div className="space-y-3">
                 <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-slate-400">
-                  <span>En tendencia en</span>
+                  <span>{activeTrailer.platformId ? 'Disponible en CO:' : 'Estado:'}</span>
                   <span className="text-white">{activeTrailer.platformName}</span>
                   <span>·</span>
                   <span className="font-mono-num text-cyan-300">{activeTrailer.year}</span>
@@ -205,7 +205,7 @@ export default function HeroShowcase({
                     ) : (
                       <>
                         <ShoppingBag className="h-4 w-4 text-cyan-300" />
-                        Comprar {activePlatform.name} · {formatCOP(activeDefaultPlan.price)}
+                        Agregar {activePlatform.name} al combo · {formatCOP(activeDefaultPlan.price)}
                       </>
                     )}
                   </button>

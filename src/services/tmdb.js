@@ -1,10 +1,11 @@
 const TMDB_BASE = 'https://api.themoviedb.org/3';
 const TMDB_IMG_BACKDROP = 'https://image.tmdb.org/t/p/w1280';
-const TMDB_CACHE_KEY = 'soltech_tmdb_trending_cache_v1';
+const TMDB_PROVIDER_LOGO = 'https://image.tmdb.org/t/p/w92';
+const TMDB_CACHE_KEY = 'soltech_tmdb_trending_cache_v2';
 const TMDB_KEY_STORAGE = 'soltech_tmdb_api_key_v1';
 const CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 horas
 
-// Mapeo de nombres/IDs de proveedores TMDB (región CO) a IDs de platforms.json
+// Mapeo de proveedores TMDB (región CO, sección flatrate) a IDs de platforms.json
 const PROVIDER_MATCHERS = [
   { platformId: 'netflix', platformName: 'Netflix', accentColor: '#E50914', match: ['netflix'] },
   { platformId: 'disney', platformName: 'Disney+', accentColor: '#06B6D4', match: ['disney'] },
@@ -81,17 +82,40 @@ async function tmdbFetch(path, apiKey, params = {}) {
   return res.json();
 }
 
-function resolvePlatform(providersCO = [], fallbackIndex = 0) {
-  const flatrate = providersCO.flatrate || providersCO.ads || [];
-  for (const provider of flatrate) {
-    const lowerName = (provider.provider_name || '').toLowerCase();
-    const matched = PROVIDER_MATCHERS.find((m) =>
-      m.match.some((kw) => lowerName.includes(kw))
-    );
-    if (matched) return matched;
+function matchCatalogProvider(providerName = '') {
+  const lowerName = providerName.toLowerCase();
+  return PROVIDER_MATCHERS.find((m) => m.match.some((kw) => lowerName.includes(kw))) || null;
+}
+
+function extractColombiaFlatrate(providersCO = {}) {
+  const flatrateList = Array.isArray(providersCO?.flatrate) ? providersCO.flatrate : [];
+  const seen = new Set();
+  const parsed = [];
+
+  for (const provider of flatrateList) {
+    const matched = matchCatalogProvider(provider.provider_name);
+    const dedupKey = matched ? matched.platformId : `ext-${provider.provider_id}`;
+    if (seen.has(dedupKey)) continue;
+    seen.add(dedupKey);
+
+    parsed.push({
+      providerId: provider.provider_id,
+      name: matched ? matched.platformName : provider.provider_name,
+      catalogPlatformId: matched ? matched.platformId : null,
+      accentColor: matched ? matched.accentColor : '#64748B',
+      tmdbLogoUrl: provider.logo_path ? `${TMDB_PROVIDER_LOGO}${provider.logo_path}` : null,
+    });
   }
-  // Fallback rotativo entre plataformas principales si TMDB aún no reporta proveedor CO
-  return PROVIDER_MATCHERS[fallbackIndex % 5];
+
+  const primaryCatalog = parsed.find((p) => p.catalogPlatformId !== null);
+  const primaryAny = primaryCatalog || parsed[0] || null;
+
+  return {
+    coFlatrateProviders: parsed,
+    platformId: primaryCatalog ? primaryCatalog.catalogPlatformId : null,
+    platformName: primaryAny ? primaryAny.name : 'En cines / Sin streaming CO',
+    accentColor: primaryAny ? primaryAny.accentColor : '#06B6D4',
+  };
 }
 
 function pickBestTrailer(videosEs = [], videosEn = []) {
@@ -135,8 +159,9 @@ export async function fetchTmdbTrendingTrailers(apiKey, { forceRefresh = false }
         tmdbFetch(`/${mediaType}/${item.id}/videos`, apiKey, { language: 'en-US' }).catch(() => ({ results: [] })),
       ]);
 
-      const coProviders = providersData?.results?.CO || providersData?.results?.US || {};
-      const platform = resolvePlatform(coProviders, index);
+      // Estricto: región CO, sección flatrate
+      const coProviders = providersData?.results?.CO || {};
+      const coAvailability = extractColombiaFlatrate(coProviders);
       const youtubeId = pickBestTrailer(videosEsData.results, videosEnData.results);
 
       const title = item.title || item.name || 'Estreno destacado';
@@ -150,20 +175,23 @@ export async function fetchTmdbTrendingTrailers(apiKey, { forceRefresh = false }
       return {
         id: `tmdb-${mediaType}-${item.id}`,
         title,
-        platformId: platform.platformId,
-        platformName: platform.platformName,
+        platformId: coAvailability.platformId,
+        platformName: coAvailability.platformName,
+        coFlatrateProviders: coAvailability.coFlatrateProviders,
         badge: index === 0 ? 'TENDENCIA #1' : index < 3 ? 'TOP SEMANAL TMDB' : 'ESTRENO / CORTO',
         type: mediaType === 'tv' ? 'Serie en Tendencia' : 'Película / Tráiler',
         year,
         duration: youtubeId ? 'Tráiler HD' : 'Avance',
         rating: item.vote_average ? item.vote_average.toFixed(1) : '8.5',
         genres: genres.length ? genres : [mediaType === 'tv' ? 'Serie' : 'Cine'],
-        accentColor: platform.accentColor,
+        accentColor: coAvailability.accentColor,
         youtubeId,
         backdropUrl: item.backdrop_path ? `${TMDB_IMG_BACKDROP}${item.backdrop_path}` : null,
         synopsis:
           item.overview?.trim() ||
-          `Título en tendencia esta semana disponible en ${platform.platformName}.`,
+          (coAvailability.coFlatrateProviders.length > 0
+            ? `Título en tendencia esta semana disponible en Colombia en ${coAvailability.platformName}.`
+            : 'Título en tendencia esta semana en cartelera / próximos estrenos.'),
       };
     })
   );

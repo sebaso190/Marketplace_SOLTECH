@@ -1,14 +1,33 @@
 import React, { useState } from 'react';
-import { ShoppingBag, Check, Monitor, Zap, Tv, Info } from 'lucide-react';
+import { ShoppingBag, Check, Monitor, Zap, Tv, Info, Sparkles } from 'lucide-react';
 import { formatCOP } from '../utils/formatters';
+import { getCardComboStatus } from '../utils/comboDiscount';
 import { PlatformMark } from './PlatformLogos';
 
-export default function PlatformCard({ platform, onAddToCart }) {
+const COMBO_TONE_CLASSES = {
+  emerald: 'border-emerald-400/35 bg-emerald-500/10 text-emerald-300',
+  purple: 'border-purple-400/35 bg-purple-500/10 text-purple-200',
+  cyan: 'border-cyan-400/35 bg-cyan-500/10 text-cyan-200',
+  slate: 'border-white/10 bg-white/[0.03] text-slate-400',
+};
+
+export default function PlatformCard({
+  platform,
+  cartSummary,
+  cartPlatformIds,
+  onAddToCart,
+}) {
   const plans = platform.plans || [];
   const [selectedPlanId, setSelectedPlanId] = useState(plans[0]?.id);
   const [added, setAdded] = useState(false);
 
   const activePlan = plans.find((p) => p.id === selectedPlanId) || plans[0];
+  const comboStatus = getCardComboStatus(
+    platform.id,
+    activePlan?.price || 0,
+    cartSummary,
+    cartPlatformIds
+  );
 
   const handleAdd = () => {
     if (!activePlan) return;
@@ -16,6 +35,12 @@ export default function PlatformCard({ platform, onAddToCart }) {
     setAdded(true);
     setTimeout(() => setAdded(false), 1500);
   };
+
+  const displayPrice = comboStatus.previewPrice ?? activePlan?.price ?? 0;
+  const referencePrice =
+    comboStatus.previewPrice !== null
+      ? activePlan?.originalPrice ?? activePlan?.price
+      : activePlan?.originalPrice;
 
   return (
     <article
@@ -145,13 +170,35 @@ export default function PlatformCard({ platform, onAddToCart }) {
           </div>
         )}
 
+        {/* Real-time combo status pill (uniform min-height for symmetry) */}
+        <div
+          className={`flex min-h-[34px] items-center justify-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-center text-[11px] font-semibold leading-tight ${
+            COMBO_TONE_CLASSES[comboStatus.highlightTone]
+          }`}
+        >
+          <Sparkles className="h-3 w-3 shrink-0" />
+          <span className="truncate">{comboStatus.badgeText}</span>
+        </div>
+
         <div className="flex items-center justify-between gap-2 px-0.5">
-          <span className="text-[11px] font-medium uppercase tracking-wider text-slate-400 truncate">
-            {activePlan?.label}
-          </span>
-          <div className="flex items-baseline gap-1 shrink-0">
+          <div className="flex items-center gap-1.5 min-w-0">
+            <span className="text-[11px] font-medium uppercase tracking-wider text-slate-400 truncate">
+              {activePlan?.label}
+            </span>
+            {activePlan?.promoPercent && (
+              <span className="shrink-0 rounded bg-emerald-500/20 px-1.5 py-0.5 font-mono-num text-[9px] font-bold text-emerald-300">
+                -{activePlan.promoPercent}%
+              </span>
+            )}
+          </div>
+          <div className="flex items-baseline gap-1.5 shrink-0">
+            {referencePrice && referencePrice > displayPrice && (
+              <span className="font-mono-num text-xs text-slate-500 line-through">
+                {formatCOP(referencePrice)}
+              </span>
+            )}
             <span className="font-mono-num text-xl font-bold text-white">
-              {formatCOP(activePlan?.price || 0)}
+              {formatCOP(displayPrice)}
             </span>
             <span className="text-[11px] font-medium text-slate-400">COP</span>
           </div>

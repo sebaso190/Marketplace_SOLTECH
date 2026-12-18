@@ -3,6 +3,7 @@ import { ShoppingCart } from 'lucide-react';
 import storeConfig from './data/storeConfig.json';
 import catalogData from './data/platforms.json';
 import trailersData from './data/trailers.json';
+import { weeklyPromo } from './data/promoConfig';
 import Navbar from './components/Navbar';
 import HeroShowcase from './components/HeroShowcase';
 import PlatformCatalog from './components/PlatformCatalog';
@@ -12,6 +13,8 @@ import TrailerModal from './components/TrailerModal';
 import TmdbSettingsModal from './components/TmdbSettingsModal';
 import { SoltechLogo } from './components/PlatformLogos';
 import { formatCOP } from './utils/formatters';
+import { getPromoTimeLeft, applyWeeklyPromo } from './utils/promo';
+import { calculateCartSummary } from './utils/comboDiscount';
 import {
   getSavedTmdbKey,
   saveTmdbKey,
@@ -80,20 +83,55 @@ export default function App() {
     }
   }, [cart]);
 
-  const platformsMap = useMemo(() => {
-    return Object.fromEntries(catalogData.platforms.map((p) => [p.id, p]));
+  // Weekly promo real-time countdown
+  const [promoTimeLeft, setPromoTimeLeft] = useState(() =>
+    getPromoTimeLeft(weeklyPromo.expiresAt)
+  );
+
+  useEffect(() => {
+    if (!weeklyPromo.enabled) return undefined;
+    const tick = () => {
+      const next = getPromoTimeLeft(weeklyPromo.expiresAt);
+      setPromoTimeLeft(next);
+      return next.isExpired;
+    };
+    if (tick()) return undefined;
+    const timer = setInterval(() => {
+      if (tick()) clearInterval(timer);
+    }, 1000);
+    return () => clearInterval(timer);
   }, []);
+
+  const isPromoCurrentlyActive =
+    weeklyPromo.enabled && weeklyPromo.discountPercent > 0 && !promoTimeLeft.isExpired;
+
+  const effectivePlatforms = useMemo(() => {
+    return applyWeeklyPromo(catalogData.platforms, weeklyPromo, isPromoCurrentlyActive);
+  }, [isPromoCurrentlyActive]);
+
+  const platformsMap = useMemo(() => {
+    return Object.fromEntries(effectivePlatforms.map((p) => [p.id, p]));
+  }, [effectivePlatforms]);
 
   const handleAddPlatformToCart = (platform, plan) => {
     const selectedPlan = plan || platform.plans?.[0];
     if (!selectedPlan) return;
     const cartKey = `${platform.id}-${selectedPlan.id}`;
+    const baseUnitPrice = selectedPlan.originalPrice ?? selectedPlan.price;
 
     setCart((prev) => {
       const existing = prev.find((item) => item.cartKey === cartKey);
       if (existing) {
         return prev.map((item) =>
-          item.cartKey === cartKey ? { ...item, quantity: item.quantity + 1 } : item
+          item.cartKey === cartKey
+            ? {
+                ...item,
+                unitPrice: selectedPlan.price,
+                baseUnitPrice,
+                isCombo: false,
+                quantity: item.quantity + 1,
+              }
+            : item
         );
       }
       return [
@@ -104,6 +142,8 @@ export default function App() {
           name: platform.name,
           planLabel: selectedPlan.label,
           unitPrice: selectedPlan.price,
+          baseUnitPrice,
+          isCombo: false,
           accentColor: platform.accentColor,
           quantity: 1,
         },
@@ -113,11 +153,14 @@ export default function App() {
 
   const handleAddComboToCart = (combo) => {
     const cartKey = `${combo.id}-1m`;
+    const baseUnitPrice = combo.regularPrice1m ?? combo.price1m;
     setCart((prev) => {
       const existing = prev.find((item) => item.cartKey === cartKey);
       if (existing) {
         return prev.map((item) =>
-          item.cartKey === cartKey ? { ...item, quantity: item.quantity + 1 } : item
+          item.cartKey === cartKey
+            ? { ...item, baseUnitPrice, isCombo: true, quantity: item.quantity + 1 }
+            : item
         );
       }
       return [
@@ -128,6 +171,8 @@ export default function App() {
           name: combo.name,
           planLabel: combo.description,
           unitPrice: combo.price1m,
+          baseUnitPrice,
+          isCombo: true,
           accentColor: combo.accentColor,
           quantity: 1,
         },
@@ -165,8 +210,19 @@ export default function App() {
     setLastSyncedAt(null);
   };
 
-  const cartCount = cart.reduce((acc, item) => acc + item.quantity, 0);
-  const cartTotal = cart.reduce((acc, item) => acc + item.unitPrice * item.quantity, 0);
+  const cartSummary = useMemo(() => calculateCartSummary(cart), [cart]);
+  const cartPlatformIds = useMemo(
+    () =>
+      new Set(
+        cart
+          .filter((item) => !(item.isCombo ?? item.id?.startsWith('combo-')))
+          .map((item) => item.id)
+      ),
+    [cart]
+  );
+
+  const cartCount = cartSummary.totalCount;
+  const cartTotal = cartSummary.finalTotal;
 
   return (
     <div id="top" className="min-h-screen overflow-x-hidden bg-[#06070b] bg-cyber-grid text-slate-100 flex flex-col">
@@ -194,12 +250,18 @@ export default function App() {
         />
 
         <PlatformCatalog
-          platforms={catalogData.platforms}
+          platforms={effectivePlatforms}
           selectedCategory={selectedCategory}
           onSelectCategory={setSelectedCategory}
           searchQuery={searchQuery}
           onSearchChange={setSearchQuery}
           onAddToCart={handleAddPlatformToCart}
+          promo={weeklyPromo}
+          promoPlatform={platformsMap[weeklyPromo.platformId]}
+          promoTimeLeft={promoTimeLeft}
+          cartSummary={cartSummary}
+          cartPlatformIds={cartPlatformIds}
+          onOpenCart={() => setIsCartOpen(true)}
         />
 
         <CombosAndSteps
@@ -248,7 +310,8 @@ export default function App() {
       {/* Trailer Modal */}
       <TrailerModal
         trailer={selectedTrailer}
-        platform={selectedTrailer ? platformsMap[selectedTrailer.platformId] : null}
+        platform={selectedTrailer?.platformId ? platformsMap[selectedTrailer.platformId] : null}
+        platformsMap={platformsMap}
         onClose={() => setSelectedTrailer(null)}
         onAddToCart={handleAddPlatformToCart}
       />
@@ -270,6 +333,7 @@ export default function App() {
         isOpen={isCartOpen}
         onClose={() => setIsCartOpen(false)}
         items={cart}
+        cartSummary={cartSummary}
         onUpdateQty={handleUpdateQty}
         onRemoveItem={handleRemoveItem}
         onClearCart={handleClearCart}

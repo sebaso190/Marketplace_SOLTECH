@@ -7,13 +7,17 @@ import {
   ShoppingCart,
   MessageCircle,
   AlertCircle,
+  Sparkles,
+  Tag,
 } from 'lucide-react';
 import { formatCOP, buildWhatsAppOrderUrl } from '../utils/formatters';
+import { COMBO_TIERS } from '../data/comboTiers';
 
 export default function CartDrawer({
   isOpen,
   onClose,
   items,
+  cartSummary,
   onUpdateQty,
   onRemoveItem,
   onClearCart,
@@ -35,8 +39,17 @@ export default function CartDrawer({
 
   if (!isOpen) return null;
 
-  const total = items.reduce((acc, item) => acc + item.unitPrice * item.quantity, 0);
-  const totalCount = items.reduce((acc, item) => acc + item.quantity, 0);
+  const {
+    subtotal,
+    totalSavings,
+    comboSavings,
+    finalTotal,
+    totalCount,
+    uniquePlatformCount,
+    currentTier,
+    progressPercent,
+    progressMessage,
+  } = cartSummary;
 
   const handleCheckoutWhatsApp = (e) => {
     e.preventDefault();
@@ -49,7 +62,10 @@ export default function CartDrawer({
     const url = buildWhatsAppOrderUrl({
       whatsappNumber,
       items,
-      total,
+      subtotal,
+      totalSavings,
+      finalTotal,
+      comboLabel: currentTier ? `${currentTier.label} -${currentTier.discountPercent}%` : '',
       customerName,
       paymentMethod,
     });
@@ -95,10 +111,54 @@ export default function CartDrawer({
           </div>
         </div>
 
+        {/* Dynamic Combo Progress Bar */}
+        <div className="border-b border-white/10 bg-gradient-to-r from-cyan-950/40 via-slate-900/80 to-purple-950/40 px-5 py-3.5">
+          <div className="flex items-center justify-between gap-2 text-xs">
+            <span className="inline-flex items-center gap-1.5 font-semibold text-cyan-200">
+              <Sparkles className="h-3.5 w-3.5 text-cyan-400 shrink-0" />
+              Descuento por Combo
+            </span>
+            <span className="font-mono-num text-[11px] font-bold text-emerald-300">
+              {currentTier ? `${currentTier.discountPercent}% OFF activo` : `${uniquePlatformCount}/2 para 5% OFF`}
+            </span>
+          </div>
+
+          {/* Progress track */}
+          <div className="mt-2.5 h-2.5 w-full overflow-hidden rounded-full bg-slate-950 border border-white/10">
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-cyan-400 via-blue-500 to-emerald-400 transition-all duration-500"
+              style={{ width: `${progressPercent}%` }}
+            />
+          </div>
+
+          {/* Milestone pills */}
+          <div className="mt-2 flex items-center justify-between gap-1 text-[10px] font-mono-num">
+            {COMBO_TIERS.map((tier) => {
+              const reached = uniquePlatformCount >= tier.minPlatforms;
+              return (
+                <span
+                  key={tier.minPlatforms}
+                  className={`rounded-md px-2 py-0.5 border transition ${
+                    reached
+                      ? 'border-emerald-400/50 bg-emerald-500/20 text-emerald-300 font-bold'
+                      : 'border-white/10 bg-white/[0.03] text-slate-500'
+                  }`}
+                >
+                  {tier.minPlatforms}+ plat · -{tier.discountPercent}%
+                </span>
+              );
+            })}
+          </div>
+
+          <p className="mt-2 text-[11px] leading-snug text-slate-200">
+            {progressMessage}
+          </p>
+        </div>
+
         {/* Body */}
         <div className="flex-1 overflow-y-auto px-5 py-4 space-y-5">
           {items.length === 0 ? (
-            <div className="flex h-64 flex-col items-center justify-center text-center">
+            <div className="flex h-60 flex-col items-center justify-center text-center">
               <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-slate-500">
                 <ShoppingCart className="h-8 w-8" />
               </div>
@@ -106,7 +166,7 @@ export default function CartDrawer({
                 Tu carrito está vacío
               </p>
               <p className="mt-1 max-w-xs text-xs text-slate-400">
-                Explora el catálogo o los estrenos y agrega las plataformas que quieras disfrutar hoy.
+                Agrega 2 o más plataformas distintas y desbloquea hasta 15% de descuento por combo al instante.
               </p>
               <button
                 type="button"
@@ -120,60 +180,73 @@ export default function CartDrawer({
             <>
               {/* Cart items */}
               <div className="space-y-3">
-                {items.map((item) => (
-                  <div
-                    key={item.cartKey}
-                    className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-slate-900/75 p-3.5"
-                  >
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center gap-2">
-                        <span
-                          className="h-2.5 w-2.5 rounded-full shrink-0"
-                          style={{ backgroundColor: item.accentColor || '#06B6D4' }}
-                        />
-                        <p className="font-display text-sm font-bold text-white truncate">
-                          {item.name}
-                        </p>
-                      </div>
-                      <p className="mt-0.5 text-xs text-slate-400">
-                        {item.planLabel} · {formatCOP(item.unitPrice)} c/u
-                      </p>
-                    </div>
-
-                    <div className="flex items-center gap-2 shrink-0">
-                      <div className="flex items-center rounded-xl border border-white/10 bg-slate-950 p-0.5">
-                        <button
-                          type="button"
-                          onClick={() => onUpdateQty(item.cartKey, item.quantity - 1)}
-                          className="p-1.5 text-slate-300 hover:text-white cursor-pointer"
-                          aria-label="Disminuir cantidad"
-                        >
-                          <Minus className="h-3.5 w-3.5" />
-                        </button>
-                        <span className="font-mono-num w-6 text-center text-xs font-bold text-white">
-                          {item.quantity}
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() => onUpdateQty(item.cartKey, item.quantity + 1)}
-                          className="p-1.5 text-slate-300 hover:text-white cursor-pointer"
-                          aria-label="Aumentar cantidad"
-                        >
-                          <Plus className="h-3.5 w-3.5" />
-                        </button>
+                {items.map((item) => {
+                  const baseUnit = item.baseUnitPrice ?? item.unitPrice;
+                  const hasItemDiscount = baseUnit > item.unitPrice;
+                  return (
+                    <div
+                      key={item.cartKey}
+                      className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-slate-900/75 p-3.5"
+                    >
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center gap-2">
+                          <span
+                            className="h-2.5 w-2.5 rounded-full shrink-0"
+                            style={{ backgroundColor: item.accentColor || '#06B6D4' }}
+                          />
+                          <p className="font-display text-sm font-bold text-white truncate">
+                            {item.name}
+                          </p>
+                        </div>
+                        <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-slate-400">
+                          <span>{item.planLabel}</span>
+                          <span>·</span>
+                          {hasItemDiscount && (
+                            <span className="font-mono-num text-[11px] text-slate-500 line-through">
+                              {formatCOP(baseUnit)}
+                            </span>
+                          )}
+                          <span className="font-mono-num text-slate-200">
+                            {formatCOP(item.unitPrice)} c/u
+                          </span>
+                        </div>
                       </div>
 
-                      <button
-                        type="button"
-                        onClick={() => onRemoveItem(item.cartKey)}
-                        className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-500/10 hover:text-rose-400 transition cursor-pointer"
-                        aria-label={`Eliminar ${item.name}`}
-                      >
-                        <Trash2 className="h-4 w-4" />
-                      </button>
+                      <div className="flex items-center gap-2 shrink-0">
+                        <div className="flex items-center rounded-xl border border-white/10 bg-slate-950 p-0.5">
+                          <button
+                            type="button"
+                            onClick={() => onUpdateQty(item.cartKey, item.quantity - 1)}
+                            className="p-1.5 text-slate-300 hover:text-white cursor-pointer"
+                            aria-label="Disminuir cantidad"
+                          >
+                            <Minus className="h-3.5 w-3.5" />
+                          </button>
+                          <span className="font-mono-num w-6 text-center text-xs font-bold text-white">
+                            {item.quantity}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() => onUpdateQty(item.cartKey, item.quantity + 1)}
+                            className="p-1.5 text-slate-300 hover:text-white cursor-pointer"
+                            aria-label="Aumentar cantidad"
+                          >
+                            <Plus className="h-3.5 w-3.5" />
+                          </button>
+                        </div>
+
+                        <button
+                          type="button"
+                          onClick={() => onRemoveItem(item.cartKey)}
+                          className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-500/10 hover:text-rose-400 transition cursor-pointer"
+                          aria-label={`Eliminar ${item.name}`}
+                        >
+                          <Trash2 className="h-4 w-4" />
+                        </button>
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
 
               {/* Simplified Client Form: Nombre completo + Método de pago */}
@@ -231,14 +304,39 @@ export default function CartDrawer({
           )}
         </div>
 
-        {/* Footer totals + CTA */}
+        {/* Footer financial breakdown + CTA */}
         {items.length > 0 && (
           <div className="border-t border-white/10 bg-slate-950/95 p-5 space-y-3">
-            <div className="flex items-center justify-between">
-              <span className="text-sm text-slate-400">Total estimado</span>
-              <span className="font-mono-num text-2xl font-bold text-white">
-                {formatCOP(total)} <span className="text-xs font-normal text-slate-400">COP</span>
-              </span>
+            <div className="space-y-1.5 text-xs">
+              <div className="flex items-center justify-between text-slate-400">
+                <span>Subtotal</span>
+                <span className="font-mono-num font-medium text-slate-200">
+                  {formatCOP(subtotal)} COP
+                </span>
+              </div>
+
+              <div className="flex items-center justify-between">
+                <span className="inline-flex items-center gap-1 text-emerald-300">
+                  <Tag className="h-3.5 w-3.5" />
+                  Ahorro total
+                  {currentTier && comboSavings > 0 ? ` (${currentTier.label} -${currentTier.discountPercent}%)` : ''}
+                </span>
+                <span
+                  className={`font-mono-num font-bold ${
+                    totalSavings > 0 ? 'text-emerald-400' : 'text-slate-500'
+                  }`}
+                >
+                  {totalSavings > 0 ? `-${formatCOP(totalSavings)} COP` : `${formatCOP(0)} COP`}
+                </span>
+              </div>
+
+              <div className="flex items-center justify-between border-t border-white/10 pt-2">
+                <span className="text-sm font-semibold text-white">Total final</span>
+                <span className="font-mono-num text-2xl font-bold text-white">
+                  {formatCOP(finalTotal)}{' '}
+                  <span className="text-xs font-normal text-slate-400">COP</span>
+                </span>
+              </div>
             </div>
 
             <button

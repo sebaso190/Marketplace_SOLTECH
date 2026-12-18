@@ -1,6 +1,8 @@
 import React, { useMemo } from 'react';
-import { Search, Sparkles } from 'lucide-react';
+import { Search, Sparkles, ShoppingBag } from 'lucide-react';
 import PlatformCard from './PlatformCard';
+import WeeklyPromoBanner from './WeeklyPromoBanner';
+import { formatCOP } from '../utils/formatters';
 
 export default function PlatformCatalog({
   platforms,
@@ -9,6 +11,12 @@ export default function PlatformCatalog({
   searchQuery,
   onSearchChange,
   onAddToCart,
+  promo,
+  promoPlatform,
+  promoTimeLeft,
+  cartSummary,
+  cartPlatformIds,
+  onOpenCart,
 }) {
   const categories = useMemo(() => {
     const unique = Array.from(new Set(platforms.map((p) => p.category)));
@@ -31,7 +39,15 @@ export default function PlatformCatalog({
 
   return (
     <section id="catalogo" className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-      {/* Header */}
+      {/* Weekly Promo Banner */}
+      <WeeklyPromoBanner
+        promo={promo}
+        platform={promoPlatform}
+        timeLeft={promoTimeLeft}
+        onAddToCart={onAddToCart}
+      />
+
+      {/* Header + Live Combo Progress Pill */}
       <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div>
           <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-400/30 bg-cyan-500/10 px-3 py-1 font-mono-num text-[11px] font-bold uppercase tracking-wider text-cyan-300">
@@ -42,9 +58,34 @@ export default function PlatformCatalog({
             Plataformas &amp; Servicios Disponibles
           </h2>
           <p className="mt-1.5 text-sm text-slate-400">
-            Precios actualizados en Pesos Colombianos. Añade varias plataformas y finaliza por WhatsApp.
+            Precios actualizados en Pesos Colombianos. Combina 2, 3 o 4+ plataformas para ganar hasta 15% OFF.
           </p>
         </div>
+
+        {/* Live Combo Tracker in Catalog */}
+        <button
+          type="button"
+          onClick={onOpenCart}
+          className="glass-panel flex flex-col gap-2 rounded-2xl border border-cyan-400/25 px-4 py-3 text-left hover:border-cyan-300/50 transition cursor-pointer lg:min-w-[340px]"
+        >
+          <div className="flex items-center justify-between gap-3 text-xs">
+            <span className="inline-flex items-center gap-1.5 font-semibold text-cyan-200">
+              <ShoppingBag className="h-3.5 w-3.5 text-cyan-400" />
+              {cartSummary.progressMessage}
+            </span>
+            {cartSummary.comboSavings > 0 && (
+              <span className="shrink-0 font-mono-num font-bold text-emerald-400">
+                -{formatCOP(cartSummary.comboSavings)}
+              </span>
+            )}
+          </div>
+          <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-950">
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-cyan-400 via-blue-500 to-emerald-400 transition-all duration-500"
+              style={{ width: `${cartSummary.progressPercent}%` }}
+            />
+          </div>
+        </button>
       </div>
 
       {/* Category tabs + Mobile Search */}
@@ -89,6 +130,8 @@ export default function PlatformCatalog({
             <PlatformCard
               key={platform.id}
               platform={platform}
+              cartSummary={cartSummary}
+              cartPlatformIds={cartPlatformIds}
               onAddToCart={onAddToCart}
             />
           ))}

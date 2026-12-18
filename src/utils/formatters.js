@@ -15,7 +15,10 @@ export function calcSavingsPercent(price1m, price3m) {
 export function buildWhatsAppOrderUrl({
   whatsappNumber,
   items,
-  total,
+  subtotal,
+  totalSavings,
+  finalTotal,
+  comboLabel,
   customerName,
   paymentMethod,
 }) {
@@ -33,10 +36,14 @@ export function buildWhatsAppOrderUrl({
         )}`
     ),
     '',
-    `*TOTAL A PAGAR:* ${formatCOP(total)}`,
+    `*Subtotal:* ${formatCOP(subtotal)}`,
+    totalSavings > 0
+      ? `*Ahorro total${comboLabel ? ` (${comboLabel})` : ''}:* -${formatCOP(totalSavings)}`
+      : null,
+    `*TOTAL FINAL A PAGAR:* ${formatCOP(finalTotal)}`,
     '',
     'Quedo atento para realizar el pago y recibir los accesos.',
-  ];
+  ].filter((line) => line !== null);
 
   const encoded = encodeURIComponent(lines.join('\n'));
   return `https://wa.me/${whatsappNumber}?text=${encoded}`;
