@@ -38,7 +38,7 @@ export default function PlatformCatalog({
   }, [platforms, selectedCategory, searchQuery]);
 
   return (
-    <section id="catalogo" className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <section id="catalogo" className="scroll-mt-28 relative mx-auto max-w-7xl px-4 py-10 sm:py-12 sm:px-6 lg:px-8">
       {/* Weekly Promo Banner */}
       <WeeklyPromoBanner
         promo={promo}

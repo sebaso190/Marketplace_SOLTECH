@@ -41,6 +41,9 @@ export default function CartDrawer({
 
   const {
     subtotal,
+    weeklyPromoSavings,
+    weeklyPromoLabel,
+    packagePromoSavings,
     totalSavings,
     comboSavings,
     finalTotal,
@@ -63,11 +66,16 @@ export default function CartDrawer({
       whatsappNumber,
       items,
       subtotal,
+      weeklyPromoSavings,
+      weeklyPromoLabel,
+      packagePromoSavings,
+      comboSavings,
+      comboLabel: currentTier ? `${currentTier.label} -${currentTier.discountPercent}%` : '',
       totalSavings,
       finalTotal,
-      comboLabel: currentTier ? `${currentTier.label} -${currentTier.discountPercent}%` : '',
       customerName,
       paymentMethod,
+      acceptedPaymentMethods: paymentMethods,
     });
     window.open(url, '_blank', 'noopener,noreferrer');
   };
@@ -183,6 +191,8 @@ export default function CartDrawer({
                 {items.map((item) => {
                   const baseUnit = item.baseUnitPrice ?? item.unitPrice;
                   const hasItemDiscount = baseUnit > item.unitPrice;
+                  const modalityText = item.modality || 'Perfil';
+                  const durationText = item.durationLabel || item.planLabel;
                   return (
                     <div
                       key={item.cartKey}
@@ -197,16 +207,22 @@ export default function CartDrawer({
                           <p className="font-display text-sm font-bold text-white truncate">
                             {item.name}
                           </p>
+                          {item.promoPercent > 0 && (
+                            <span className="shrink-0 rounded bg-emerald-500/20 px-1.5 py-0.5 font-mono-num text-[9px] font-bold text-emerald-300">
+                              -{item.promoPercent}%
+                            </span>
+                          )}
                         </div>
-                        <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-slate-400">
-                          <span>{item.planLabel}</span>
-                          <span>·</span>
+                        <p className="mt-0.5 text-[11px] text-slate-400 truncate">
+                          {modalityText} · {durationText}
+                        </p>
+                        <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs">
                           {hasItemDiscount && (
                             <span className="font-mono-num text-[11px] text-slate-500 line-through">
                               {formatCOP(baseUnit)}
                             </span>
                           )}
-                          <span className="font-mono-num text-slate-200">
+                          <span className="font-mono-num text-slate-200 font-semibold">
                             {formatCOP(item.unitPrice)} c/u
                           </span>
                         </div>
@@ -256,7 +272,7 @@ export default function CartDrawer({
                 className="space-y-3.5 rounded-2xl border border-cyan-500/20 bg-slate-900/50 p-4"
               >
                 <p className="font-display text-sm font-bold text-white">
-                  Datos para finalizar por WhatsApp
+                  Datos para pedir por WhatsApp
                 </p>
 
                 <div>
@@ -291,6 +307,9 @@ export default function CartDrawer({
                       </option>
                     ))}
                   </select>
+                  <p className="mt-1.5 text-[11px] text-slate-400">
+                    Aceptamos: {paymentMethods.join(', ')}.
+                  </p>
                 </div>
 
                 {errorMsg && (
@@ -315,11 +334,32 @@ export default function CartDrawer({
                 </span>
               </div>
 
+              {weeklyPromoSavings > 0 && (
+                <div className="flex items-center justify-between text-cyan-300">
+                  <span className="truncate pr-2">
+                    Promo semanal ({weeklyPromoLabel})
+                  </span>
+                  <span className="font-mono-num font-semibold shrink-0">
+                    -{formatCOP(weeklyPromoSavings)} COP
+                  </span>
+                </div>
+              )}
+
+              {comboSavings > 0 && currentTier && (
+                <div className="flex items-center justify-between text-emerald-300">
+                  <span>
+                    {currentTier.label} (-{currentTier.discountPercent}%)
+                  </span>
+                  <span className="font-mono-num font-semibold">
+                    -{formatCOP(comboSavings)} COP
+                  </span>
+                </div>
+              )}
+
               <div className="flex items-center justify-between">
-                <span className="inline-flex items-center gap-1 text-emerald-300">
+                <span className="inline-flex items-center gap-1 text-emerald-300 font-medium">
                   <Tag className="h-3.5 w-3.5" />
                   Ahorro total
-                  {currentTier && comboSavings > 0 ? ` (${currentTier.label} -${currentTier.discountPercent}%)` : ''}
                 </span>
                 <span
                   className={`font-mono-num font-bold ${
@@ -331,7 +371,7 @@ export default function CartDrawer({
               </div>
 
               <div className="flex items-center justify-between border-t border-white/10 pt-2">
-                <span className="text-sm font-semibold text-white">Total final</span>
+                <span className="text-sm font-semibold text-white">Total a pagar</span>
                 <span className="font-mono-num text-2xl font-bold text-white">
                   {formatCOP(finalTotal)}{' '}
                   <span className="text-xs font-normal text-slate-400">COP</span>
@@ -345,7 +385,7 @@ export default function CartDrawer({
               className="flex w-full items-center justify-center gap-2.5 rounded-2xl bg-[#25D366] px-5 py-3.5 text-sm font-extrabold text-slate-950 shadow-lg shadow-emerald-500/25 hover:brightness-105 transition cursor-pointer"
             >
               <MessageCircle className="h-5 w-5 fill-slate-950" />
-              Finalizar compra por WhatsApp
+              Pedir por WhatsApp
             </button>
           </div>
         )}

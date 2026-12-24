@@ -9,7 +9,6 @@ import {
   Film,
   Sparkles,
   Check,
-  RefreshCw,
   Radio,
 } from 'lucide-react';
 import { formatCOP } from '../utils/formatters';
@@ -22,14 +21,12 @@ export default function HeroShowcase({
   onWatchTrailer,
   onAddToCart,
   isTmdbLive,
-  isSyncingTmdb,
-  onRefreshTmdb,
-  onOpenTmdbSettings,
+  tmdbUpdatedAt,
 }) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
   const [justAddedId, setJustAddedId] = useState(null);
-  const [imgErrors, setImgErrors] = useState({});
+  const [failedUrls, setFailedUrls] = useState({});
 
   useEffect(() => {
     if (activeIndex >= trailers.length) {
@@ -47,7 +44,11 @@ export default function HeroShowcase({
 
   const activeTrailer = trailers[activeIndex] || trailers[0];
   const activePlatform = activeTrailer?.platformId ? platformsMap[activeTrailer.platformId] : null;
-  const activeDefaultPlan = activePlatform?.plans?.[0];
+  const iptvPlatform = platformsMap.iptv || null;
+  const isIptvFallback = !activePlatform;
+  const ctaPlatform = activePlatform || iptvPlatform;
+  const ctaDefaultPlan = ctaPlatform?.plans?.[0];
+  const hasActiveTrailerVideo = Boolean(activeTrailer?.youtubeId);
 
   const handlePrev = () => {
     setActiveIndex((prev) => (prev - 1 + trailers.length) % trailers.length);
@@ -65,11 +66,19 @@ export default function HeroShowcase({
     setTimeout(() => setJustAddedId(null), 1600);
   };
 
+  const markUrlFailed = (url) => {
+    if (!url) return;
+    setFailedUrls((prev) => (prev[url] ? prev : { ...prev, [url]: true }));
+  };
+
   const getThumbnail = (item) => {
-    if (!item || imgErrors[item.id]) return null;
-    if (item.backdropUrl) return item.backdropUrl;
-    if (item.youtubeId) return `https://img.youtube.com/vi/${item.youtubeId}/hqdefault.jpg`;
-    return null;
+    if (!item) return null;
+    const candidates = [
+      item.backdropUrl,
+      item.posterUrl,
+      item.youtubeId ? `https://img.youtube.com/vi/${item.youtubeId}/hqdefault.jpg` : null,
+    ].filter(Boolean);
+    return candidates.find((url) => !failedUrls[url]) || null;
   };
 
   const activeThumb = getThumbnail(activeTrailer);
@@ -109,7 +118,7 @@ export default function HeroShowcase({
               <img
                 src={activeThumb}
                 alt={activeTrailer.title}
-                onError={() => setImgErrors((prev) => ({ ...prev, [activeTrailer.id]: true }))}
+                onError={() => markUrlFailed(activeThumb)}
                 className="h-full w-full object-cover opacity-35 scale-105 transition-all duration-700"
               />
             ) : (
@@ -152,9 +161,22 @@ export default function HeroShowcase({
               </div>
 
               <div className="space-y-3">
-                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-slate-400">
-                  <span>{activeTrailer.platformId ? 'Disponible en CO:' : 'Estado:'}</span>
-                  <span className="text-white">{activeTrailer.platformName}</span>
+                <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-widest text-slate-400">
+                  {isIptvFallback ? (
+                    <>
+                      <span className="rounded-md bg-teal-500/20 border border-teal-400/50 px-2 py-0.5 font-mono-num text-[10px] font-bold text-teal-300">
+                        Disponible en IPTV
+                      </span>
+                      <span className="text-teal-200 normal-case tracking-normal font-medium">
+                        Próximamente en plataformas — ¡Véla ya por IPTV!
+                      </span>
+                    </>
+                  ) : (
+                    <>
+                      <span>Disponible en CO:</span>
+                      <span className="text-white">{activeTrailer.platformName}</span>
+                    </>
+                  )}
                   <span>·</span>
                   <span className="font-mono-num text-cyan-300">{activeTrailer.year}</span>
                 </div>
@@ -182,30 +204,38 @@ export default function HeroShowcase({
 
               {/* Hero CTAs */}
               <div className="flex flex-wrap items-center gap-3 pt-1">
-                <button
-                  type="button"
-                  onClick={() => onWatchTrailer(activeTrailer)}
-                  className="inline-flex items-center gap-2.5 rounded-2xl bg-white px-5 py-3 text-sm font-bold text-slate-950 shadow-xl shadow-white/10 hover:bg-cyan-100 transition cursor-pointer"
-                >
-                  <Play className="h-4 w-4 fill-slate-950" />
-                  Ver Tráiler / Corto
-                </button>
-
-                {activePlatform && activeDefaultPlan && (
+                {hasActiveTrailerVideo && (
                   <button
                     type="button"
-                    onClick={() => handleQuickAdd(activePlatform)}
-                    className="inline-flex items-center gap-2 rounded-2xl border border-cyan-400/40 bg-gradient-to-r from-cyan-500/25 via-blue-600/25 to-purple-600/25 px-5 py-3 text-sm font-bold text-white hover:border-cyan-300 hover:from-cyan-500/40 hover:to-purple-600/40 transition cursor-pointer"
+                    onClick={() => onWatchTrailer(activeTrailer)}
+                    className="inline-flex items-center gap-2.5 rounded-2xl bg-white px-5 py-3 text-sm font-bold text-slate-950 shadow-xl shadow-white/10 hover:bg-cyan-100 transition cursor-pointer"
                   >
-                    {justAddedId === activePlatform.id ? (
+                    <Play className="h-4 w-4 fill-slate-950" />
+                    Ver Tráiler / Corto
+                  </button>
+                )}
+
+                {ctaPlatform && ctaDefaultPlan && (
+                  <button
+                    type="button"
+                    onClick={() => handleQuickAdd(ctaPlatform)}
+                    className={`inline-flex items-center gap-2 rounded-2xl border px-5 py-3 text-sm font-bold text-white transition cursor-pointer ${
+                      isIptvFallback
+                        ? 'border-teal-400/50 bg-gradient-to-r from-teal-500/25 via-emerald-600/25 to-cyan-600/25 hover:border-teal-300 hover:from-teal-500/40 hover:to-cyan-600/40'
+                        : 'border-cyan-400/40 bg-gradient-to-r from-cyan-500/25 via-blue-600/25 to-purple-600/25 hover:border-cyan-300 hover:from-cyan-500/40 hover:to-purple-600/40'
+                    }`}
+                  >
+                    {justAddedId === ctaPlatform.id ? (
                       <>
                         <Check className="h-4 w-4 text-emerald-400" />
-                        ¡{activePlatform.name} añadido!
+                        ¡{isIptvFallback ? 'IPTV' : ctaPlatform.name} añadido!
                       </>
                     ) : (
                       <>
                         <ShoppingBag className="h-4 w-4 text-cyan-300" />
-                        Agregar {activePlatform.name} al combo · {formatCOP(activeDefaultPlan.price)}
+                        {isIptvFallback
+                          ? `Agregar IPTV al combo · ${formatCOP(ctaDefaultPlan.price)}`
+                          : `Agregar ${ctaPlatform.name} al combo · ${formatCOP(ctaDefaultPlan.price)}`}
                       </>
                     )}
                   </button>
@@ -224,19 +254,29 @@ export default function HeroShowcase({
             {/* Right Interactive Preview Card */}
             <div className="lg:col-span-5">
               <div
-                onClick={() => onWatchTrailer(activeTrailer)}
-                role="button"
-                tabIndex={0}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') onWatchTrailer(activeTrailer);
+                onClick={() => {
+                  if (hasActiveTrailerVideo) onWatchTrailer(activeTrailer);
                 }}
-                className="group relative aspect-video w-full overflow-hidden rounded-2xl border border-white/15 bg-slate-950 shadow-2xl cursor-pointer"
+                role={hasActiveTrailerVideo ? 'button' : undefined}
+                tabIndex={hasActiveTrailerVideo ? 0 : undefined}
+                onKeyDown={(e) => {
+                  if (hasActiveTrailerVideo && (e.key === 'Enter' || e.key === ' ')) {
+                    e.preventDefault();
+                    onWatchTrailer(activeTrailer);
+                  }
+                }}
+                className={`group relative aspect-video w-full overflow-hidden rounded-2xl border border-white/15 bg-slate-950 shadow-2xl ${
+                  hasActiveTrailerVideo ? 'cursor-pointer' : ''
+                }`}
               >
                 {activeThumb ? (
                   <img
                     src={activeThumb}
                     alt={`Vista previa ${activeTrailer.title}`}
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    onError={() => markUrlFailed(activeThumb)}
+                    className={`h-full w-full object-cover transition-transform duration-500 ${
+                      hasActiveTrailerVideo ? 'group-hover:scale-105' : ''
+                    }`}
                   />
                 ) : (
                   <div
@@ -255,21 +295,25 @@ export default function HeroShowcase({
                       />
                     )}
                     <p className="font-display text-lg font-bold text-white">{activeTrailer.title}</p>
-                    <p className="text-xs text-slate-300 mt-1">{activeTrailer.type} disponible</p>
+                    <p className="text-xs text-slate-300 mt-1">{activeTrailer.type}</p>
                   </div>
                 )}
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full border border-white/30 bg-white/15 backdrop-blur-md text-white shadow-2xl transition-transform duration-300 group-hover:scale-110 group-hover:bg-cyan-500 group-hover:text-slate-950">
-                    <Play className="h-7 w-7 fill-current ml-0.5" />
+                {hasActiveTrailerVideo && (
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="flex h-16 w-16 items-center justify-center rounded-full border border-white/30 bg-white/15 backdrop-blur-md text-white shadow-2xl transition-transform duration-300 group-hover:scale-110 group-hover:bg-cyan-500 group-hover:text-slate-950">
+                      <Play className="h-7 w-7 fill-current ml-0.5" />
+                    </div>
                   </div>
-                </div>
+                )}
 
                 <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
                   <span className="rounded-lg bg-black/70 px-2.5 py-1 font-medium text-white backdrop-blur">
-                    Click para reproducir tráiler
+                    {hasActiveTrailerVideo
+                      ? 'Click para reproducir tráiler'
+                      : 'Tráiler no disponible aún'}
                   </span>
                   <span className="font-mono-num rounded-lg bg-black/70 px-2 py-1 text-cyan-300 backdrop-blur">
                     {activeTrailer.duration}
@@ -327,30 +371,25 @@ export default function HeroShowcase({
             </h2>
 
             <div className="flex items-center gap-2">
-              {isTmdbLive && (
-                <button
-                  type="button"
-                  onClick={onRefreshTmdb}
-                  disabled={isSyncingTmdb}
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-400/30 bg-emerald-500/10 px-3 py-1.5 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/20 transition cursor-pointer disabled:opacity-60"
-                >
-                  <RefreshCw className={`h-3.5 w-3.5 ${isSyncingTmdb ? 'animate-spin' : ''}`} />
-                  {isSyncingTmdb ? 'Actualizando...' : 'Actualizar TMDB'}
-                </button>
-              )}
-
-              <button
-                type="button"
-                onClick={onOpenTmdbSettings}
-                className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+              <span
+                className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold ${
                   isTmdbLive
-                    ? 'border-cyan-400/30 bg-cyan-500/10 text-cyan-200 hover:bg-cyan-500/20'
-                    : 'border-white/15 bg-white/5 text-slate-300 hover:border-cyan-400/40 hover:text-white'
+                    ? 'border-emerald-400/30 bg-emerald-500/10 text-emerald-200'
+                    : 'border-white/15 bg-white/5 text-slate-300'
                 }`}
               >
                 <Radio className={`h-3.5 w-3.5 ${isTmdbLive ? 'text-emerald-400' : 'text-amber-400'}`} />
-                {isTmdbLive ? 'TMDB En Vivo' : 'Conectar API TMDB'}
-              </button>
+                {isTmdbLive
+                  ? `Tendencias TMDB · CO${
+                      tmdbUpdatedAt
+                        ? ` (${new Date(tmdbUpdatedAt).toLocaleDateString('es-CO', {
+                            day: '2-digit',
+                            month: 'short',
+                          })})`
+                        : ''
+                    }`
+                  : 'Cartelera de Respaldo'}
+              </span>
             </div>
           </div>
 
@@ -358,59 +397,109 @@ export default function HeroShowcase({
             {trailers.map((item, idx) => {
               const isSelected = idx === activeIndex;
               const thumb = getThumbnail(item);
+              const hasTrailer = Boolean(item.youtubeId);
+              const cardCatalogPlatform = item.platformId ? platformsMap[item.platformId] : null;
+              const cardIsIptv = !cardCatalogPlatform;
+              const badgeColor = cardIsIptv ? (iptvPlatform?.accentColor || '#14B8A6') : item.accentColor;
+              const badgeLabel = cardIsIptv ? 'Disponible en IPTV' : item.platformName;
+
               return (
-                <button
+                <div
                   key={item.id}
-                  type="button"
+                  role="button"
+                  tabIndex={0}
                   onClick={() => {
                     setActiveIndex(idx);
-                    onWatchTrailer(item);
+                    if (hasTrailer) {
+                      onWatchTrailer(item);
+                    }
                   }}
-                  className={`group relative flex w-64 shrink-0 flex-col overflow-hidden rounded-2xl border text-left transition cursor-pointer ${
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      setActiveIndex(idx);
+                      if (hasTrailer) {
+                        onWatchTrailer(item);
+                      }
+                    }
+                  }}
+                  className={`group relative flex w-64 shrink-0 flex-col justify-between overflow-hidden rounded-2xl border text-left transition cursor-pointer ${
                     isSelected
                       ? 'border-cyan-400/70 bg-slate-900/95 shadow-lg shadow-cyan-500/15'
                       : 'border-white/10 bg-slate-900/60 hover:border-white/25 hover:bg-slate-900/90'
                   }`}
                 >
-                  <div className="relative h-28 w-full overflow-hidden bg-slate-950">
-                    {thumb ? (
-                      <img
-                        src={thumb}
-                        alt={item.title}
-                        className="h-full w-full object-cover opacity-80 transition-transform duration-300 group-hover:scale-105"
-                      />
-                    ) : (
-                      <div
-                        className="h-full w-full"
-                        style={{
-                          background: `linear-gradient(135deg, ${item.accentColor}44, #090d16)`,
-                        }}
-                      />
-                    )}
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-black/30" />
-                    <span
-                      className="absolute left-2.5 top-2.5 rounded-md px-2 py-0.5 font-mono-num text-[10px] font-bold text-white"
-                      style={{ backgroundColor: item.accentColor }}
-                    >
-                      {item.platformName}
-                    </span>
-                    <div className="absolute bottom-2 right-2 flex h-7 w-7 items-center justify-center rounded-full bg-white/90 text-slate-950 shadow transition-transform group-hover:scale-110">
-                      <Play className="h-3.5 w-3.5 fill-current ml-0.5" />
+                  <div>
+                    <div className="relative h-28 w-full overflow-hidden bg-slate-950">
+                      {thumb ? (
+                        <img
+                          src={thumb}
+                          alt={item.title}
+                          onError={() => markUrlFailed(thumb)}
+                          className="h-full w-full object-cover opacity-80 transition-transform duration-300 group-hover:scale-105"
+                        />
+                      ) : (
+                        <div
+                          className="h-full w-full"
+                          style={{
+                            background: `linear-gradient(135deg, ${badgeColor}44, #090d16)`,
+                          }}
+                        />
+                      )}
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-black/30" />
+                      <span
+                        className="absolute left-2.5 top-2.5 rounded-md px-2 py-0.5 font-mono-num text-[10px] font-bold text-white shadow"
+                        style={{ backgroundColor: badgeColor }}
+                      >
+                        {badgeLabel}
+                      </span>
+                      {hasTrailer && (
+                        <div className="absolute bottom-2 right-2 flex h-7 w-7 items-center justify-center rounded-full bg-white/90 text-slate-950 shadow transition-transform group-hover:scale-110">
+                          <Play className="h-3.5 w-3.5 fill-current ml-0.5" />
+                        </div>
+                      )}
+                    </div>
+
+                    <div className="p-3 pb-2">
+                      <p className="text-[10px] font-semibold uppercase tracking-wider text-cyan-300">
+                        {item.badge}
+                      </p>
+                      <p className="mt-0.5 font-display text-sm font-bold text-white line-clamp-1">
+                        {item.title}
+                      </p>
+                      <p className="mt-1 text-xs text-slate-400 line-clamp-1">
+                        {cardIsIptv
+                          ? 'Próximamente en plataformas — ¡Véla ya por IPTV!'
+                          : item.genres.join(' · ')}
+                      </p>
                     </div>
                   </div>
 
-                  <div className="p-3">
-                    <p className="text-[10px] font-semibold uppercase tracking-wider text-cyan-300">
-                      {item.badge}
-                    </p>
-                    <p className="mt-0.5 font-display text-sm font-bold text-white line-clamp-1">
-                      {item.title}
-                    </p>
-                    <p className="mt-1 text-xs text-slate-400 line-clamp-1">
-                      {item.genres.join(' · ')}
-                    </p>
-                  </div>
-                </button>
+                  {cardIsIptv && iptvPlatform?.plans?.[0] && (
+                    <div className="px-3 pb-3 pt-1">
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handleQuickAdd(iptvPlatform);
+                        }}
+                        className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-teal-400/40 bg-teal-500/15 py-1.5 px-2.5 text-[11px] font-bold text-teal-200 hover:bg-teal-500/25 transition cursor-pointer"
+                      >
+                        {justAddedId === iptvPlatform.id ? (
+                          <>
+                            <Check className="h-3.5 w-3.5 text-emerald-400" />
+                            ¡IPTV añadido!
+                          </>
+                        ) : (
+                          <>
+                            <ShoppingBag className="h-3.5 w-3.5" />
+                            Agregar IPTV al combo · {formatCOP(iptvPlatform.plans[0].price)}
+                          </>
+                        )}
+                      </button>
+                    </div>
+                  )}
+                </div>
               );
             })}
           </div>

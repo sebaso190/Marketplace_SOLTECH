@@ -4,11 +4,12 @@ import {
   ShoppingBag,
   ExternalLink,
   Sparkles,
-  PlayCircle,
   MapPin,
   Check,
+  Tv,
 } from 'lucide-react';
 import { formatCOP } from '../utils/formatters';
+import { buildNoCookieEmbedUrl } from '../services/tmdb';
 import { PlatformMark } from './PlatformLogos';
 
 export default function TrailerModal({
@@ -55,15 +56,18 @@ export default function TrailerModal({
     .map((p) => (p.catalogPlatformId ? platformsMap[p.catalogPlatformId] : null))
     .filter(Boolean);
 
-  const primaryCatalogPlatform =
-    platform || catalogProviders[0] || null;
-  const primaryDefaultPlan = primaryCatalogPlatform?.plans?.[0];
+  const primaryCatalogPlatform = platform || catalogProviders[0] || null;
+  const iptvPlatform = platformsMap.iptv || null;
+  const isIptvFallback = !primaryCatalogPlatform;
+
+  const actionPlatform = primaryCatalogPlatform || iptvPlatform;
+  const actionDefaultPlan = actionPlatform?.plans?.[0];
+
+  const embedUrl = trailer.embedUrl || buildNoCookieEmbedUrl(trailer.youtubeId);
 
   const youtubeWatchUrl = trailer.youtubeId
     ? `https://www.youtube.com/watch?v=${trailer.youtubeId}`
-    : `https://www.youtube.com/results?search_query=${encodeURIComponent(
-        `${trailer.title} ${trailer.platformName || ''} trailer oficial`
-      )}`;
+    : null;
 
   const handleAddCombo = (targetPlatform) => {
     const targetPlan = targetPlatform?.plans?.[0];
@@ -114,31 +118,18 @@ export default function TrailerModal({
         {/* Scrollable body */}
         <div className="overflow-y-auto flex-1">
           {/* Video */}
-          <div className="relative aspect-video w-full bg-slate-950">
-            {trailer.youtubeId ? (
+          {embedUrl ? (
+            <div className="relative aspect-video w-full bg-slate-950">
               <iframe
                 className="h-full w-full"
-                src={`https://www.youtube-nocookie.com/embed/${trailer.youtubeId}?autoplay=1&rel=0`}
+                src={embedUrl}
                 title={`Tráiler oficial: ${trailer.title}`}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
               />
-            ) : (
-              <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-slate-900 via-[#0b1020] to-black">
-                <PlayCircle className="h-14 w-14 text-cyan-400 mb-3" />
-                <p className="font-display text-xl font-bold text-white">{trailer.title}</p>
-                <p className="mt-2 max-w-md text-sm text-slate-300">{trailer.synopsis}</p>
-                <a
-                  href={youtubeWatchUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-2 rounded-xl bg-red-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-red-500 transition"
-                >
-                  Ver tráiler en YouTube <ExternalLink className="h-4 w-4" />
-                </a>
-              </div>
-            )}
-          </div>
+            </div>
+          ) : null}
 
           {/* Detail + Colombia Flatrate Availability + Combo CTA */}
           <div className="border-t border-white/10 bg-slate-950/90 p-4 sm:p-5 space-y-4">
@@ -150,7 +141,7 @@ export default function TrailerModal({
                   Disponible en Colombia (CO):
                 </span>
 
-                {coProviders.length > 0 ? (
+                {coProviders.length > 0 &&
                   coProviders.map((prov) => {
                     const catalogItem = prov.catalogPlatformId
                       ? platformsMap[prov.catalogPlatformId]
@@ -179,10 +170,12 @@ export default function TrailerModal({
                         )}
                       </span>
                     );
-                  })
-                ) : (
-                  <span className="inline-flex items-center rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-medium text-slate-300">
-                    Solo en cines / Sin suscripción streaming en Colombia aún
+                  })}
+
+                {isIptvFallback && (
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-400/50 bg-teal-500/15 px-3 py-1 text-xs font-bold text-teal-200">
+                    <Tv className="h-3.5 w-3.5 text-teal-300" />
+                    Disponible en IPTV · Próximamente en plataformas — ¡Véla ya por IPTV!
                   </span>
                 )}
               </div>
@@ -195,60 +188,64 @@ export default function TrailerModal({
             {/* Footer actions */}
             <div className="flex flex-col gap-3 border-t border-white/10 pt-4 sm:flex-row sm:items-center sm:justify-between">
               <div className="flex items-center gap-3 min-w-0">
-                {primaryCatalogPlatform && (
+                {actionPlatform && (
                   <PlatformMark
-                    platformId={primaryCatalogPlatform.id}
-                    platformName={primaryCatalogPlatform.name}
-                    logoFile={primaryCatalogPlatform.logoFile}
-                    accentColor={primaryCatalogPlatform.accentColor}
+                    platformId={actionPlatform.id}
+                    platformName={actionPlatform.name}
+                    logoFile={actionPlatform.logoFile}
+                    accentColor={actionPlatform.accentColor}
                     className="w-11 h-11"
                   />
                 )}
-                {primaryCatalogPlatform && primaryDefaultPlan ? (
+                {actionPlatform && actionDefaultPlan && (
                   <div className="min-w-0">
                     <p className="text-xs font-semibold text-white">
-                      {primaryCatalogPlatform.name} disponible en SOLTECH
+                      {isIptvFallback
+                        ? 'Disponible en IPTV (SOLTECH)'
+                        : `${actionPlatform.name} disponible en SOLTECH`}
                     </p>
                     <p className="font-mono-num text-xs text-cyan-300">
-                      {primaryDefaultPlan.label} · {formatCOP(primaryDefaultPlan.price)} COP
+                      {actionDefaultPlan.label} · {formatCOP(actionDefaultPlan.price)} COP
                     </p>
                   </div>
-                ) : (
-                  <p className="text-xs text-slate-400">
-                    Cuando llegue a una plataforma de nuestro catálogo podrás agregarla directo al combo.
-                  </p>
                 )}
               </div>
 
               <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-                <a
-                  href={youtubeWatchUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-white/5 px-3.5 py-2.5 text-xs font-semibold text-slate-200 hover:bg-white/10 transition"
-                >
-                  Abrir en YouTube <ExternalLink className="h-3.5 w-3.5" />
-                </a>
+                {youtubeWatchUrl && (
+                  <a
+                    href={youtubeWatchUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-white/5 px-3.5 py-2.5 text-xs font-semibold text-slate-200 hover:bg-white/10 transition"
+                  >
+                    Abrir en YouTube <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                )}
 
-                {primaryCatalogPlatform && primaryDefaultPlan && (
+                {actionPlatform && actionDefaultPlan && (
                   <button
                     type="button"
-                    onClick={() => handleAddCombo(primaryCatalogPlatform)}
+                    onClick={() => handleAddCombo(actionPlatform)}
                     className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold transition cursor-pointer shadow-lg ${
-                      addedPlatformId === primaryCatalogPlatform.id
+                      addedPlatformId === actionPlatform.id
                         ? 'bg-emerald-500 text-slate-950 shadow-emerald-500/25'
-                        : 'bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 hover:brightness-110 shadow-cyan-500/25'
+                        : isIptvFallback
+                          ? 'bg-gradient-to-r from-teal-400 to-emerald-500 text-slate-950 hover:brightness-110 shadow-teal-500/25'
+                          : 'bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 hover:brightness-110 shadow-cyan-500/25'
                     }`}
                   >
-                    {addedPlatformId === primaryCatalogPlatform.id ? (
+                    {addedPlatformId === actionPlatform.id ? (
                       <>
                         <Check className="h-4 w-4" />
-                        ¡{primaryCatalogPlatform.name} añadido al combo!
+                        ¡{isIptvFallback ? 'IPTV' : actionPlatform.name} añadido al combo!
                       </>
                     ) : (
                       <>
                         <ShoppingBag className="h-4 w-4" />
-                        Agregar {primaryCatalogPlatform.name} al combo
+                        {isIptvFallback
+                          ? 'Agregar IPTV al combo'
+                          : `Agregar ${actionPlatform.name} al combo`}
                         <Sparkles className="h-3.5 w-3.5" />
                       </>
                     )}

@@ -1,0 +1,49 @@
+name: Update TMDB Trending Data
+
+on:
+  schedule:
+    # Se ejecuta automáticamente cada 24 horas (06:00 UTC / 01:00 AM Colombia)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  update-tmdb:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch TMDB trends, trailers & CO providers
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/update-tmdb.mjs
+
+      - name: Commit and push updated JSON if changed
+        id: commit_json
+        run: |
+          if git diff --quiet public/data/tmdb-trending.json && [ -z "$(git ls-files --others --exclude-standard public/data/tmdb-trending.json)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Sin cambios nuevos en public/data/tmdb-trending.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/tmdb-trending.json
+          git commit -m "chore(tmdb): update daily trending CO catalog"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger GitHub Pages redeploy
+        if: steps.commit_json.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main

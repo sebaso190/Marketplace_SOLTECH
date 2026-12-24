@@ -5,6 +5,9 @@ export interface CartItemLike {
   id: string;
   name: string;
   planLabel: string;
+  modality?: string;
+  durationLabel?: string;
+  promoPercent?: number;
   unitPrice: number;
   baseUnitPrice?: number;
   isCombo?: boolean;
@@ -17,7 +20,13 @@ export interface CartSummary {
   subtotal: number;
   /** Suma tras promo semanal/paquete, antes de aplicar el % por combo */
   subtotalAfterItemPromos: number;
-  /** Ahorro generado por promo semanal o combos pre-armados */
+  /** Ahorro por promoción semanal (ej. Disney+ -20%) */
+  weeklyPromoSavings: number;
+  /** Etiqueta legible de las promos semanales aplicadas */
+  weeklyPromoLabel: string;
+  /** Ahorro por paquetes/combos pre-armados */
+  packagePromoSavings: number;
+  /** Ahorro total por promos de ítems (semanal + paquetes) */
   promoSavings: number;
   /** Ahorro adicional por el nivel de combo en el carrito */
   comboSavings: number;
@@ -61,18 +70,32 @@ export function getNextTierForCount(uniqueCount: number): ComboTier | null {
 export function calculateCartSummary(items: CartItemLike[]): CartSummary {
   let subtotal = 0;
   let subtotalAfterItemPromos = 0;
+  let weeklyPromoSavings = 0;
+  let packagePromoSavings = 0;
   let eligibleComboBase = 0;
   let totalCount = 0;
   const uniqueIds = new Set<string>();
+  const weeklyPromoLabels = new Set<string>();
 
   for (const item of items) {
     const qty = Math.max(0, item.quantity || 0);
     const baseUnit = item.baseUnitPrice ?? item.unitPrice;
     const isPreMadeCombo = Boolean(item.isCombo ?? item.id?.startsWith('combo-'));
+    const itemDiff = Math.max(0, (baseUnit - item.unitPrice) * qty);
 
     subtotal += baseUnit * qty;
     subtotalAfterItemPromos += item.unitPrice * qty;
     totalCount += qty;
+
+    if (itemDiff > 0) {
+      if (isPreMadeCombo) {
+        packagePromoSavings += itemDiff;
+      } else {
+        weeklyPromoSavings += itemDiff;
+        const pct = item.promoPercent ? ` -${item.promoPercent}%` : '';
+        weeklyPromoLabels.add(`${item.name}${pct}`);
+      }
+    }
 
     if (!isPreMadeCombo && qty > 0) {
       uniqueIds.add(item.id);
@@ -86,7 +109,7 @@ export function calculateCartSummary(items: CartItemLike[]): CartSummary {
 
   const comboDiscountPercent = currentTier?.discountPercent || 0;
   const comboSavings = Math.round((eligibleComboBase * comboDiscountPercent) / 100);
-  const promoSavings = Math.max(0, subtotal - subtotalAfterItemPromos);
+  const promoSavings = weeklyPromoSavings + packagePromoSavings;
   const totalSavings = promoSavings + comboSavings;
   const finalTotal = Math.max(0, subtotalAfterItemPromos - comboSavings);
 
@@ -114,6 +137,9 @@ export function calculateCartSummary(items: CartItemLike[]): CartSummary {
   return {
     subtotal,
     subtotalAfterItemPromos,
+    weeklyPromoSavings,
+    weeklyPromoLabel: Array.from(weeklyPromoLabels).join(', '),
+    packagePromoSavings,
     promoSavings,
     comboSavings,
     totalSavings,

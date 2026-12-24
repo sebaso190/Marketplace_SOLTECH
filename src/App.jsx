@@ -1,4 +1,4 @@
-import React, { useMemo, useState, useEffect, useCallback } from 'react';
+import React, { useMemo, useState, useEffect } from 'react';
 import { ShoppingCart } from 'lucide-react';
 import storeConfig from './data/storeConfig.json';
 import catalogData from './data/platforms.json';
@@ -10,16 +10,15 @@ import PlatformCatalog from './components/PlatformCatalog';
 import CombosAndSteps from './components/CombosAndSteps';
 import CartDrawer from './components/CartDrawer';
 import TrailerModal from './components/TrailerModal';
-import TmdbSettingsModal from './components/TmdbSettingsModal';
 import { SoltechLogo } from './components/PlatformLogos';
-import { formatCOP } from './utils/formatters';
+import {
+  formatCOP,
+  formatPlatformModality,
+  extractDurationLabel,
+} from './utils/formatters';
 import { getPromoTimeLeft, applyWeeklyPromo } from './utils/promo';
 import { calculateCartSummary } from './utils/comboDiscount';
-import {
-  getSavedTmdbKey,
-  saveTmdbKey,
-  fetchTmdbTrendingTrailers,
-} from './services/tmdb';
+import { fetchLocalTmdbTrending } from './services/tmdb';
 
 const CART_STORAGE_KEY = 'soltech_marketplace_cart_v1';
 
@@ -35,45 +34,33 @@ export default function App() {
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [selectedTrailer, setSelectedTrailer] = useState(null);
   const [selectedCategory, setSelectedCategory] = useState('Todas');
+  const [quickFilterId, setQuickFilterId] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
 
-  // TMDB live trends state
-  const [tmdbKeyInfo, setTmdbKeyInfo] = useState(() => getSavedTmdbKey());
+  // TMDB trends loaded from public/data/tmdb-trending.json (with local fallback)
   const [trailers, setTrailers] = useState(trailersData.featured);
   const [isTmdbLive, setIsTmdbLive] = useState(false);
-  const [isSyncingTmdb, setIsSyncingTmdb] = useState(false);
-  const [lastSyncedAt, setLastSyncedAt] = useState(null);
-  const [isTmdbModalOpen, setIsTmdbModalOpen] = useState(false);
-
-  const syncTmdb = useCallback(async (apiKey, forceRefresh = false) => {
-    if (!apiKey) {
-      setTrailers(trailersData.featured);
-      setIsTmdbLive(false);
-      setLastSyncedAt(null);
-      return;
-    }
-    setIsSyncingTmdb(true);
-    try {
-      const result = await fetchTmdbTrendingTrailers(apiKey, { forceRefresh });
-      if (result?.items?.length) {
-        setTrailers(result.items);
-        setIsTmdbLive(true);
-        setLastSyncedAt(result.syncedAt);
-      }
-    } finally {
-      setIsSyncingTmdb(false);
-    }
-  }, []);
+  const [tmdbUpdatedAt, setTmdbUpdatedAt] = useState(null);
 
   useEffect(() => {
-    if (tmdbKeyInfo.key) {
-      syncTmdb(tmdbKeyInfo.key).catch(() => {
-        // Fallback silencioso a trailers.json si la key almacenada falla
+    let active = true;
+    fetchLocalTmdbTrending()
+      .then((result) => {
+        if (!active) return;
+        setTrailers(result.items);
+        setIsTmdbLive(true);
+        setTmdbUpdatedAt(result.updatedAt);
+      })
+      .catch(() => {
+        if (!active) return;
         setTrailers(trailersData.featured);
         setIsTmdbLive(false);
+        setTmdbUpdatedAt(null);
       });
-    }
-  }, [tmdbKeyInfo.key, syncTmdb]);
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     try {
@@ -118,6 +105,8 @@ export default function App() {
     if (!selectedPlan) return;
     const cartKey = `${platform.id}-${selectedPlan.id}`;
     const baseUnitPrice = selectedPlan.originalPrice ?? selectedPlan.price;
+    const modality = formatPlatformModality(platform.screenInfo, selectedPlan.label, false);
+    const durationLabel = extractDurationLabel(selectedPlan);
 
     setCart((prev) => {
       const existing = prev.find((item) => item.cartKey === cartKey);
@@ -128,6 +117,9 @@ export default function App() {
                 ...item,
                 unitPrice: selectedPlan.price,
                 baseUnitPrice,
+                modality,
+                durationLabel,
+                promoPercent: selectedPlan.promoPercent || 0,
                 isCombo: false,
                 quantity: item.quantity + 1,
               }
@@ -141,6 +133,9 @@ export default function App() {
           id: platform.id,
           name: platform.name,
           planLabel: selectedPlan.label,
+          modality,
+          durationLabel,
+          promoPercent: selectedPlan.promoPercent || 0,
           unitPrice: selectedPlan.price,
           baseUnitPrice,
           isCombo: false,
@@ -154,12 +149,20 @@ export default function App() {
   const handleAddComboToCart = (combo) => {
     const cartKey = `${combo.id}-1m`;
     const baseUnitPrice = combo.regularPrice1m ?? combo.price1m;
+    const modality = formatPlatformModality('', combo.description, true);
     setCart((prev) => {
       const existing = prev.find((item) => item.cartKey === cartKey);
       if (existing) {
         return prev.map((item) =>
           item.cartKey === cartKey
-            ? { ...item, baseUnitPrice, isCombo: true, quantity: item.quantity + 1 }
+            ? {
+                ...item,
+                baseUnitPrice,
+                modality,
+                durationLabel: '1 Mes',
+                isCombo: true,
+                quantity: item.quantity + 1,
+              }
             : item
         );
       }
@@ -170,6 +173,8 @@ export default function App() {
           id: combo.id,
           name: combo.name,
           planLabel: combo.description,
+          modality,
+          durationLabel: '1 Mes',
           unitPrice: combo.price1m,
           baseUnitPrice,
           isCombo: true,
@@ -196,36 +201,79 @@ export default function App() {
 
   const handleClearCart = () => setCart([]);
 
-  const handleSaveAndSyncTmdb = async (newKey) => {
-    await syncTmdb(newKey, true);
-    saveTmdbKey(newKey);
-    setTmdbKeyInfo({ key: newKey, source: 'local' });
-  };
+  const normalizedCart = useMemo(() => {
+    return cart.map((item) => {
+      const isCombo = Boolean(item.isCombo ?? item.id?.startsWith('combo-'));
+      if (isCombo) {
+        return {
+          ...item,
+          isCombo: true,
+          modality: item.modality || formatPlatformModality('', item.planLabel, true),
+          durationLabel: item.durationLabel || '1 Mes',
+        };
+      }
+      const catalogPlatform = platformsMap[item.id];
+      const matchedPlan = catalogPlatform?.plans?.find(
+        (p) => `${item.id}-${p.id}` === item.cartKey || p.label === item.planLabel
+      );
+      if (!catalogPlatform || !matchedPlan) {
+        return {
+          ...item,
+          isCombo: false,
+          modality: item.modality || formatPlatformModality('', item.planLabel, false),
+          durationLabel: item.durationLabel || extractDurationLabel({ label: item.planLabel }),
+        };
+      }
+      return {
+        ...item,
+        isCombo: false,
+        unitPrice: matchedPlan.price,
+        baseUnitPrice: matchedPlan.originalPrice ?? matchedPlan.price,
+        promoPercent: matchedPlan.promoPercent || 0,
+        modality: formatPlatformModality(catalogPlatform.screenInfo, matchedPlan.label, false),
+        durationLabel: extractDurationLabel(matchedPlan),
+      };
+    });
+  }, [cart, platformsMap]);
 
-  const handleResetTmdb = () => {
-    saveTmdbKey('');
-    setTmdbKeyInfo({ key: '', source: 'none' });
-    setTrailers(trailersData.featured);
-    setIsTmdbLive(false);
-    setLastSyncedAt(null);
-  };
-
-  const cartSummary = useMemo(() => calculateCartSummary(cart), [cart]);
+  const cartSummary = useMemo(() => calculateCartSummary(normalizedCart), [normalizedCart]);
   const cartPlatformIds = useMemo(
     () =>
       new Set(
-        cart
-          .filter((item) => !(item.isCombo ?? item.id?.startsWith('combo-')))
+        normalizedCart
+          .filter((item) => !item.isCombo)
           .map((item) => item.id)
       ),
-    [cart]
+    [normalizedCart]
   );
 
   const cartCount = cartSummary.totalCount;
   const cartTotal = cartSummary.finalTotal;
 
+  const handleSelectCategory = (category) => {
+    setSelectedCategory(category);
+    const mapByCategory = {
+      Todas: 'all',
+      'Deportes y TV': 'sports',
+      'Cine y Series': 'movies',
+      'Música y Video': 'music',
+    };
+    setQuickFilterId(mapByCategory[category] || '');
+  };
+
+  const handleSelectQuickFilter = (chip) => {
+    setQuickFilterId(chip.id);
+    if (chip.targetCategory) {
+      setSelectedCategory(chip.targetCategory);
+    }
+    const targetEl = document.getElementById(chip.targetSection);
+    if (targetEl) {
+      targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
-    <div id="top" className="min-h-screen overflow-x-hidden bg-[#06070b] bg-cyber-grid text-slate-100 flex flex-col">
+    <div id="top" className="min-h-screen overflow-x-clip bg-[#06070b] bg-cyber-grid text-slate-100 flex flex-col">
       <Navbar
         brandName={storeConfig.brandName}
         shortBrand={storeConfig.shortBrand}
@@ -234,6 +282,8 @@ export default function App() {
         onOpenCart={() => setIsCartOpen(true)}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
+        activeQuickFilter={quickFilterId}
+        onSelectQuickFilter={handleSelectQuickFilter}
       />
 
       <main className="flex-1">
@@ -244,15 +294,13 @@ export default function App() {
           onWatchTrailer={(trailer) => setSelectedTrailer(trailer)}
           onAddToCart={handleAddPlatformToCart}
           isTmdbLive={isTmdbLive}
-          isSyncingTmdb={isSyncingTmdb}
-          onRefreshTmdb={() => syncTmdb(tmdbKeyInfo.key, true)}
-          onOpenTmdbSettings={() => setIsTmdbModalOpen(true)}
+          tmdbUpdatedAt={tmdbUpdatedAt}
         />
 
         <PlatformCatalog
           platforms={effectivePlatforms}
           selectedCategory={selectedCategory}
-          onSelectCategory={setSelectedCategory}
+          onSelectCategory={handleSelectCategory}
           searchQuery={searchQuery}
           onSearchChange={setSearchQuery}
           onAddToCart={handleAddPlatformToCart}
@@ -273,7 +321,7 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-white/10 bg-[#05060a] py-8">
+      <footer className="border-t border-white/10 bg-[#05060a] pt-8 pb-24 sm:pb-20">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
           <div className="flex items-center gap-3">
             <SoltechLogo className="w-8 h-8" />
@@ -293,17 +341,35 @@ export default function App() {
         </div>
       </footer>
 
-      {/* Floating mobile cart pill */}
-      {cartCount > 0 && !isCartOpen && (
+      {/* Fixed Floating Cart Button (bottom-right corner) */}
+      {!isCartOpen && (
         <button
           type="button"
           onClick={() => setIsCartOpen(true)}
-          className="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 rounded-2xl border border-cyan-300/40 bg-gradient-to-r from-cyan-400 to-blue-500 px-4 py-3 text-sm font-extrabold text-slate-950 shadow-2xl shadow-cyan-500/30 sm:hidden cursor-pointer"
+          aria-label={`Abrir carrito (${cartCount} ítems, total ${formatCOP(cartTotal)})`}
+          className={`fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 flex items-center gap-2.5 rounded-2xl border px-4 py-3 text-sm font-extrabold shadow-2xl transition active:scale-95 touch-manipulation cursor-pointer ${
+            cartCount > 0
+              ? 'border-cyan-300/60 bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 shadow-cyan-500/35 hover:brightness-110'
+              : 'border-white/15 bg-slate-900/95 text-white backdrop-blur-xl shadow-black/50 hover:border-cyan-400/50'
+          }`}
         >
-          <ShoppingCart className="h-4 w-4" />
-          <span>{cartCount}</span>
-          <span>·</span>
-          <span className="font-mono-num">{formatCOP(cartTotal)}</span>
+          <span className="relative flex items-center justify-center">
+            <ShoppingCart className={`h-5 w-5 ${cartCount > 0 ? 'text-slate-950' : 'text-cyan-400'}`} />
+            <span
+              className={`font-mono-num -top-2 -right-2.5 absolute flex h-4 min-w-4 items-center justify-center rounded-full px-1 text-[10px] font-bold ${
+                cartCount > 0 ? 'bg-slate-950 text-cyan-300' : 'bg-cyan-500/20 text-cyan-300'
+              }`}
+            >
+              {cartCount}
+            </span>
+          </span>
+          <span className="pl-1 text-xs font-bold">
+            {cartCount === 1 ? '1 ítem' : `${cartCount} ítems`}
+          </span>
+          <span className="opacity-50">·</span>
+          <span className="font-mono-num text-sm font-extrabold">
+            {formatCOP(cartTotal)}
+          </span>
         </button>
       )}
 
@@ -316,23 +382,11 @@ export default function App() {
         onAddToCart={handleAddPlatformToCart}
       />
 
-      {/* TMDB Settings Modal */}
-      <TmdbSettingsModal
-        isOpen={isTmdbModalOpen}
-        onClose={() => setIsTmdbModalOpen(false)}
-        currentKey={tmdbKeyInfo.key}
-        keySource={tmdbKeyInfo.source}
-        isLive={isTmdbLive}
-        lastSyncedAt={lastSyncedAt}
-        onSaveAndSync={handleSaveAndSyncTmdb}
-        onResetToLocal={handleResetTmdb}
-      />
-
       {/* Cart Drawer */}
       <CartDrawer
         isOpen={isCartOpen}
         onClose={() => setIsCartOpen(false)}
-        items={cart}
+        items={normalizedCart}
         cartSummary={cartSummary}
         onUpdateQty={handleUpdateQty}
         onRemoveItem={handleRemoveItem}
