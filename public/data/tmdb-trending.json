@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:55:51.791Z",
+  "updatedAt": "2026-12-25T12:50:40.226Z",
   "source": "tmdb-github-actions",
   "items": [
     {
@@ -49,35 +49,26 @@
       "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever."
     },
     {
-      "id": "tmdb-movie-1457866",
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "platformId": "netflix",
-      "platformName": "Netflix",
-      "coFlatrateProviders": [
-        {
-          "providerId": 8,
-          "name": "Netflix",
-          "catalogPlatformId": "netflix",
-          "accentColor": "#E50914",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
+      "id": "tmdb-tv-224377",
+      "title": "Harry Potter",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
       "badge": "TOP SEMANAL TMDB",
-      "type": "Película / Tráiler",
+      "type": "Serie en Tendencia",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.4",
+      "rating": "7.2",
       "genres": [
-        "Suspenso",
-        "Comedia",
-        "Drama"
+        "Sci-Fi & Fantasía",
+        "Acción y Aventura"
       ],
-      "accentColor": "#E50914",
-      "youtubeId": "Iy7l-Y2BAwk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Iy7l-Y2BAwk?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
-      "synopsis": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia."
+      "accentColor": "#06B6D4",
+      "youtubeId": "Hrp973JwGD4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Hrp973JwGD4?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
+      "synopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
     },
     {
       "id": "tmdb-movie-940009",
@@ -109,6 +100,37 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
       "synopsis": "En la retrofuturista Metropia, el investigador privado Ray Gunn queda envuelto en un caso que incluye muerte, áliens... y a una celebridad multifacética."
+    },
+    {
+      "id": "tmdb-movie-1457866",
+      "title": "Las nuevas desventuras de Cliff Booth",
+      "platformId": "netflix",
+      "platformName": "Netflix",
+      "coFlatrateProviders": [
+        {
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
+      "badge": "ESTRENO / CORTO",
+      "type": "Película / Tráiler",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.4",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Crimen"
+      ],
+      "accentColor": "#E50914",
+      "youtubeId": "Iy7l-Y2BAwk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Iy7l-Y2BAwk?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
+      "synopsis": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia."
     },
     {
       "id": "tmdb-movie-969681",
@@ -149,27 +171,6 @@
       "synopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
     },
     {
-      "id": "tmdb-tv-337372",
-      "title": "Eşref Tek",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
-      "badge": "ESTRENO / CORTO",
-      "type": "Serie en Tendencia",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "8.8",
-      "genres": [
-        "Drama"
-      ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "McbQb0OTFLI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/McbQb0OTFLI?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "synopsis": "Título en tendencia esta semana en cartelera / próximos estrenos."
-    },
-    {
       "id": "tmdb-movie-1368337",
       "title": "La Odisea",
       "platformId": null,
@@ -193,26 +194,27 @@
       "synopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
     },
     {
-      "id": "tmdb-tv-224377",
-      "title": "Harry Potter",
+      "id": "tmdb-movie-1117898",
+      "title": "El gato con sombrero",
       "platformId": null,
       "platformName": "En cines / Sin streaming CO",
       "coFlatrateProviders": [],
       "badge": "ESTRENO / CORTO",
-      "type": "Serie en Tendencia",
+      "type": "Película / Tráiler",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.5",
+      "rating": "7.1",
       "genres": [
-        "Sci-Fi & Fantasía",
-        "Acción y Aventura"
+        "Animación",
+        "Fantasía",
+        "Aventura"
       ],
       "accentColor": "#06B6D4",
-      "youtubeId": "Hrp973JwGD4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Hrp973JwGD4?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/mXFq1Njk2qSIIe2ujTSQL4Mz55y.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
-      "synopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
+      "youtubeId": "O64eGC9l9Ig",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/O64eGC9l9Ig?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/s1ROQLMLPUzED76XqBdgG6ymGrf.jpg",
+      "synopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad."
     }
   ]
 }
