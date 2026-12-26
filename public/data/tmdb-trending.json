@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:50:40.226Z",
+  "updatedAt": "2026-12-26T12:08:14.777Z",
   "source": "tmdb-github-actions",
   "items": [
     {
@@ -26,6 +26,28 @@
       "synopsis": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado."
     },
     {
+      "id": "tmdb-tv-224377",
+      "title": "Harry Potter",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "TOP SEMANAL TMDB",
+      "type": "Serie en Tendencia",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.2",
+      "genres": [
+        "Sci-Fi & Fantasía",
+        "Acción y Aventura"
+      ],
+      "accentColor": "#06B6D4",
+      "youtubeId": "Hrp973JwGD4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Hrp973JwGD4?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zy6sHYOk3o46jZ0h1AVdpHNV9xD.jpg",
+      "synopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
+    },
+    {
       "id": "tmdb-movie-1170608",
       "title": "Duna: Parte tres",
       "platformId": null,
@@ -47,59 +69,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qvbjgZjq4DPNHX2LGaXO6wGrchm.jpg",
       "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever."
-    },
-    {
-      "id": "tmdb-tv-224377",
-      "title": "Harry Potter",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
-      "badge": "TOP SEMANAL TMDB",
-      "type": "Serie en Tendencia",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "7.2",
-      "genres": [
-        "Sci-Fi & Fantasía",
-        "Acción y Aventura"
-      ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "Hrp973JwGD4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Hrp973JwGD4?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
-      "synopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
-    },
-    {
-      "id": "tmdb-movie-940009",
-      "title": "Ray Gunn",
-      "platformId": "netflix",
-      "platformName": "Netflix",
-      "coFlatrateProviders": [
-        {
-          "providerId": 8,
-          "name": "Netflix",
-          "catalogPlatformId": "netflix",
-          "accentColor": "#E50914",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "badge": "ESTRENO / CORTO",
-      "type": "Película / Tráiler",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "7.9",
-      "genres": [
-        "Animación",
-        "Ciencia Ficción",
-        "Crimen"
-      ],
-      "accentColor": "#E50914",
-      "youtubeId": "kemzuDmvABg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/kemzuDmvABg?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-      "synopsis": "En la retrofuturista Metropia, el investigador privado Ray Gunn queda envuelto en un caso que incluye muerte, áliens... y a una celebridad multifacética."
     },
     {
       "id": "tmdb-movie-1457866",
@@ -131,6 +100,59 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
       "synopsis": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia."
+    },
+    {
+      "id": "tmdb-movie-1562642",
+      "title": "El Ángel Guardián",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "ESTRENO / CORTO",
+      "type": "Película / Tráiler",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "8.1",
+      "genres": [
+        "Acción",
+        "Suspenso"
+      ],
+      "accentColor": "#06B6D4",
+      "youtubeId": "VNLJ7fRyqQs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VNLJ7fRyqQs?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+      "synopsis": "Henry «Fitz» Fitzgerald ha pasado años viviendo discretamente, al margen de la sociedad y ocultando un pasado del que muy pocos saben algo. Sin embargo, cuando una poderosa corporación extranjera llega a su localidad natal con la intención de apoderarse de las tierras de sus vecinos para obtener un beneficio económico descomunal, Fitz se ve obligado a revelar quién es en realidad: un exsoldado de las Fuerzas Especiales y desarrollador de armamento avanzado. Provisto de tecnología experimental, letales habilidades de combate y un inquebrantable código de justicia, Fitz emprende una guerra en solitario contra un enemigo que jamás lo vio venir."
+    },
+    {
+      "id": "tmdb-movie-940009",
+      "title": "Ray Gunn",
+      "platformId": "netflix",
+      "platformName": "Netflix",
+      "coFlatrateProviders": [
+        {
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
+      "badge": "ESTRENO / CORTO",
+      "type": "Película / Tráiler",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.9",
+      "genres": [
+        "Animación",
+        "Ciencia Ficción",
+        "Crimen"
+      ],
+      "accentColor": "#E50914",
+      "youtubeId": "kemzuDmvABg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kemzuDmvABg?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "synopsis": "En la retrofuturista Metropia, el investigador privado Ray Gunn queda envuelto en un caso que incluye muerte, áliens... y a una celebridad multifacética."
     },
     {
       "id": "tmdb-movie-969681",
@@ -192,29 +214,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg",
       "synopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
-    },
-    {
-      "id": "tmdb-movie-1117898",
-      "title": "El gato con sombrero",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
-      "badge": "ESTRENO / CORTO",
-      "type": "Película / Tráiler",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "7.1",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Aventura"
-      ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "O64eGC9l9Ig",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/O64eGC9l9Ig?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/s1ROQLMLPUzED76XqBdgG6ymGrf.jpg",
-      "synopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad."
     }
   ]
 }
