@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:08:14.777Z",
+  "updatedAt": "2026-12-27T12:22:13.216Z",
   "source": "tmdb-github-actions",
   "items": [
     {
@@ -21,7 +21,7 @@
       "accentColor": "#06B6D4",
       "youtubeId": "ygcH16d4v2w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ygcH16d4v2w?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
       "synopsis": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado."
     },
@@ -35,7 +35,7 @@
       "type": "Serie en Tendencia",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.2",
+      "rating": "7.7",
       "genres": [
         "Sci-Fi & Fantasía",
         "Acción y Aventura"
@@ -91,7 +91,6 @@
       "rating": "7.4",
       "genres": [
         "Comedia",
-        "Drama",
         "Crimen"
       ],
       "accentColor": "#E50914",
@@ -111,7 +110,7 @@
       "type": "Película / Tráiler",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "8.1",
+      "rating": "7.9",
       "genres": [
         "Acción",
         "Suspenso"
@@ -119,9 +118,32 @@
       "accentColor": "#06B6D4",
       "youtubeId": "VNLJ7fRyqQs",
       "embedUrl": "https://www.youtube-nocookie.com/embed/VNLJ7fRyqQs?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
       "synopsis": "Henry «Fitz» Fitzgerald ha pasado años viviendo discretamente, al margen de la sociedad y ocultando un pasado del que muy pocos saben algo. Sin embargo, cuando una poderosa corporación extranjera llega a su localidad natal con la intención de apoderarse de las tierras de sus vecinos para obtener un beneficio económico descomunal, Fitz se ve obligado a revelar quién es en realidad: un exsoldado de las Fuerzas Especiales y desarrollador de armamento avanzado. Provisto de tecnología experimental, letales habilidades de combate y un inquebrantable código de justicia, Fitz emprende una guerra en solitario contra un enemigo que jamás lo vio venir."
+    },
+    {
+      "id": "tmdb-movie-1368337",
+      "title": "La Odisea",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "ESTRENO / CORTO",
+      "type": "Película / Tráiler",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "8.0",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "accentColor": "#06B6D4",
+      "youtubeId": "8un_UztYsw0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/8un_UztYsw0?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg",
+      "synopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
     },
     {
       "id": "tmdb-movie-940009",
@@ -150,7 +172,7 @@
       "accentColor": "#E50914",
       "youtubeId": "kemzuDmvABg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/kemzuDmvABg?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
       "synopsis": "En la retrofuturista Metropia, el investigador privado Ray Gunn queda envuelto en un caso que incluye muerte, áliens... y a una celebridad multifacética."
     },
@@ -191,29 +213,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
       "synopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
-    },
-    {
-      "id": "tmdb-movie-1368337",
-      "title": "La Odisea",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
-      "badge": "ESTRENO / CORTO",
-      "type": "Película / Tráiler",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "8.0",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Fantasía"
-      ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "8un_UztYsw0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/8un_UztYsw0?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg",
-      "synopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
     }
   ]
 }
