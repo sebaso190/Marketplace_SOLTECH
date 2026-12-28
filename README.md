@@ -34,7 +34,7 @@ node scripts/update-tmdb.mjs
 
 ## Cómo actualizar precios, combos y promociones
 Edita los archivos en `src/data/`:
-- `src/data/promoConfig.ts`: promoción semanal (título, plataforma, `%` de descuento y fecha límite en UTC-5).
+- `src/data/promoConfig.ts`: calendario automático `WEEKLY_PROMOS` que rota cada semana (ciclo domingo a sábado 23:59:59 UTC-5) mediante `weekIndex % WEEKLY_PROMOS.length`.
 - `src/data/comboTiers.ts`: niveles de descuento automático por cantidad de plataformas en el carrito.
 - `src/data/platforms.json`: precios en COP, planes (`plans`) y combos (`combos`).
 - `src/data/storeConfig.json`: número de WhatsApp (`whatsappNumber`), métodos de pago y avisos.

@@ -6,14 +6,16 @@ import { formatCOP } from '../utils/formatters';
 
 export default function PlatformCatalog({
   platforms,
+  platformsMap,
+  highlightsByPlatform = {},
+  onSelectHighlight,
   selectedCategory,
   onSelectCategory,
   searchQuery,
   onSearchChange,
   onAddToCart,
-  promo,
-  promoPlatform,
-  promoTimeLeft,
+  onAddPromoPlatforms,
+  promoState,
   cartSummary,
   cartPlatformIds,
   onOpenCart,
@@ -32,8 +34,10 @@ export default function PlatformCatalog({
       const inName = p.name.toLowerCase().includes(q);
       const inHighlight = p.highlight.toLowerCase().includes(q);
       const inTitles = p.famousTitles.some((t) => t.toLowerCase().includes(q));
+      const dynamicList = highlightsByPlatform[p.id] || [];
+      const inDynamic = dynamicList.some((item) => item.title.toLowerCase().includes(q));
       const inCategory = p.category.toLowerCase().includes(q);
-      return inName || inHighlight || inTitles || inCategory;
+      return inName || inHighlight || inTitles || inDynamic || inCategory;
     });
   }, [platforms, selectedCategory, searchQuery]);
 
@@ -41,10 +45,9 @@ export default function PlatformCatalog({
     <section id="catalogo" className="scroll-mt-28 relative mx-auto max-w-7xl px-4 py-10 sm:py-12 sm:px-6 lg:px-8">
       {/* Weekly Promo Banner */}
       <WeeklyPromoBanner
-        promo={promo}
-        platform={promoPlatform}
-        timeLeft={promoTimeLeft}
-        onAddToCart={onAddToCart}
+        promoState={promoState}
+        platformsMap={platformsMap}
+        onAddPromoPlatforms={onAddPromoPlatforms}
       />
 
       {/* Header + Live Combo Progress Pill */}
@@ -130,6 +133,8 @@ export default function PlatformCatalog({
             <PlatformCard
               key={platform.id}
               platform={platform}
+              dynamicHighlights={highlightsByPlatform[platform.id] || []}
+              onSelectHighlight={onSelectHighlight}
               cartSummary={cartSummary}
               cartPlatformIds={cartPlatformIds}
               onAddToCart={onAddToCart}

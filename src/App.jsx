@@ -3,7 +3,6 @@ import { ShoppingCart } from 'lucide-react';
 import storeConfig from './data/storeConfig.json';
 import catalogData from './data/platforms.json';
 import trailersData from './data/trailers.json';
-import { weeklyPromo } from './data/promoConfig';
 import Navbar from './components/Navbar';
 import HeroShowcase from './components/HeroShowcase';
 import PlatformCatalog from './components/PlatformCatalog';
@@ -16,9 +15,12 @@ import {
   formatPlatformModality,
   extractDurationLabel,
 } from './utils/formatters';
-import { getPromoTimeLeft, applyWeeklyPromo } from './utils/promo';
+import { getCurrentWeeklyPromoState, applyWeeklyPromo } from './utils/promo';
 import { calculateCartSummary } from './utils/comboDiscount';
-import { fetchLocalTmdbTrending } from './services/tmdb';
+import {
+  fetchLocalTmdbTrending,
+  partitionTrailersBySection,
+} from './services/tmdb';
 
 const CART_STORAGE_KEY = 'soltech_marketplace_cart_v1';
 
@@ -38,7 +40,13 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState('');
 
   // TMDB trends loaded from public/data/tmdb-trending.json (with local fallback)
-  const [trailers, setTrailers] = useState(trailersData.featured);
+  const fallbackPartition = useMemo(
+    () => partitionTrailersBySection(trailersData.featured),
+    []
+  );
+  const [streamingTrailers, setStreamingTrailers] = useState(fallbackPartition.streamingItems);
+  const [cinemaTrailers, setCinemaTrailers] = useState(fallbackPartition.cinemaItems);
+  const [highlightsByPlatform, setHighlightsByPlatform] = useState({});
   const [isTmdbLive, setIsTmdbLive] = useState(false);
   const [tmdbUpdatedAt, setTmdbUpdatedAt] = useState(null);
 
@@ -47,20 +55,24 @@ export default function App() {
     fetchLocalTmdbTrending()
       .then((result) => {
         if (!active) return;
-        setTrailers(result.items);
+        setStreamingTrailers(result.streamingItems);
+        setCinemaTrailers(result.cinemaItems);
+        setHighlightsByPlatform(result.highlightsByPlatform || {});
         setIsTmdbLive(true);
         setTmdbUpdatedAt(result.updatedAt);
       })
       .catch(() => {
         if (!active) return;
-        setTrailers(trailersData.featured);
+        setStreamingTrailers(fallbackPartition.streamingItems);
+        setCinemaTrailers(fallbackPartition.cinemaItems);
+        setHighlightsByPlatform({});
         setIsTmdbLive(false);
         setTmdbUpdatedAt(null);
       });
     return () => {
       active = false;
     };
-  }, []);
+  }, [fallbackPartition]);
 
   useEffect(() => {
     try {
@@ -70,31 +82,21 @@ export default function App() {
     }
   }, [cart]);
 
-  // Weekly promo real-time countdown
-  const [promoTimeLeft, setPromoTimeLeft] = useState(() =>
-    getPromoTimeLeft(weeklyPromo.expiresAt)
-  );
+  // Automatic weekly promo rotation (Sunday -> Saturday 23:59:59 UTC-5)
+  const [promoCycle, setPromoCycle] = useState(() => getCurrentWeeklyPromoState());
 
   useEffect(() => {
-    if (!weeklyPromo.enabled) return undefined;
-    const tick = () => {
-      const next = getPromoTimeLeft(weeklyPromo.expiresAt);
-      setPromoTimeLeft(next);
-      return next.isExpired;
-    };
-    if (tick()) return undefined;
     const timer = setInterval(() => {
-      if (tick()) clearInterval(timer);
+      setPromoCycle(getCurrentWeeklyPromoState());
     }, 1000);
     return () => clearInterval(timer);
   }, []);
 
-  const isPromoCurrentlyActive =
-    weeklyPromo.enabled && weeklyPromo.discountPercent > 0 && !promoTimeLeft.isExpired;
+  const activeWeeklyPromo = promoCycle.promo;
 
   const effectivePlatforms = useMemo(() => {
-    return applyWeeklyPromo(catalogData.platforms, weeklyPromo, isPromoCurrentlyActive);
-  }, [isPromoCurrentlyActive]);
+    return applyWeeklyPromo(catalogData.platforms, activeWeeklyPromo);
+  }, [activeWeeklyPromo]);
 
   const platformsMap = useMemo(() => {
     return Object.fromEntries(effectivePlatforms.map((p) => [p.id, p]));
@@ -185,6 +187,15 @@ export default function App() {
     });
   };
 
+  const handleAddPromoPlatforms = (promoPlatforms) => {
+    promoPlatforms.forEach((platform) => {
+      const defaultPlan = platform?.plans?.[0];
+      if (platform && defaultPlan) {
+        handleAddPlatformToCart(platform, defaultPlan);
+      }
+    });
+  };
+
   const handleUpdateQty = (cartKey, nextQty) => {
     if (nextQty <= 0) {
       setCart((prev) => prev.filter((item) => item.cartKey !== cartKey));
@@ -236,7 +247,10 @@ export default function App() {
     });
   }, [cart, platformsMap]);
 
-  const cartSummary = useMemo(() => calculateCartSummary(normalizedCart), [normalizedCart]);
+  const cartSummary = useMemo(
+    () => calculateCartSummary(normalizedCart, activeWeeklyPromo),
+    [normalizedCart, activeWeeklyPromo]
+  );
   const cartPlatformIds = useMemo(
     () =>
       new Set(
@@ -288,7 +302,8 @@ export default function App() {
 
       <main className="flex-1">
         <HeroShowcase
-          trailers={trailers}
+          streamingItems={streamingTrailers}
+          cinemaItems={cinemaTrailers}
           platformsMap={platformsMap}
           tickerNotices={storeConfig.tickerNotices}
           onWatchTrailer={(trailer) => setSelectedTrailer(trailer)}
@@ -299,14 +314,16 @@ export default function App() {
 
         <PlatformCatalog
           platforms={effectivePlatforms}
+          platformsMap={platformsMap}
+          highlightsByPlatform={highlightsByPlatform}
+          onSelectHighlight={(item) => setSelectedTrailer(item)}
           selectedCategory={selectedCategory}
           onSelectCategory={handleSelectCategory}
           searchQuery={searchQuery}
           onSearchChange={setSearchQuery}
           onAddToCart={handleAddPlatformToCart}
-          promo={weeklyPromo}
-          promoPlatform={platformsMap[weeklyPromo.platformId]}
-          promoTimeLeft={promoTimeLeft}
+          onAddPromoPlatforms={handleAddPromoPlatforms}
+          promoState={promoCycle}
           cartSummary={cartSummary}
           cartPlatformIds={cartPlatformIds}
           onOpenCart={() => setIsCartOpen(true)}

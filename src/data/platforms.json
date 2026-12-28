@@ -61,6 +61,7 @@
         "Intensamente 2",
         "Fútbol & NBA ESPN"
       ],
+      "sportsTags": ["Fútbol & NBA ESPN"],
       "perks": [
         "Deportes en vivo ESPN",
         "Calidad 4K IMAX Enhanced",
@@ -89,6 +90,7 @@
         "Dune: La Profecía",
         "Champions League"
       ],
+      "sportsTags": ["Champions League"],
       "perks": [
         "Audio Dolby Atmos",
         "Estrenos recién salidos de cine",
@@ -229,6 +231,7 @@
         "Cine Latino",
         "TUDN Deportes"
       ],
+      "sportsTags": ["Liga MX en Vivo", "TUDN Deportes"],
       "perks": [
         "Contenido 100% en español",
         "Sin anuncios en plan Premium",

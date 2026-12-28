@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ShoppingBag, Check, Monitor, Zap, Tv, Info, Sparkles } from 'lucide-react';
+import { ShoppingBag, Check, Monitor, Zap, Tv, Info, Sparkles, Play } from 'lucide-react';
 import { formatCOP } from '../utils/formatters';
 import { getCardComboStatus } from '../utils/comboDiscount';
 import { PlatformMark } from './PlatformLogos';
@@ -13,6 +13,8 @@ const COMBO_TONE_CLASSES = {
 
 export default function PlatformCard({
   platform,
+  dynamicHighlights = [],
+  onSelectHighlight,
   cartSummary,
   cartPlatformIds,
   onAddToCart,
@@ -98,21 +100,55 @@ export default function PlatformCard({
           {platform.highlight}
         </p>
 
-        {/* Famous series / key features */}
-        <div className="mt-3 rounded-2xl border border-white/10 bg-slate-950/60 p-3 min-h-[112px]">
-          <div className="mb-2 flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-cyan-300">
-            <Tv className="h-3.5 w-3.5 shrink-0" />
-            Series y lo más destacado
+        {/* Famous series / dynamic TMDB CO trends */}
+        <div className="mt-3 rounded-2xl border border-white/10 bg-slate-950/60 p-3 min-h-[124px]">
+          <div className="mb-2 flex items-center justify-between gap-2 text-[10px] font-bold uppercase tracking-wider text-cyan-300">
+            <span className="inline-flex items-center gap-1.5">
+              <Tv className="h-3.5 w-3.5 shrink-0" />
+              Series y lo más destacado
+            </span>
+            {dynamicHighlights.length > 0 && (
+              <span className="font-mono-num text-[9px] font-semibold text-emerald-300/90">
+                TOP CO
+              </span>
+            )}
           </div>
           <div className="flex flex-wrap gap-1.5">
-            {platform.famousTitles.map((title) => (
-              <span
-                key={title}
-                className="rounded-lg border border-white/10 bg-white/[0.04] px-2 py-0.5 text-[11px] font-medium text-slate-200"
-              >
-                {title}
-              </span>
-            ))}
+            {dynamicHighlights.length > 0 ? (
+              <>
+                {dynamicHighlights.slice(0, 5).map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => onSelectHighlight?.(item)}
+                    title={`Ver detalle${item.youtubeId ? ' y tráiler' : ''} de ${item.title}`}
+                    className="inline-flex items-center gap-1 rounded-lg border border-white/12 bg-white/[0.05] px-2 py-0.5 text-left text-[11px] font-medium text-slate-100 hover:border-cyan-400/60 hover:bg-cyan-500/15 hover:text-cyan-200 transition cursor-pointer"
+                  >
+                    {item.youtubeId && (
+                      <Play className="h-2.5 w-2.5 shrink-0 fill-cyan-300 text-cyan-300" />
+                    )}
+                    <span className="line-clamp-1">{item.title}</span>
+                  </button>
+                ))}
+                {(platform.sportsTags || []).map((sportTag) => (
+                  <span
+                    key={sportTag}
+                    className="rounded-lg border border-emerald-400/30 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-200"
+                  >
+                    {sportTag}
+                  </span>
+                ))}
+              </>
+            ) : (
+              platform.famousTitles.map((title) => (
+                <span
+                  key={title}
+                  className="rounded-lg border border-white/10 bg-white/[0.04] px-2 py-0.5 text-[11px] font-medium text-slate-200"
+                >
+                  {title}
+                </span>
+              ))
+            )}
           </div>
         </div>
 
@@ -173,11 +209,15 @@ export default function PlatformCard({
         {/* Real-time combo status pill (uniform min-height for symmetry) */}
         <div
           className={`flex min-h-[34px] items-center justify-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-center text-[11px] font-semibold leading-tight ${
-            COMBO_TONE_CLASSES[comboStatus.highlightTone]
+            platform.weeklyComboHint
+              ? 'border-amber-400/40 bg-amber-500/10 text-amber-200'
+              : COMBO_TONE_CLASSES[comboStatus.highlightTone]
           }`}
         >
           <Sparkles className="h-3 w-3 shrink-0" />
-          <span className="truncate">{comboStatus.badgeText}</span>
+          <span className="truncate">
+            {platform.weeklyComboHint || comboStatus.badgeText}
+          </span>
         </div>
 
         <div className="flex items-center justify-between gap-2 px-0.5">

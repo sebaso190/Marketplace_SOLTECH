@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Flame, Clock, ShoppingBag, Check, Sparkles } from 'lucide-react';
+import { Flame, Clock, ShoppingBag, Check, Sparkles, Plus } from 'lucide-react';
 import { formatCOP } from '../utils/formatters';
 import { PlatformMark } from './PlatformLogos';
 
@@ -8,76 +8,93 @@ function pad2(value) {
 }
 
 export default function WeeklyPromoBanner({
-  promo,
-  platform,
-  timeLeft,
-  onAddToCart,
+  promoState,
+  platformsMap,
+  onAddPromoPlatforms,
 }) {
   const [added, setAdded] = useState(false);
 
-  if (!promo?.enabled) return null;
+  if (!promoState?.promo) return null;
 
-  if (timeLeft.isExpired) {
-    if (promo.hideWhenExpired) return null;
-    return (
-      <div className="mb-8 rounded-2xl border border-white/10 bg-slate-900/60 px-5 py-4 text-center text-sm text-slate-300">
-        {promo.expiredMessage}
-      </div>
-    );
-  }
+  const { promo, weekOfYear, days, hours, minutes, seconds } = promoState;
+  const affectedPlatforms = promo.platformIds
+    .map((id) => platformsMap[id])
+    .filter(Boolean);
 
-  if (!platform) return null;
+  if (affectedPlatforms.length === 0) return null;
 
-  const promoPlan = platform.plans?.[0];
-  if (!promoPlan) return null;
+  // Precio regular vs precio promocional de la semana (1er plan de cada plataforma afectada)
+  const regularTotal = affectedPlatforms.reduce((sum, p) => {
+    const plan = p.plans?.[0];
+    return sum + (plan?.originalPrice ?? plan?.price ?? 0);
+  }, 0);
 
-  const handleAddPromo = () => {
-    onAddToCart(platform, promoPlan);
+  const promoTotal =
+    promo.benefitType === 'combo'
+      ? Math.round(regularTotal * (1 - promo.discountPercent / 100))
+      : affectedPlatforms.reduce((sum, p) => sum + (p.plans?.[0]?.price ?? 0), 0);
+
+  const handleApplyPromo = () => {
+    onAddPromoPlatforms(affectedPlatforms);
     setAdded(true);
     setTimeout(() => setAdded(false), 1600);
   };
 
   const units = [
-    { label: 'Días', value: pad2(timeLeft.days) },
-    { label: 'Horas', value: pad2(timeLeft.hours) },
-    { label: 'Min', value: pad2(timeLeft.minutes) },
-    { label: 'Seg', value: pad2(timeLeft.seconds) },
+    { label: 'Días', value: pad2(days) },
+    { label: 'Horas', value: pad2(hours) },
+    { label: 'Min', value: pad2(minutes) },
+    { label: 'Seg', value: pad2(seconds) },
   ];
+
+  const isComboPromo = promo.benefitType === 'combo' && affectedPlatforms.length > 1;
 
   return (
     <div
-      className="glass-panel relative mb-10 overflow-hidden rounded-3xl border border-cyan-400/35 p-5 sm:p-7 shadow-2xl"
+      className="glass-panel relative mb-10 overflow-hidden rounded-3xl border border-white/15 p-5 sm:p-7 shadow-2xl"
       style={{
-        boxShadow: `0 18px 50px -22px ${platform.glowColor || 'rgba(6, 182, 212, 0.4)'}`,
+        borderColor: `${promo.accentColor}55`,
+        boxShadow: `0 18px 50px -22px ${promo.glowColor}`,
       }}
     >
-      {/* Accent glows */}
+      {/* Dynamic background gradient & glows */}
+      <div
+        className={`pointer-events-none absolute inset-0 bg-gradient-to-r ${promo.bannerGradient} opacity-65`}
+      />
       <div
         className="pointer-events-none absolute -left-16 -top-16 h-56 w-56 rounded-full blur-[95px]"
-        style={{ backgroundColor: `${platform.accentColor}40` }}
+        style={{ backgroundColor: `${promo.accentColor}38` }}
       />
-      <div className="pointer-events-none absolute -right-16 -bottom-16 h-56 w-56 rounded-full bg-purple-500/20 blur-[95px]" />
 
       <div className="relative z-10 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-        {/* Left: Badge + Platform + Copy + Price */}
+        {/* Left: Logos + Badge + Copy + Price */}
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-          <PlatformMark
-            platformId={platform.id}
-            platformName={platform.name}
-            logoFile={platform.logoFile}
-            accentColor={platform.accentColor}
-            className="w-16 h-16"
-          />
+          <div className="flex items-center gap-2 shrink-0">
+            {affectedPlatforms.map((plat, idx) => (
+              <React.Fragment key={plat.id}>
+                {idx > 0 && <Plus className="h-4 w-4 text-slate-300 shrink-0" />}
+                <PlatformMark
+                  platformId={plat.id}
+                  platformName={plat.name}
+                  logoFile={plat.logoFile}
+                  accentColor={plat.accentColor}
+                  className="w-14 h-14 sm:w-16 sm:h-16"
+                />
+              </React.Fragment>
+            ))}
+          </div>
 
           <div className="space-y-2">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-400/40 bg-amber-500/15 px-3 py-1 font-mono-num text-[11px] font-bold uppercase tracking-wider text-amber-300">
+              <span
+                className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 font-mono-num text-[11px] font-bold uppercase tracking-wider ${promo.badgeClass}`}
+              >
                 <Flame className="h-3.5 w-3.5" />
-                {promo.badge}
+                {promo.badge} · Semana {weekOfYear}
               </span>
               <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-2.5 py-1 font-mono-num text-[11px] font-bold text-emerald-300">
                 <Sparkles className="h-3 w-3" />
-                -{promo.discountPercent}% OFF
+                -{promo.discountPercent}% {isComboPromo ? 'COMBO' : 'OFF'}
               </span>
             </div>
 
@@ -85,31 +102,31 @@ export default function WeeklyPromoBanner({
               {promo.title}
             </h3>
 
-            <p className="max-w-2xl text-xs sm:text-sm text-slate-300 leading-relaxed">
+            <p className="max-w-2xl text-xs sm:text-sm text-slate-200/90 leading-relaxed">
               {promo.subtitle}
             </p>
 
             <div className="flex flex-wrap items-baseline gap-2.5 pt-0.5">
-              {promoPlan.originalPrice && (
+              {regularTotal > promoTotal && (
                 <span className="font-mono-num text-sm text-slate-400 line-through">
-                  {formatCOP(promoPlan.originalPrice)}
+                  {formatCOP(regularTotal)}
                 </span>
               )}
-              <span className="font-mono-num text-2xl sm:text-3xl font-bold text-cyan-300">
-                {formatCOP(promoPlan.price)}
+              <span className="font-mono-num text-2xl sm:text-3xl font-bold text-white">
+                {formatCOP(promoTotal)}
               </span>
-              <span className="text-xs font-semibold text-slate-400">
-                COP · {promoPlan.label}
+              <span className="text-xs font-semibold text-slate-300">
+                COP · {isComboPromo ? 'Llevando ambas plataformas' : affectedPlatforms[0].plans?.[0]?.label}
               </span>
             </div>
           </div>
         </div>
 
-        {/* Right: Real-time countdown + CTA */}
+        {/* Right: Real-time countdown (until Saturday 23:59:59 UTC-5) + CTA */}
         <div className="flex flex-col items-stretch gap-3.5 lg:items-end shrink-0">
-          <div className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-300 lg:justify-end">
-            <Clock className="h-3.5 w-3.5 text-cyan-400" />
-            <span>Termina el 26 dic · Hora Colombia (UTC-5)</span>
+          <div className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-200 lg:justify-end">
+            <Clock className="h-3.5 w-3.5 text-cyan-300" />
+            <span>Cierra el sábado 23:59:59 (Hora Colombia)</span>
           </div>
 
           <div className="grid grid-cols-4 gap-2">
@@ -130,7 +147,7 @@ export default function WeeklyPromoBanner({
 
           <button
             type="button"
-            onClick={handleAddPromo}
+            onClick={handleApplyPromo}
             className={`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-bold transition cursor-pointer shadow-lg ${
               added
                 ? 'bg-emerald-500 text-slate-950 shadow-emerald-500/25'
@@ -140,12 +157,14 @@ export default function WeeklyPromoBanner({
             {added ? (
               <>
                 <Check className="h-4 w-4" />
-                ¡Promo añadida al carrito!
+                {isComboPromo ? '¡Combo semanal añadido!' : '¡Promo añadida al carrito!'}
               </>
             ) : (
               <>
                 <ShoppingBag className="h-4 w-4" />
-                Aprovechar -{promo.discountPercent}% · {formatCOP(promoPlan.price)}
+                {isComboPromo
+                  ? `Aprovechar combo (-${promo.discountPercent}%) · ${formatCOP(promoTotal)}`
+                  : `Aprovechar -${promo.discountPercent}% · ${formatCOP(promoTotal)}`}
               </>
             )}
           </button>

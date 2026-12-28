@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Fetch TMDB trends, trailers & CO providers
+      - name: Fetch TMDB trending, discover CO streaming & trailers
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: node scripts/update-tmdb.mjs

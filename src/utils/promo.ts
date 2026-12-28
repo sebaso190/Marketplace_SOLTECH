@@ -1,56 +1,113 @@
-import type { WeeklyPromoConfig } from '../data/promoConfig';
+import { WEEKLY_PROMOS, type WeeklyPromoItem } from '../data/promoConfig';
 
-export interface PromoTimeLeft {
-  totalMs: number;
+const COLOMBIA_UTC_OFFSET_MS = 5 * 60 * 60 * 1000; // UTC-5 (Colombia sin horario de verano)
+const ONE_DAY_MS = 24 * 60 * 60 * 1000;
+
+export interface PromoCycleState {
+  promo: WeeklyPromoItem;
+  weekIndex: number;
+  weekOfYear: number;
+  expiresAtMs: number;
   days: number;
   hours: number;
   minutes: number;
   seconds: number;
-  isExpired: boolean;
 }
 
-export function getPromoTimeLeft(expiresAt: string, nowMs = Date.now()): PromoTimeLeft {
-  const targetMs = new Date(expiresAt).getTime();
-  if (Number.isNaN(targetMs)) {
-    return { totalMs: 0, days: 0, hours: 0, minutes: 0, seconds: 0, isExpired: true };
-  }
+/**
+ * Calcula la semana actual en hora Colombia (UTC-5) bajo ciclo Domingo -> Sábado 23:59:59,
+ * selecciona la promoción usando (weekIndex % WEEKLY_PROMOS.length) y devuelve la cuenta regresiva.
+ */
+export function getCurrentWeeklyPromoState(nowMs = Date.now()): PromoCycleState {
+  const coWallMs = nowMs - COLOMBIA_UTC_OFFSET_MS;
+  const coDate = new Date(coWallMs);
 
-  const diff = targetMs - nowMs;
-  if (diff <= 0) {
-    return { totalMs: 0, days: 0, hours: 0, minutes: 0, seconds: 0, isExpired: true };
-  }
+  const year = coDate.getUTCFullYear();
+  const month = coDate.getUTCMonth();
+  const dayOfMonth = coDate.getUTCDate();
+  const dayOfWeek = coDate.getUTCDay(); // 0 = Domingo ... 6 = Sábado
 
-  const totalSeconds = Math.floor(diff / 1000);
+  // Días desde época UNIX en calendario Colombia; +4 alinea Domingo 1970-01-04 al inicio de semana
+  const coDaysSinceEpoch = Math.floor(Date.UTC(year, month, dayOfMonth) / ONE_DAY_MS);
+  const weekIndex = Math.floor((coDaysSinceEpoch + 4) / 7);
+
+  // Semana del año calendario (domingo a sábado) para mostrar referencia al usuario
+  const startOfYearDays = Math.floor(Date.UTC(year, 0, 1) / ONE_DAY_MS);
+  const startOfYearDow = new Date(Date.UTC(year, 0, 1)).getUTCDay();
+  const dayOfYear = coDaysSinceEpoch - startOfYearDays;
+  const weekOfYear = Math.floor((dayOfYear + startOfYearDow) / 7) + 1;
+
+  // Cierre exacto: próximo sábado (o hoy mismo si ya es sábado) a las 23:59:59.999 hora Colombia (UTC-5)
+  const daysUntilSaturday = 6 - dayOfWeek;
+  const saturdayEndCoWallMs = Date.UTC(
+    year,
+    month,
+    dayOfMonth + daysUntilSaturday,
+    23,
+    59,
+    59,
+    999
+  );
+  const expiresAtMs = saturdayEndCoWallMs + COLOMBIA_UTC_OFFSET_MS;
+
+  const remainingMs = Math.max(0, expiresAtMs - nowMs);
+  const totalSeconds = Math.floor(remainingMs / 1000);
   const days = Math.floor(totalSeconds / 86400);
   const hours = Math.floor((totalSeconds % 86400) / 3600);
   const minutes = Math.floor((totalSeconds % 3600) / 60);
   const seconds = totalSeconds % 60;
 
+  const safeIndex =
+    ((weekIndex % WEEKLY_PROMOS.length) + WEEKLY_PROMOS.length) % WEEKLY_PROMOS.length;
+  const promo = WEEKLY_PROMOS[safeIndex];
+
   return {
-    totalMs: diff,
+    promo,
+    weekIndex,
+    weekOfYear,
+    expiresAtMs,
     days,
     hours,
     minutes,
     seconds,
-    isExpired: false,
   };
 }
 
-export function isPromoActive(promo: WeeklyPromoConfig, nowMs = Date.now()): boolean {
-  if (!promo.enabled || promo.discountPercent <= 0) return false;
-  return !getPromoTimeLeft(promo.expiresAt, nowMs).isExpired;
+export interface PlanLike {
+  id: string;
+  label: string;
+  shortLabel?: string;
+  price: number;
+  savingsBadge?: string;
+  note?: string;
+  originalPrice?: number;
+  promoPercent?: number;
 }
 
-export function applyWeeklyPromo<T extends { id: string; plans?: Array<{ id: string; label: string; shortLabel?: string; price: number; savingsBadge?: string; note?: string }> }>(
+export interface PlatformLike {
+  id: string;
+  plans?: PlanLike[];
+  [key: string]: unknown;
+}
+
+export function applyWeeklyPromo<T extends PlatformLike>(
   platforms: T[],
-  promo: WeeklyPromoConfig,
-  active: boolean
+  promo: WeeklyPromoItem | null
 ): T[] {
-  if (!active) return platforms;
+  if (!promo || promo.discountPercent <= 0) return platforms;
+
+  const affected = new Set(promo.platformIds);
 
   return platforms.map((platform) => {
-    if (platform.id !== promo.platformId || !platform.plans?.length) {
+    if (!affected.has(platform.id) || !platform.plans?.length) {
       return platform;
+    }
+
+    if (promo.benefitType === 'combo') {
+      return {
+        ...platform,
+        weeklyComboHint: `Promo semanal: -${promo.discountPercent}% en combo`,
+      };
     }
 
     const factor = 1 - promo.discountPercent / 100;

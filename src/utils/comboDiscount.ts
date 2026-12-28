@@ -1,4 +1,5 @@
 import { COMBO_TIERS, type ComboTier } from '../data/comboTiers';
+import type { WeeklyPromoItem } from '../data/promoConfig';
 
 export interface CartItemLike {
   cartKey: string;
@@ -16,37 +17,22 @@ export interface CartItemLike {
 }
 
 export interface CartSummary {
-  /** Suma de precios regulares antes de promo semanal y descuento por combo */
   subtotal: number;
-  /** Suma tras promo semanal/paquete, antes de aplicar el % por combo */
   subtotalAfterItemPromos: number;
-  /** Ahorro por promoción semanal (ej. Disney+ -20%) */
   weeklyPromoSavings: number;
-  /** Etiqueta legible de las promos semanales aplicadas */
   weeklyPromoLabel: string;
-  /** Ahorro por paquetes/combos pre-armados */
+  weeklyComboActive: boolean;
   packagePromoSavings: number;
-  /** Ahorro total por promos de ítems (semanal + paquetes) */
   promoSavings: number;
-  /** Ahorro adicional por el nivel de combo en el carrito */
   comboSavings: number;
-  /** Ahorro total combinado en COP */
   totalSavings: number;
-  /** Total final a pagar en COP */
   finalTotal: number;
-  /** Total de unidades en el carrito */
   totalCount: number;
-  /** Cantidad de plataformas individuales distintas en el carrito */
   uniquePlatformCount: number;
-  /** Nivel de combo actual (o null si aún no alcanza el mínimo) */
   currentTier: ComboTier | null;
-  /** Siguiente nivel de combo disponible (o null si ya alcanzó el máximo) */
   nextTier: ComboTier | null;
-  /** Porcentaje de progreso de 0 a 100 para la barra dinámica */
   progressPercent: number;
-  /** Plataformas restantes para el siguiente nivel */
   platformsNeededForNext: number;
-  /** Mensaje dinámico para la barra de progreso */
   progressMessage: string;
 }
 
@@ -67,12 +53,15 @@ export function getNextTierForCount(uniqueCount: number): ComboTier | null {
   return SORTED_TIERS.find((tier) => tier.minPlatforms > uniqueCount) || null;
 }
 
-export function calculateCartSummary(items: CartItemLike[]): CartSummary {
+export function calculateCartSummary(
+  items: CartItemLike[],
+  activeWeeklyPromo?: WeeklyPromoItem | null
+): CartSummary {
   let subtotal = 0;
   let subtotalAfterItemPromos = 0;
   let weeklyPromoSavings = 0;
   let packagePromoSavings = 0;
-  let eligibleComboBase = 0;
+  let eligibleTierBase = 0;
   let totalCount = 0;
   const uniqueIds = new Set<string>();
   const weeklyPromoLabels = new Set<string>();
@@ -99,7 +88,44 @@ export function calculateCartSummary(items: CartItemLike[]): CartSummary {
 
     if (!isPreMadeCombo && qty > 0) {
       uniqueIds.add(item.id);
-      eligibleComboBase += item.unitPrice * qty;
+    }
+  }
+
+  // Si la promoción semanal es de tipo 'combo' y todas sus plataformas están en el carrito:
+  let weeklyComboActive = false;
+  let weeklyComboDiscountAmount = 0;
+  const weeklyComboIds = new Set<string>();
+
+  if (
+    activeWeeklyPromo &&
+    activeWeeklyPromo.benefitType === 'combo' &&
+    activeWeeklyPromo.platformIds.length > 0 &&
+    activeWeeklyPromo.platformIds.every((id) => uniqueIds.has(id))
+  ) {
+    weeklyComboActive = true;
+    activeWeeklyPromo.platformIds.forEach((id) => weeklyComboIds.add(id));
+
+    for (const item of items) {
+      const isPreMadeCombo = Boolean(item.isCombo ?? item.id?.startsWith('combo-'));
+      if (!isPreMadeCombo && item.quantity > 0 && weeklyComboIds.has(item.id)) {
+        weeklyComboDiscountAmount += Math.round(
+          (item.unitPrice * item.quantity * activeWeeklyPromo.discountPercent) / 100
+        );
+      }
+    }
+
+    if (weeklyComboDiscountAmount > 0) {
+      weeklyPromoSavings += weeklyComboDiscountAmount;
+      weeklyPromoLabels.add(`${activeWeeklyPromo.title}`);
+    }
+  }
+
+  // El combo escalonado general aplica a las plataformas individuales que no usaron el combo semanal
+  for (const item of items) {
+    const qty = Math.max(0, item.quantity || 0);
+    const isPreMadeCombo = Boolean(item.isCombo ?? item.id?.startsWith('combo-'));
+    if (!isPreMadeCombo && qty > 0 && !(weeklyComboActive && weeklyComboIds.has(item.id))) {
+      eligibleTierBase += item.unitPrice * qty;
     }
   }
 
@@ -108,10 +134,13 @@ export function calculateCartSummary(items: CartItemLike[]): CartSummary {
   const nextTier = getNextTierForCount(uniquePlatformCount);
 
   const comboDiscountPercent = currentTier?.discountPercent || 0;
-  const comboSavings = Math.round((eligibleComboBase * comboDiscountPercent) / 100);
+  const comboSavings = Math.round((eligibleTierBase * comboDiscountPercent) / 100);
   const promoSavings = weeklyPromoSavings + packagePromoSavings;
   const totalSavings = promoSavings + comboSavings;
-  const finalTotal = Math.max(0, subtotalAfterItemPromos - comboSavings);
+  const finalTotal = Math.max(
+    0,
+    subtotalAfterItemPromos - weeklyComboDiscountAmount - comboSavings
+  );
 
   const progressPercent = Math.min(
     100,
@@ -139,6 +168,7 @@ export function calculateCartSummary(items: CartItemLike[]): CartSummary {
     subtotalAfterItemPromos,
     weeklyPromoSavings,
     weeklyPromoLabel: Array.from(weeklyPromoLabels).join(', '),
+    weeklyComboActive,
     packagePromoSavings,
     promoSavings,
     comboSavings,
