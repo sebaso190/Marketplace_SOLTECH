@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:22:13.216Z",
+  "updatedAt": "2026-12-28T15:08:01.710Z",
   "source": "tmdb-github-actions",
   "items": [
     {
@@ -21,26 +21,41 @@
       "accentColor": "#06B6D4",
       "youtubeId": "ygcH16d4v2w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ygcH16d4v2w?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
       "synopsis": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado."
     },
     {
       "id": "tmdb-tv-224377",
       "title": "Harry Potter",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
+      "platformId": "max",
+      "platformName": "MAX (HBO)",
+      "coFlatrateProviders": [
+        {
+          "providerId": 1899,
+          "name": "MAX (HBO)",
+          "catalogPlatformId": "max",
+          "accentColor": "#3B82F6",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+        },
+        {
+          "providerId": 339,
+          "name": "MovistarTV",
+          "catalogPlatformId": null,
+          "accentColor": "#64748B",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
+        }
+      ],
       "badge": "TOP SEMANAL TMDB",
       "type": "Serie en Tendencia",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.7",
+      "rating": "7.9",
       "genres": [
         "Sci-Fi & Fantasía",
         "Acción y Aventura"
       ],
-      "accentColor": "#06B6D4",
+      "accentColor": "#3B82F6",
       "youtubeId": "Hrp973JwGD4",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Hrp973JwGD4?autoplay=1&rel=0&playsinline=1",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
@@ -71,8 +86,75 @@
       "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever."
     },
     {
+      "id": "tmdb-movie-1300968",
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "ESTRENO / CORTO",
+      "type": "Película / Tráiler",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.6",
+      "genres": [
+        "Ciencia Ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "accentColor": "#06B6D4",
+      "youtubeId": "Mk-IAUhX4IQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Mk-IAUhX4IQ?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+      "synopsis": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya cobertura transformará para siempre la forma en que Panem vive los Juegos."
+    },
+    {
+      "id": "tmdb-movie-1248832",
+      "title": "Digger",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "ESTRENO / CORTO",
+      "type": "Película / Tráiler",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.4",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "accentColor": "#06B6D4",
+      "youtubeId": "UYvoJ-hCGxc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UYvoJ-hCGxc?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/oIrTl4UIlGvbMV1iicpgxjTMYPw.jpg",
+      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desatado lo destruya todo."
+    },
+    {
+      "id": "tmdb-movie-1567605",
+      "title": "Ebenezer: Los fantasmas de Navidad",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "ESTRENO / CORTO",
+      "type": "Película / Tráiler",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.5",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ],
+      "accentColor": "#06B6D4",
+      "youtubeId": "IM9WKWE3jXc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/IM9WKWE3jXc?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg",
+      "synopsis": "Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentar su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención."
+    },
+    {
       "id": "tmdb-movie-1457866",
-      "title": "Las nuevas desventuras de Cliff Booth",
+      "title": "Las Nuevas Desventuras de Cliff Booth",
       "platformId": "netflix",
       "platformName": "Netflix",
       "coFlatrateProviders": [
@@ -81,7 +163,7 @@
           "name": "Netflix",
           "catalogPlatformId": "netflix",
           "accentColor": "#E50914",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         }
       ],
       "badge": "ESTRENO / CORTO",
@@ -110,7 +192,7 @@
       "type": "Película / Tráiler",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.9",
+      "rating": "7.7",
       "genres": [
         "Acción",
         "Suspenso"
@@ -118,101 +200,9 @@
       "accentColor": "#06B6D4",
       "youtubeId": "VNLJ7fRyqQs",
       "embedUrl": "https://www.youtube-nocookie.com/embed/VNLJ7fRyqQs?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
       "synopsis": "Henry «Fitz» Fitzgerald ha pasado años viviendo discretamente, al margen de la sociedad y ocultando un pasado del que muy pocos saben algo. Sin embargo, cuando una poderosa corporación extranjera llega a su localidad natal con la intención de apoderarse de las tierras de sus vecinos para obtener un beneficio económico descomunal, Fitz se ve obligado a revelar quién es en realidad: un exsoldado de las Fuerzas Especiales y desarrollador de armamento avanzado. Provisto de tecnología experimental, letales habilidades de combate y un inquebrantable código de justicia, Fitz emprende una guerra en solitario contra un enemigo que jamás lo vio venir."
-    },
-    {
-      "id": "tmdb-movie-1368337",
-      "title": "La Odisea",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
-      "badge": "ESTRENO / CORTO",
-      "type": "Película / Tráiler",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "8.0",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Fantasía"
-      ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "8un_UztYsw0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/8un_UztYsw0?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg",
-      "synopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
-    },
-    {
-      "id": "tmdb-movie-940009",
-      "title": "Ray Gunn",
-      "platformId": "netflix",
-      "platformName": "Netflix",
-      "coFlatrateProviders": [
-        {
-          "providerId": 8,
-          "name": "Netflix",
-          "catalogPlatformId": "netflix",
-          "accentColor": "#E50914",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "badge": "ESTRENO / CORTO",
-      "type": "Película / Tráiler",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "7.9",
-      "genres": [
-        "Animación",
-        "Ciencia Ficción",
-        "Crimen"
-      ],
-      "accentColor": "#E50914",
-      "youtubeId": "kemzuDmvABg",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/kemzuDmvABg?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-      "synopsis": "En la retrofuturista Metropia, el investigador privado Ray Gunn queda envuelto en un caso que incluye muerte, áliens... y a una celebridad multifacética."
-    },
-    {
-      "id": "tmdb-movie-969681",
-      "title": "Spider-Man: Un nuevo día",
-      "platformId": "max",
-      "platformName": "MAX (HBO)",
-      "coFlatrateProviders": [
-        {
-          "providerId": 1899,
-          "name": "MAX (HBO)",
-          "catalogPlatformId": "max",
-          "accentColor": "#3B82F6",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
-        },
-        {
-          "providerId": 339,
-          "name": "MovistarTV",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/kxUmV9TCZHfukpVOMuN90Jibbnm.png"
-        }
-      ],
-      "badge": "ESTRENO / CORTO",
-      "type": "Película / Tráiler",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "8.4",
-      "genres": [
-        "Ciencia Ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "accentColor": "#3B82F6",
-      "youtubeId": "QXibcL7-XbU",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/QXibcL7-XbU?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
-      "synopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
     }
   ]
 }
