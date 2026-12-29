@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:19:43.437Z",
+  "updatedAt": "2026-12-29T14:14:28.968Z",
   "source": "tmdb-github-actions",
   "streamingItems": [
     {
@@ -61,7 +61,7 @@
       "type": "Película en Streaming",
       "year": "2026",
       "duration": "Solo ficha",
-      "rating": "5.0",
+      "rating": "5.1",
       "genres": [
         "Comedia",
         "Suspenso",
@@ -73,6 +73,39 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4v4Hbkbqphg2MuLmMrgFaqdfBUk.jpg",
       "synopsis": "Una mujer y la examante de su esposo unen fuerzas para vengarse, pero su caótico plan termina convirtiéndose en un conmovedor viaje hacia la amistad y la autoaceptación."
+    },
+    {
+      "id": "tmdb-tv-2661",
+      "title": "Kamen Rider",
+      "mediaType": "tv",
+      "section": "streaming",
+      "platformId": "crunchyroll",
+      "platformName": "Crunchyroll",
+      "coFlatrateProviders": [
+        {
+          "providerId": 1968,
+          "name": "Crunchyroll",
+          "catalogPlatformId": "crunchyroll",
+          "accentColor": "#F47521",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
+        }
+      ],
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "1971",
+      "duration": "Tráiler HD",
+      "rating": "6.4",
+      "genres": [
+        "Acción y Aventura",
+        "Sci-Fi & Fantasía",
+        "Drama"
+      ],
+      "accentColor": "#F47521",
+      "youtubeId": "FY4TBfTLPEM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/FY4TBfTLPEM?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
+      "synopsis": "Una de las series japonesas más populares del género Tokusatsu. Se trata de un guerrero biónico con aspecto de langosta, que combate el mal a bordo de su motocicleta Cyclone. El mundo está plagado de agentes de Shocker, una organización terrorista cuyo plan es la dominación del mundo. Shocker secuestra a sus víctimas y las transforma en mutantes y les lava el cerebro. Sin embargo, una de sus víctimas es rescatada, su nombre es Takeshi Hongo y es quien asume la identidad de Kamen Rider Ichigo. Más tarde, Shocker secuestraría a Hayato Ichimonji para transformarlo en un cyborg y derrotar a Kamen Rider Ichigo, pero éste lo rescata, e Ichimonji se convierte en su compañero Kamen Rider Nigo."
     },
     {
       "id": "tmdb-tv-549",
@@ -112,39 +145,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bvy6AowxJp5jGhEMlpwesFFYXBL.jpg",
       "synopsis": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas."
-    },
-    {
-      "id": "tmdb-tv-2661",
-      "title": "Kamen Rider",
-      "mediaType": "tv",
-      "section": "streaming",
-      "platformId": "crunchyroll",
-      "platformName": "Crunchyroll",
-      "coFlatrateProviders": [
-        {
-          "providerId": 1968,
-          "name": "Crunchyroll",
-          "catalogPlatformId": "crunchyroll",
-          "accentColor": "#F47521",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
-        }
-      ],
-      "badge": "SERIE TOP EN CO",
-      "type": "Serie en Streaming",
-      "year": "1971",
-      "duration": "Tráiler HD",
-      "rating": "6.4",
-      "genres": [
-        "Acción y Aventura",
-        "Sci-Fi & Fantasía",
-        "Drama"
-      ],
-      "accentColor": "#F47521",
-      "youtubeId": "FY4TBfTLPEM",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/FY4TBfTLPEM?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
-      "synopsis": "Una de las series japonesas más populares del género Tokusatsu. Se trata de un guerrero biónico con aspecto de langosta, que combate el mal a bordo de su motocicleta Cyclone. El mundo está plagado de agentes de Shocker, una organización terrorista cuyo plan es la dominación del mundo. Shocker secuestra a sus víctimas y las transforma en mutantes y les lava el cerebro. Sin embargo, una de sus víctimas es rescatada, su nombre es Takeshi Hongo y es quien asume la identidad de Kamen Rider Ichigo. Más tarde, Shocker secuestraría a Hayato Ichimonji para transformarlo en un cyborg y derrotar a Kamen Rider Ichigo, pero éste lo rescata, e Ichimonji se convierte en su compañero Kamen Rider Nigo."
     },
     {
       "id": "tmdb-movie-771",
@@ -233,119 +233,26 @@
       "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
     },
     {
-      "id": "tmdb-tv-456",
-      "title": "Los Simpson",
+      "id": "tmdb-tv-37606",
+      "title": "El increíble mundo de Gumball",
       "mediaType": "tv",
       "section": "streaming",
-      "platformId": "disney",
-      "platformName": "Disney+",
+      "platformId": "netflix",
+      "platformName": "Netflix",
       "coFlatrateProviders": [
         {
-          "providerId": 337,
-          "name": "Disney+",
-          "catalogPlatformId": "disney",
-          "accentColor": "#06B6D4",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-        }
-      ],
-      "badge": "SERIE TOP EN CO",
-      "type": "Serie en Streaming",
-      "year": "1989",
-      "duration": "Tráiler HD",
-      "rating": "8.0",
-      "genres": [
-        "Animación",
-        "Comedia"
-      ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "_jgYEYERYFQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/_jgYEYERYFQ?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/mpizUstxJmMbgMwc8MDEXQ6kXTP.jpg",
-      "synopsis": "La familia Simpson (Homero, Marge, Bart, Lisa y Maggie), y un reparto virtual de miles, viven aventuras cotidianas en Springfield, una ciudad estadounidense promedio."
-    },
-    {
-      "id": "tmdb-tv-4614",
-      "title": "NCIS: Criminología Naval",
-      "mediaType": "tv",
-      "section": "streaming",
-      "platformId": "prime",
-      "platformName": "Prime Video",
-      "coFlatrateProviders": [
-        {
-          "providerId": 119,
-          "name": "Prime Video",
-          "catalogPlatformId": "prime",
-          "accentColor": "#00A8E1",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
-        {
-          "providerId": 337,
-          "name": "Disney+",
-          "catalogPlatformId": "disney",
-          "accentColor": "#06B6D4",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-        },
-        {
-          "providerId": 531,
-          "name": "Paramount+",
-          "catalogPlatformId": "paramount",
-          "accentColor": "#2563EB",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/vwr41qF1boRccLUnglH9c5tO12R.png"
-        },
-        {
-          "providerId": 1853,
-          "name": "Apple TV+",
-          "catalogPlatformId": "appletv",
-          "accentColor": "#A855F7",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
-        }
-      ],
-      "badge": "SERIE TOP EN CO",
-      "type": "Serie en Streaming",
-      "year": "2003",
-      "duration": "Tráiler HD",
-      "rating": "7.6",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Acción y Aventura"
-      ],
-      "accentColor": "#00A8E1",
-      "youtubeId": "Uj8YV_nGBk0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Uj8YV_nGBk0?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/i5dZG5SJ7NuApNneDDeJdz3k0Dl.jpg",
-      "synopsis": "Un equipo de agentes especiales del Servicio de Investigación Criminal de la Marina de los Estados Unidos, liderados por el agente especial Leroy Jethro Gibbs (Mark Harmon), investiga los crímenes que se cometen dentro del Cuerpo Naval. Entre los casos está la muerte del ayudante del maletín nuclear del presidente, una situación explosiva a bordo de un buque de guerra de la Armada y la muerte de un famoso durante un show de televisión en una base del cuerpo de marines... La serie nació como un spin-off de algunos personajes presentados previamente en la serie \"JAG: Alerta roja\"."
-    },
-    {
-      "id": "tmdb-tv-1399",
-      "title": "Juego De Tronos",
-      "mediaType": "tv",
-      "section": "streaming",
-      "platformId": "max",
-      "platformName": "MAX (HBO)",
-      "coFlatrateProviders": [
         {
           "providerId": 1899,
           "name": "MAX (HBO)",
           "catalogPlatformId": "max",
           "accentColor": "#3B82F6",
           "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
-        },
-        {
-          "providerId": 339,
-          "name": "MovistarTV",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-        },
-        {
-          "providerId": 467,
-          "name": "DIRECTV GO",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/vFE0LyMpf0nvdicxuvgk3ZoGLgL.png"
         }
       ],
       "badge": "SERIE TOP EN CO",
@@ -354,31 +261,96 @@
       "duration": "Tráiler HD",
       "rating": "8.5",
       "genres": [
-        "Sci-Fi & Fantasía",
-        "Drama",
-        "Acción y Aventura"
+        "Animación",
+        "Familia",
+        "Sci-Fi & Fantasía"
       ],
-      "accentColor": "#3B82F6",
-      "youtubeId": "kDIlADvnC_s",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/kDIlADvnC_s?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/6eEYfJtcJQ6e6J2lzkgzUDShR6V.jpg",
-      "synopsis": "En un mundo fantástico y en un contexto medieval varias familias, relativas a la nobleza, se disputan el poder para dominar el territorio ficticio de Poniente (Westeros) y tomar el control de los Siete Reinos desde el Trono de Hierro, lugar donde el rey ejerce el poder."
+      "accentColor": "#E50914",
+      "youtubeId": "v27QcfOoonI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/v27QcfOoonI?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/al3wD1MqEfwifOBBFnBM5uOl9OT.jpg",
+      "synopsis": "La serie gira en torno a la vida de un gato azul llamado Gumball Watterson y sus frecuentes travesuras en la ficticia ciudad estadounidense de Elmore, acompañado por su hermano adoptivo y mejor amigo, Darwin. Otros miembros de la familia Watterson son: una conejita rosada e intelectual hermana menor, Anaís; un conejo holgazán como su padre, Richard; y su madre Nicole, una gata, quienes a menudo se ven involucrados en las aventuras de Gumball. Gumball y sus hermanos asisten a la escuela \"Elmore Junior School\" (Escuela primaria de Elmore), donde, a lo largo de la serie, interactúan con sus varios compañeros, principalmente con el interés amoroso de Gumball, Penny."
     },
     {
-      "id": "tmdb-movie-969681",
-      "title": "Spider-Man: Un nuevo día",
-      "mediaType": "movie",
+      "id": "tmdb-tv-15226",
+      "title": "C.I.D",
+      "mediaType": "tv",
       "section": "streaming",
-      "platformId": "max",
-      "platformName": "MAX (HBO)",
+      "platformId": "netflix",
+      "platformName": "Netflix",
       "coFlatrateProviders": [
         {
-          "providerId": 1899,
-          "name": "MAX (HBO)",
-          "catalogPlatformId": "max",
-          "accentColor": "#3B82F6",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+        }
+      ],
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "1998",
+      "duration": "Tráiler HD",
+      "rating": "5.4",
+      "genres": [
+        "Acción y Aventura",
+        "Crimen",
+        "Drama"
+      ],
+      "accentColor": "#E50914",
+      "youtubeId": "7FzohPmliGs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/7FzohPmliGs?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+      "synopsis": "Un equipo de hombres y mujeres comprometidos con la investigación de crímenes lo arriesgará todo para resolver los más oscuros casos de Bombay."
+    },
+    {
+      "id": "tmdb-tv-82596",
+      "title": "Emily en París",
+      "mediaType": "tv",
+      "section": "streaming",
+      "platformId": "netflix",
+      "platformName": "Netflix",
+      "coFlatrateProviders": [
+        {
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+        }
+      ],
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "2020",
+      "duration": "Tráiler HD",
+      "rating": "7.5",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "accentColor": "#E50914",
+      "youtubeId": "-3AzYTdtaXU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/-3AzYTdtaXU?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
+      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir un trabajo soñado en París."
+    },
+    {
+      "id": "tmdb-tv-60572",
+      "title": "Pokémon",
+      "mediaType": "tv",
+      "section": "streaming",
+      "platformId": "netflix",
+      "platformName": "Netflix",
+      "coFlatrateProviders": [
+        {
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
         {
           "providerId": 339,
@@ -388,22 +360,22 @@
           "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
         }
       ],
-      "badge": "PELÍCULA TOP EN CO",
-      "type": "Película en Streaming",
-      "year": "2026",
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "1997",
       "duration": "Tráiler HD",
-      "rating": "8.4",
+      "rating": "8.0",
       "genres": [
-        "Ciencia Ficción",
-        "Acción",
-        "Aventura"
+        "Animación",
+        "Acción y Aventura",
+        "Sci-Fi & Fantasía"
       ],
-      "accentColor": "#3B82F6",
-      "youtubeId": "QXibcL7-XbU",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/QXibcL7-XbU?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
-      "synopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
+      "accentColor": "#E50914",
+      "youtubeId": "kfgfQPA6oPI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kfgfQPA6oPI?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/w57GROjoeTJktLIlINOMYjMJmnZ.jpg",
+      "synopsis": "La serie narra las aventuras del joven entrenador Pokemon de diez años Ash Ketchum, que decide comenzar su aventura para llegar a convertirse un día en un gran Maestro de Pokemon. Para ello deberá recorrer distintas regiones, capturar cuantos más Pokemon pueda, y conseguir las medallas de gimnasio necesarias y así participar en la Liga Pokemon, ganarla y así estar un paso más cerca de convertirse en Maestro Pokemon. Para ello cuenta con la ayuda de Pikachu, su primer Pokemon, que obtuvo de manos del Profesor Oak. En su recorrido conocerá y hará nuevos amigos, que le acompañarán y ayudarán para conseguir alcanzar su sueño."
     }
   ],
   "cinemaItems": [
@@ -428,46 +400,9 @@
       "accentColor": "#14B8A6",
       "youtubeId": "ygcH16d4v2w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ygcH16d4v2w?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
       "synopsis": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado."
-    },
-    {
-      "id": "tmdb-tv-224377",
-      "title": "Harry Potter",
-      "platformId": "max",
-      "platformName": "MAX (HBO)",
-      "coFlatrateProviders": [
-        {
-          "providerId": 1899,
-          "name": "MAX (HBO)",
-          "catalogPlatformId": "max",
-          "accentColor": "#3B82F6",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
-        },
-        {
-          "providerId": 339,
-          "name": "MovistarTV",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-        }
-      ],
-      "badge": "TOP SEMANAL TMDB",
-      "type": "Serie en Tendencia",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "7.9",
-      "genres": [
-        "Sci-Fi & Fantasía",
-        "Acción y Aventura"
-      ],
-      "accentColor": "#3B82F6",
-      "youtubeId": "Hrp973JwGD4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Hrp973JwGD4?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/zy6sHYOk3o46jZ0h1AVdpHNV9xD.jpg",
-      "synopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
     },
     {
       "id": "tmdb-movie-1170608",
@@ -531,10 +466,10 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.5",
+      "rating": "7.4",
       "genres": [
         "Comedia",
-        "Crimen"
+        "Drama"
       ],
       "accentColor": "#14B8A6",
       "youtubeId": "UYvoJ-hCGxc",
@@ -568,6 +503,30 @@
       "synopsis": "Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentar su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención."
     },
     {
+      "id": "tmdb-movie-1562642",
+      "title": "El Ángel Guardián",
+      "mediaType": "movie",
+      "section": "cinema",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "ESTRENO / RECIENTE",
+      "type": "Estreno de Cine",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.7",
+      "genres": [
+        "Acción",
+        "Suspenso"
+      ],
+      "accentColor": "#14B8A6",
+      "youtubeId": "VNLJ7fRyqQs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VNLJ7fRyqQs?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+      "synopsis": "Henry «Fitz» Fitzgerald ha pasado años viviendo discretamente, al margen de la sociedad y ocultando un pasado del que muy pocos saben algo. Sin embargo, cuando una poderosa corporación extranjera llega a su localidad natal con la intención de apoderarse de las tierras de sus vecinos para obtener un beneficio económico descomunal, Fitz se ve obligado a revelar quién es en realidad: un exsoldado de las Fuerzas Especiales y desarrollador de armamento avanzado. Provisto de tecnología experimental, letales habilidades de combate y un inquebrantable código de justicia, Fitz emprende una guerra en solitario contra un enemigo que jamás lo vio venir."
+    },
+    {
       "id": "tmdb-movie-1368337",
       "title": "La Odisea",
       "mediaType": "movie",
@@ -593,8 +552,8 @@
       "synopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
     },
     {
-      "id": "tmdb-movie-1562642",
-      "title": "El Ángel Guardián",
+      "id": "tmdb-movie-1145110",
+      "title": "किंग",
       "mediaType": "movie",
       "section": "cinema",
       "platformId": null,
@@ -604,40 +563,17 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.7",
+      "rating": "5.7",
       "genres": [
         "Acción",
         "Suspenso"
       ],
       "accentColor": "#14B8A6",
-      "youtubeId": "VNLJ7fRyqQs",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/VNLJ7fRyqQs?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
-      "synopsis": "Henry «Fitz» Fitzgerald ha pasado años viviendo discretamente, al margen de la sociedad y ocultando un pasado del que muy pocos saben algo. Sin embargo, cuando una poderosa corporación extranjera llega a su localidad natal con la intención de apoderarse de las tierras de sus vecinos para obtener un beneficio económico descomunal, Fitz se ve obligado a revelar quién es en realidad: un exsoldado de las Fuerzas Especiales y desarrollador de armamento avanzado. Provisto de tecnología experimental, letales habilidades de combate y un inquebrantable código de justicia, Fitz emprende una guerra en solitario contra un enemigo que jamás lo vio venir."
-    },
-    {
-      "id": "tmdb-movie-1421903",
-      "title": "Werwulf",
-      "mediaType": "movie",
-      "section": "cinema",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
-      "badge": "ESTRENO / RECIENTE",
-      "type": "Estreno de Cine",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "7.6",
-      "genres": [
-        "Terror"
-      ],
-      "accentColor": "#14B8A6",
-      "youtubeId": "v7D9ebpUTLw",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/v7D9ebpUTLw?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7EzkEMmXhS0w6F4yxiQjnzKqPxK.jpg",
-      "synopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior."
+      "youtubeId": "6AEju7_sZxg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/6AEju7_sZxg?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "synopsis": "Estreno reciente en cartelera. ¡Míralo ya por IPTV mientras llega a plataformas!"
     }
   ],
   "items": [
@@ -700,7 +636,7 @@
       "type": "Película en Streaming",
       "year": "2026",
       "duration": "Solo ficha",
-      "rating": "5.0",
+      "rating": "5.1",
       "genres": [
         "Comedia",
         "Suspenso",
@@ -712,6 +648,39 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4v4Hbkbqphg2MuLmMrgFaqdfBUk.jpg",
       "synopsis": "Una mujer y la examante de su esposo unen fuerzas para vengarse, pero su caótico plan termina convirtiéndose en un conmovedor viaje hacia la amistad y la autoaceptación."
+    },
+    {
+      "id": "tmdb-tv-2661",
+      "title": "Kamen Rider",
+      "mediaType": "tv",
+      "section": "streaming",
+      "platformId": "crunchyroll",
+      "platformName": "Crunchyroll",
+      "coFlatrateProviders": [
+        {
+          "providerId": 1968,
+          "name": "Crunchyroll",
+          "catalogPlatformId": "crunchyroll",
+          "accentColor": "#F47521",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
+        }
+      ],
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "1971",
+      "duration": "Tráiler HD",
+      "rating": "6.4",
+      "genres": [
+        "Acción y Aventura",
+        "Sci-Fi & Fantasía",
+        "Drama"
+      ],
+      "accentColor": "#F47521",
+      "youtubeId": "FY4TBfTLPEM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/FY4TBfTLPEM?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
+      "synopsis": "Una de las series japonesas más populares del género Tokusatsu. Se trata de un guerrero biónico con aspecto de langosta, que combate el mal a bordo de su motocicleta Cyclone. El mundo está plagado de agentes de Shocker, una organización terrorista cuyo plan es la dominación del mundo. Shocker secuestra a sus víctimas y las transforma en mutantes y les lava el cerebro. Sin embargo, una de sus víctimas es rescatada, su nombre es Takeshi Hongo y es quien asume la identidad de Kamen Rider Ichigo. Más tarde, Shocker secuestraría a Hayato Ichimonji para transformarlo en un cyborg y derrotar a Kamen Rider Ichigo, pero éste lo rescata, e Ichimonji se convierte en su compañero Kamen Rider Nigo."
     },
     {
       "id": "tmdb-tv-549",
@@ -751,39 +720,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bvy6AowxJp5jGhEMlpwesFFYXBL.jpg",
       "synopsis": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas."
-    },
-    {
-      "id": "tmdb-tv-2661",
-      "title": "Kamen Rider",
-      "mediaType": "tv",
-      "section": "streaming",
-      "platformId": "crunchyroll",
-      "platformName": "Crunchyroll",
-      "coFlatrateProviders": [
-        {
-          "providerId": 1968,
-          "name": "Crunchyroll",
-          "catalogPlatformId": "crunchyroll",
-          "accentColor": "#F47521",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
-        }
-      ],
-      "badge": "SERIE TOP EN CO",
-      "type": "Serie en Streaming",
-      "year": "1971",
-      "duration": "Tráiler HD",
-      "rating": "6.4",
-      "genres": [
-        "Acción y Aventura",
-        "Sci-Fi & Fantasía",
-        "Drama"
-      ],
-      "accentColor": "#F47521",
-      "youtubeId": "FY4TBfTLPEM",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/FY4TBfTLPEM?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
-      "synopsis": "Una de las series japonesas más populares del género Tokusatsu. Se trata de un guerrero biónico con aspecto de langosta, que combate el mal a bordo de su motocicleta Cyclone. El mundo está plagado de agentes de Shocker, una organización terrorista cuyo plan es la dominación del mundo. Shocker secuestra a sus víctimas y las transforma en mutantes y les lava el cerebro. Sin embargo, una de sus víctimas es rescatada, su nombre es Takeshi Hongo y es quien asume la identidad de Kamen Rider Ichigo. Más tarde, Shocker secuestraría a Hayato Ichimonji para transformarlo en un cyborg y derrotar a Kamen Rider Ichigo, pero éste lo rescata, e Ichimonji se convierte en su compañero Kamen Rider Nigo."
     },
     {
       "id": "tmdb-movie-771",
@@ -872,119 +808,26 @@
       "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
     },
     {
-      "id": "tmdb-tv-456",
-      "title": "Los Simpson",
+      "id": "tmdb-tv-37606",
+      "title": "El increíble mundo de Gumball",
       "mediaType": "tv",
       "section": "streaming",
-      "platformId": "disney",
-      "platformName": "Disney+",
+      "platformId": "netflix",
+      "platformName": "Netflix",
       "coFlatrateProviders": [
         {
-          "providerId": 337,
-          "name": "Disney+",
-          "catalogPlatformId": "disney",
-          "accentColor": "#06B6D4",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-        }
-      ],
-      "badge": "SERIE TOP EN CO",
-      "type": "Serie en Streaming",
-      "year": "1989",
-      "duration": "Tráiler HD",
-      "rating": "8.0",
-      "genres": [
-        "Animación",
-        "Comedia"
-      ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "_jgYEYERYFQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/_jgYEYERYFQ?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/mpizUstxJmMbgMwc8MDEXQ6kXTP.jpg",
-      "synopsis": "La familia Simpson (Homero, Marge, Bart, Lisa y Maggie), y un reparto virtual de miles, viven aventuras cotidianas en Springfield, una ciudad estadounidense promedio."
-    },
-    {
-      "id": "tmdb-tv-4614",
-      "title": "NCIS: Criminología Naval",
-      "mediaType": "tv",
-      "section": "streaming",
-      "platformId": "prime",
-      "platformName": "Prime Video",
-      "coFlatrateProviders": [
-        {
-          "providerId": 119,
-          "name": "Prime Video",
-          "catalogPlatformId": "prime",
-          "accentColor": "#00A8E1",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
-        {
-          "providerId": 337,
-          "name": "Disney+",
-          "catalogPlatformId": "disney",
-          "accentColor": "#06B6D4",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-        },
-        {
-          "providerId": 531,
-          "name": "Paramount+",
-          "catalogPlatformId": "paramount",
-          "accentColor": "#2563EB",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/vwr41qF1boRccLUnglH9c5tO12R.png"
-        },
-        {
-          "providerId": 1853,
-          "name": "Apple TV+",
-          "catalogPlatformId": "appletv",
-          "accentColor": "#A855F7",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
-        }
-      ],
-      "badge": "SERIE TOP EN CO",
-      "type": "Serie en Streaming",
-      "year": "2003",
-      "duration": "Tráiler HD",
-      "rating": "7.6",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Acción y Aventura"
-      ],
-      "accentColor": "#00A8E1",
-      "youtubeId": "Uj8YV_nGBk0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Uj8YV_nGBk0?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/i5dZG5SJ7NuApNneDDeJdz3k0Dl.jpg",
-      "synopsis": "Un equipo de agentes especiales del Servicio de Investigación Criminal de la Marina de los Estados Unidos, liderados por el agente especial Leroy Jethro Gibbs (Mark Harmon), investiga los crímenes que se cometen dentro del Cuerpo Naval. Entre los casos está la muerte del ayudante del maletín nuclear del presidente, una situación explosiva a bordo de un buque de guerra de la Armada y la muerte de un famoso durante un show de televisión en una base del cuerpo de marines... La serie nació como un spin-off de algunos personajes presentados previamente en la serie \"JAG: Alerta roja\"."
-    },
-    {
-      "id": "tmdb-tv-1399",
-      "title": "Juego De Tronos",
-      "mediaType": "tv",
-      "section": "streaming",
-      "platformId": "max",
-      "platformName": "MAX (HBO)",
-      "coFlatrateProviders": [
         {
           "providerId": 1899,
           "name": "MAX (HBO)",
           "catalogPlatformId": "max",
           "accentColor": "#3B82F6",
           "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
-        },
-        {
-          "providerId": 339,
-          "name": "MovistarTV",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-        },
-        {
-          "providerId": 467,
-          "name": "DIRECTV GO",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/vFE0LyMpf0nvdicxuvgk3ZoGLgL.png"
         }
       ],
       "badge": "SERIE TOP EN CO",
@@ -993,31 +836,96 @@
       "duration": "Tráiler HD",
       "rating": "8.5",
       "genres": [
-        "Sci-Fi & Fantasía",
-        "Drama",
-        "Acción y Aventura"
+        "Animación",
+        "Familia",
+        "Sci-Fi & Fantasía"
       ],
-      "accentColor": "#3B82F6",
-      "youtubeId": "kDIlADvnC_s",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/kDIlADvnC_s?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/6eEYfJtcJQ6e6J2lzkgzUDShR6V.jpg",
-      "synopsis": "En un mundo fantástico y en un contexto medieval varias familias, relativas a la nobleza, se disputan el poder para dominar el territorio ficticio de Poniente (Westeros) y tomar el control de los Siete Reinos desde el Trono de Hierro, lugar donde el rey ejerce el poder."
+      "accentColor": "#E50914",
+      "youtubeId": "v27QcfOoonI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/v27QcfOoonI?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/al3wD1MqEfwifOBBFnBM5uOl9OT.jpg",
+      "synopsis": "La serie gira en torno a la vida de un gato azul llamado Gumball Watterson y sus frecuentes travesuras en la ficticia ciudad estadounidense de Elmore, acompañado por su hermano adoptivo y mejor amigo, Darwin. Otros miembros de la familia Watterson son: una conejita rosada e intelectual hermana menor, Anaís; un conejo holgazán como su padre, Richard; y su madre Nicole, una gata, quienes a menudo se ven involucrados en las aventuras de Gumball. Gumball y sus hermanos asisten a la escuela \"Elmore Junior School\" (Escuela primaria de Elmore), donde, a lo largo de la serie, interactúan con sus varios compañeros, principalmente con el interés amoroso de Gumball, Penny."
     },
     {
-      "id": "tmdb-movie-969681",
-      "title": "Spider-Man: Un nuevo día",
-      "mediaType": "movie",
+      "id": "tmdb-tv-15226",
+      "title": "C.I.D",
+      "mediaType": "tv",
       "section": "streaming",
-      "platformId": "max",
-      "platformName": "MAX (HBO)",
+      "platformId": "netflix",
+      "platformName": "Netflix",
       "coFlatrateProviders": [
         {
-          "providerId": 1899,
-          "name": "MAX (HBO)",
-          "catalogPlatformId": "max",
-          "accentColor": "#3B82F6",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+        }
+      ],
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "1998",
+      "duration": "Tráiler HD",
+      "rating": "5.4",
+      "genres": [
+        "Acción y Aventura",
+        "Crimen",
+        "Drama"
+      ],
+      "accentColor": "#E50914",
+      "youtubeId": "7FzohPmliGs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/7FzohPmliGs?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+      "synopsis": "Un equipo de hombres y mujeres comprometidos con la investigación de crímenes lo arriesgará todo para resolver los más oscuros casos de Bombay."
+    },
+    {
+      "id": "tmdb-tv-82596",
+      "title": "Emily en París",
+      "mediaType": "tv",
+      "section": "streaming",
+      "platformId": "netflix",
+      "platformName": "Netflix",
+      "coFlatrateProviders": [
+        {
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+        }
+      ],
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "2020",
+      "duration": "Tráiler HD",
+      "rating": "7.5",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "accentColor": "#E50914",
+      "youtubeId": "-3AzYTdtaXU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/-3AzYTdtaXU?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
+      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir un trabajo soñado en París."
+    },
+    {
+      "id": "tmdb-tv-60572",
+      "title": "Pokémon",
+      "mediaType": "tv",
+      "section": "streaming",
+      "platformId": "netflix",
+      "platformName": "Netflix",
+      "coFlatrateProviders": [
+        {
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
         {
           "providerId": 339,
@@ -1027,22 +935,22 @@
           "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
         }
       ],
-      "badge": "PELÍCULA TOP EN CO",
-      "type": "Película en Streaming",
-      "year": "2026",
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "1997",
       "duration": "Tráiler HD",
-      "rating": "8.4",
+      "rating": "8.0",
       "genres": [
-        "Ciencia Ficción",
-        "Acción",
-        "Aventura"
+        "Animación",
+        "Acción y Aventura",
+        "Sci-Fi & Fantasía"
       ],
-      "accentColor": "#3B82F6",
-      "youtubeId": "QXibcL7-XbU",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/QXibcL7-XbU?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
-      "synopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
+      "accentColor": "#E50914",
+      "youtubeId": "kfgfQPA6oPI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kfgfQPA6oPI?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/w57GROjoeTJktLIlINOMYjMJmnZ.jpg",
+      "synopsis": "La serie narra las aventuras del joven entrenador Pokemon de diez años Ash Ketchum, que decide comenzar su aventura para llegar a convertirse un día en un gran Maestro de Pokemon. Para ello deberá recorrer distintas regiones, capturar cuantos más Pokemon pueda, y conseguir las medallas de gimnasio necesarias y así participar en la Liga Pokemon, ganarla y así estar un paso más cerca de convertirse en Maestro Pokemon. Para ello cuenta con la ayuda de Pikachu, su primer Pokemon, que obtuvo de manos del Profesor Oak. En su recorrido conocerá y hará nuevos amigos, que le acompañarán y ayudarán para conseguir alcanzar su sueño."
     },
     {
       "id": "tmdb-movie-1003596",
@@ -1065,7 +973,7 @@
       "accentColor": "#14B8A6",
       "youtubeId": "ygcH16d4v2w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ygcH16d4v2w?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
       "synopsis": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado."
     },
@@ -1131,7 +1039,7 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.5",
+      "rating": "7.4",
       "genres": [
         "Comedia",
         "Drama"
@@ -1168,6 +1076,30 @@
       "synopsis": "Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentar su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención."
     },
     {
+      "id": "tmdb-movie-1562642",
+      "title": "El Ángel Guardián",
+      "mediaType": "movie",
+      "section": "cinema",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "ESTRENO / RECIENTE",
+      "type": "Estreno de Cine",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.7",
+      "genres": [
+        "Acción",
+        "Suspenso"
+      ],
+      "accentColor": "#14B8A6",
+      "youtubeId": "VNLJ7fRyqQs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VNLJ7fRyqQs?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+      "synopsis": "Henry «Fitz» Fitzgerald ha pasado años viviendo discretamente, al margen de la sociedad y ocultando un pasado del que muy pocos saben algo. Sin embargo, cuando una poderosa corporación extranjera llega a su localidad natal con la intención de apoderarse de las tierras de sus vecinos para obtener un beneficio económico descomunal, Fitz se ve obligado a revelar quién es en realidad: un exsoldado de las Fuerzas Especiales y desarrollador de armamento avanzado. Provisto de tecnología experimental, letales habilidades de combate y un inquebrantable código de justicia, Fitz emprende una guerra en solitario contra un enemigo que jamás lo vio venir."
+    },
+    {
       "id": "tmdb-movie-1368337",
       "title": "La Odisea",
       "mediaType": "movie",
@@ -1193,8 +1125,8 @@
       "synopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
     },
     {
-      "id": "tmdb-movie-1562642",
-      "title": "El Ángel Guardián",
+      "id": "tmdb-movie-1145110",
+      "title": "किंग",
       "mediaType": "movie",
       "section": "cinema",
       "platformId": null,
@@ -1204,40 +1136,17 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.7",
+      "rating": "5.7",
       "genres": [
         "Acción",
         "Suspenso"
       ],
       "accentColor": "#14B8A6",
-      "youtubeId": "VNLJ7fRyqQs",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/VNLJ7fRyqQs?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
-      "synopsis": "Henry «Fitz» Fitzgerald ha pasado años viviendo discretamente, al margen de la sociedad y ocultando un pasado del que muy pocos saben algo. Sin embargo, cuando una poderosa corporación extranjera llega a su localidad natal con la intención de apoderarse de las tierras de sus vecinos para obtener un beneficio económico descomunal, Fitz se ve obligado a revelar quién es en realidad: un exsoldado de las Fuerzas Especiales y desarrollador de armamento avanzado. Provisto de tecnología experimental, letales habilidades de combate y un inquebrantable código de justicia, Fitz emprende una guerra en solitario contra un enemigo que jamás lo vio venir."
-    },
-    {
-      "id": "tmdb-movie-1421903",
-      "title": "Werwulf",
-      "mediaType": "movie",
-      "section": "cinema",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
-      "badge": "ESTRENO / RECIENTE",
-      "type": "Estreno de Cine",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "7.6",
-      "genres": [
-        "Terror"
-      ],
-      "accentColor": "#14B8A6",
-      "youtubeId": "v7D9ebpUTLw",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/v7D9ebpUTLw?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7EzkEMmXhS0w6F4yxiQjnzKqPxK.jpg",
-      "synopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior."
+      "youtubeId": "6AEju7_sZxg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/6AEju7_sZxg?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "synopsis": "Estreno reciente en cartelera. ¡Míralo ya por IPTV mientras llega a plataformas!"
     }
   ],
   "highlightsByPlatform": {
@@ -1309,7 +1218,7 @@
         "type": "Película en Streaming",
         "year": "2026",
         "duration": "Solo ficha",
-        "rating": "5.0",
+        "rating": "5.1",
         "genres": [
           "Comedia",
           "Suspenso",
@@ -1323,8 +1232,8 @@
         "synopsis": "Una mujer y la examante de su esposo unen fuerzas para vengarse, pero su caótico plan termina convirtiéndose en un conmovedor viaje hacia la amistad y la autoaceptación."
       },
       {
-        "id": "tmdb-tv-5920",
-        "title": "El mentalista",
+        "id": "tmdb-tv-37606",
+        "title": "El increíble mundo de Gumball",
         "mediaType": "tv",
         "section": "streaming",
         "platformId": "netflix",
@@ -1336,13 +1245,6 @@
             "catalogPlatformId": "netflix",
             "accentColor": "#E50914",
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "providerId": 119,
-            "name": "Prime Video",
-            "catalogPlatformId": "prime",
-            "accentColor": "#00A8E1",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "providerId": 1899,
@@ -1350,67 +1252,28 @@
             "catalogPlatformId": "max",
             "accentColor": "#3B82F6",
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
-          },
-          {
-            "providerId": 339,
-            "name": "MovistarTV",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
           }
         ],
         "badge": "TOP EN NETFLIX CO",
         "type": "Serie en Streaming",
-        "year": "2008",
+        "year": "2011",
         "duration": "Tráiler HD",
-        "rating": "8.4",
+        "rating": "8.5",
         "genres": [
-          "Crimen",
-          "Drama",
-          "Misterio"
+          "Animación",
+          "Familia",
+          "Sci-Fi & Fantasía"
         ],
         "accentColor": "#E50914",
-        "youtubeId": "GXEocd6WZog",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/GXEocd6WZog?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg",
-        "synopsis": "Patrick Jane es un hombre que trabaja como médium televisivo hasta que sufre un duro golpe cuando su mujer e hija son asesinadas. A partir de entonces, decide usar sus habilidades para ayudar a resolver casos de asesinato, trabajando como detective en el Departamento de Investigación de Crímenes de California. El agente Jane será capaz de ver aquello que los demás no pueden y sus poderes de observación y deducción le darán excelentes resultados."
+        "youtubeId": "v27QcfOoonI",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/v27QcfOoonI?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/al3wD1MqEfwifOBBFnBM5uOl9OT.jpg",
+        "synopsis": "La serie gira en torno a la vida de un gato azul llamado Gumball Watterson y sus frecuentes travesuras en la ficticia ciudad estadounidense de Elmore, acompañado por su hermano adoptivo y mejor amigo, Darwin. Otros miembros de la familia Watterson son: una conejita rosada e intelectual hermana menor, Anaís; un conejo holgazán como su padre, Richard; y su madre Nicole, una gata, quienes a menudo se ven involucrados en las aventuras de Gumball. Gumball y sus hermanos asisten a la escuela \"Elmore Junior School\" (Escuela primaria de Elmore), donde, a lo largo de la serie, interactúan con sus varios compañeros, principalmente con el interés amoroso de Gumball, Penny."
       },
       {
-        "id": "tmdb-movie-1457866",
-        "title": "Las Nuevas Desventuras de Cliff Booth",
-        "mediaType": "movie",
-        "section": "streaming",
-        "platformId": "netflix",
-        "platformName": "Netflix",
-        "coFlatrateProviders": [
-          {
-            "providerId": 8,
-            "name": "Netflix",
-            "catalogPlatformId": "netflix",
-            "accentColor": "#E50914",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          }
-        ],
-        "badge": "TOP EN NETFLIX CO",
-        "type": "Película en Streaming",
-        "year": "2026",
-        "duration": "Tráiler HD",
-        "rating": "7.4",
-        "genres": [
-          "Comedia",
-          "Crimen"
-        ],
-        "accentColor": "#E50914",
-        "youtubeId": "Iy7l-Y2BAwk",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/Iy7l-Y2BAwk?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
-        "synopsis": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia."
-      },
-      {
-        "id": "tmdb-tv-79744",
-        "title": "The Rookie",
+        "id": "tmdb-tv-15226",
+        "title": "C.I.D",
         "mediaType": "tv",
         "section": "streaming",
         "platformId": "netflix",
@@ -1422,45 +1285,56 @@
             "catalogPlatformId": "netflix",
             "accentColor": "#E50914",
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "providerId": 119,
-            "name": "Prime Video",
-            "catalogPlatformId": "prime",
-            "accentColor": "#00A8E1",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-          },
-          {
-            "providerId": 1889,
-            "name": "Universal+",
-            "catalogPlatformId": "universal",
-            "accentColor": "#0EA5E9",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
-          },
-          {
-            "providerId": 2358,
-            "name": "Lionsgate+ Amazon Channel",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hSrJzi0npZvTlE1u4b9Xg0tYoV.png"
           }
         ],
         "badge": "TOP EN NETFLIX CO",
         "type": "Serie en Streaming",
-        "year": "2018",
+        "year": "1998",
         "duration": "Tráiler HD",
-        "rating": "8.5",
+        "rating": "5.4",
         "genres": [
+          "Acción y Aventura",
           "Crimen",
+          "Drama"
+        ],
+        "accentColor": "#E50914",
+        "youtubeId": "7FzohPmliGs",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/7FzohPmliGs?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+        "synopsis": "Un equipo de hombres y mujeres comprometidos con la investigación de crímenes lo arriesgará todo para resolver los más oscuros casos de Bombay."
+      },
+      {
+        "id": "tmdb-tv-82596",
+        "title": "Emily en París",
+        "mediaType": "tv",
+        "section": "streaming",
+        "platformId": "netflix",
+        "platformName": "Netflix",
+        "coFlatrateProviders": [
+          {
+            "providerId": 8,
+            "name": "Netflix",
+            "catalogPlatformId": "netflix",
+            "accentColor": "#E50914",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ],
+        "badge": "TOP EN NETFLIX CO",
+        "type": "Serie en Streaming",
+        "year": "2020",
+        "duration": "Tráiler HD",
+        "rating": "7.5",
+        "genres": [
           "Drama",
           "Comedia"
         ],
         "accentColor": "#E50914",
-        "youtubeId": "CdrzCYEC8IQ",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/CdrzCYEC8IQ?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/g39Rn6PcZjK2yLzz5Z5oBKSpsZR.jpg",
-        "synopsis": "Comenzar de nuevo no es fácil, especialmente para el chico de una pequeña ciudad John Nolan que, después de un incidente que cambia su vida, está persiguiendo su sueño de ser un oficial de policía de Los Ángeles. Como el novato más viejo de la fuerza, se ha encontrado con el escepticismo de algunos de los superiores que lo ven como una crisis ambulante."
+        "youtubeId": "-3AzYTdtaXU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/-3AzYTdtaXU?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
+        "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir un trabajo soñado en París."
       }
     ],
     "disney": [
@@ -1546,7 +1420,7 @@
         "accentColor": "#06B6D4",
         "youtubeId": "Uj8YV_nGBk0",
         "embedUrl": "https://www.youtube-nocookie.com/embed/Uj8YV_nGBk0?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/i5dZG5SJ7NuApNneDDeJdz3k0Dl.jpg",
         "synopsis": "Un equipo de agentes especiales del Servicio de Investigación Criminal de la Marina de los Estados Unidos, liderados por el agente especial Leroy Jethro Gibbs (Mark Harmon), investiga los crímenes que se cometen dentro del Cuerpo Naval. Entre los casos está la muerte del ayudante del maletín nuclear del presidente, una situación explosiva a bordo de un buque de guerra de la Armada y la muerte de un famoso durante un show de televisión en una base del cuerpo de marines... La serie nació como un spin-off de algunos personajes presentados previamente en la serie \"JAG: Alerta roja\"."
       },
@@ -1694,33 +1568,26 @@
         "synopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
       },
       {
-        "id": "tmdb-tv-1399",
-        "title": "Juego De Tronos",
+        "id": "tmdb-tv-37606",
+        "title": "El increíble mundo de Gumball",
         "mediaType": "tv",
         "section": "streaming",
         "platformId": "max",
         "platformName": "MAX (HBO)",
         "coFlatrateProviders": [
           {
+            "providerId": 8,
+            "name": "Netflix",
+            "catalogPlatformId": "netflix",
+            "accentColor": "#E50914",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
             "providerId": 1899,
             "name": "MAX (HBO)",
             "catalogPlatformId": "max",
             "accentColor": "#3B82F6",
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
-          },
-          {
-            "providerId": 339,
-            "name": "MovistarTV",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-          },
-          {
-            "providerId": 467,
-            "name": "DIRECTV GO",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/vFE0LyMpf0nvdicxuvgk3ZoGLgL.png"
           }
         ],
         "badge": "TOP EN MAX (HBO) CO",
@@ -1729,16 +1596,16 @@
         "duration": "Tráiler HD",
         "rating": "8.5",
         "genres": [
-          "Sci-Fi & Fantasía",
-          "Drama",
-          "Acción y Aventura"
+          "Animación",
+          "Familia",
+          "Sci-Fi & Fantasía"
         ],
         "accentColor": "#3B82F6",
-        "youtubeId": "kDIlADvnC_s",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/kDIlADvnC_s?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/6eEYfJtcJQ6e6J2lzkgzUDShR6V.jpg",
-        "synopsis": "En un mundo fantástico y en un contexto medieval varias familias, relativas a la nobleza, se disputan el poder para dominar el territorio ficticio de Poniente (Westeros) y tomar el control de los Siete Reinos desde el Trono de Hierro, lugar donde el rey ejerce el poder."
+        "youtubeId": "v27QcfOoonI",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/v27QcfOoonI?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/al3wD1MqEfwifOBBFnBM5uOl9OT.jpg",
+        "synopsis": "La serie gira en torno a la vida de un gato azul llamado Gumball Watterson y sus frecuentes travesuras en la ficticia ciudad estadounidense de Elmore, acompañado por su hermano adoptivo y mejor amigo, Darwin. Otros miembros de la familia Watterson son: una conejita rosada e intelectual hermana menor, Anaís; un conejo holgazán como su padre, Richard; y su madre Nicole, una gata, quienes a menudo se ven involucrados en las aventuras de Gumball. Gumball y sus hermanos asisten a la escuela \"Elmore Junior School\" (Escuela primaria de Elmore), donde, a lo largo de la serie, interactúan con sus varios compañeros, principalmente con el interés amoroso de Gumball, Penny."
       },
       {
         "id": "tmdb-movie-969681",
@@ -1835,19 +1702,19 @@
         "synopsis": "Patrick Jane es un hombre que trabaja como médium televisivo hasta que sufre un duro golpe cuando su mujer e hija son asesinadas. A partir de entonces, decide usar sus habilidades para ayudar a resolver casos de asesinato, trabajando como detective en el Departamento de Investigación de Crímenes de California. El agente Jane será capaz de ver aquello que los demás no pueden y sus poderes de observación y deducción le darán excelentes resultados."
       },
       {
-        "id": "tmdb-tv-37606",
-        "title": "El increíble mundo de Gumball",
+        "id": "tmdb-tv-1622",
+        "title": "Supernatural",
         "mediaType": "tv",
         "section": "streaming",
         "platformId": "max",
         "platformName": "MAX (HBO)",
         "coFlatrateProviders": [
           {
-            "providerId": 8,
-            "name": "Netflix",
-            "catalogPlatformId": "netflix",
-            "accentColor": "#E50914",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "providerId": 1899,
@@ -1855,24 +1722,31 @@
             "catalogPlatformId": "max",
             "accentColor": "#3B82F6",
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+          },
+          {
+            "providerId": 339,
+            "name": "MovistarTV",
+            "catalogPlatformId": null,
+            "accentColor": "#64748B",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
           }
         ],
         "badge": "TOP EN MAX (HBO) CO",
         "type": "Serie en Streaming",
-        "year": "2011",
+        "year": "2005",
         "duration": "Tráiler HD",
-        "rating": "8.5",
+        "rating": "8.3",
         "genres": [
-          "Animación",
-          "Familia",
+          "Drama",
+          "Misterio",
           "Sci-Fi & Fantasía"
         ],
         "accentColor": "#3B82F6",
-        "youtubeId": "v27QcfOoonI",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/v27QcfOoonI?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/al3wD1MqEfwifOBBFnBM5uOl9OT.jpg",
-        "synopsis": "La serie gira en torno a la vida de un gato azul llamado Gumball Watterson y sus frecuentes travesuras en la ficticia ciudad estadounidense de Elmore, acompañado por su hermano adoptivo y mejor amigo, Darwin. Otros miembros de la familia Watterson son: una conejita rosada e intelectual hermana menor, Anaís; un conejo holgazán como su padre, Richard; y su madre Nicole, una gata, quienes a menudo se ven involucrados en las aventuras de Gumball. Gumball y sus hermanos asisten a la escuela \"Elmore Junior School\" (Escuela primaria de Elmore), donde, a lo largo de la serie, interactúan con sus varios compañeros, principalmente con el interés amoroso de Gumball, Penny."
+        "youtubeId": "0L30y8ern3M",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/0L30y8ern3M?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/58Qaj36FZDz54H36LsUI8mGiW9y.jpg",
+        "synopsis": "Dos hermanos luchan contra fantasmas, demonios y todas las potestades del mal, después que el cielo y el infierno dejan un caos luego de una serie de eventos apocalípticos, donde monstruos, ángeles y demonios deambulan en el caótico territorio."
       }
     ],
     "prime": [
@@ -2012,7 +1886,7 @@
         "accentColor": "#00A8E1",
         "youtubeId": "Uj8YV_nGBk0",
         "embedUrl": "https://www.youtube-nocookie.com/embed/Uj8YV_nGBk0?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/i5dZG5SJ7NuApNneDDeJdz3k0Dl.jpg",
         "synopsis": "Un equipo de agentes especiales del Servicio de Investigación Criminal de la Marina de los Estados Unidos, liderados por el agente especial Leroy Jethro Gibbs (Mark Harmon), investiga los crímenes que se cometen dentro del Cuerpo Naval. Entre los casos está la muerte del ayudante del maletín nuclear del presidente, una situación explosiva a bordo de un buque de guerra de la Armada y la muerte de un famoso durante un show de televisión en una base del cuerpo de marines... La serie nació como un spin-off de algunos personajes presentados previamente en la serie \"JAG: Alerta roja\"."
       },
@@ -2112,7 +1986,7 @@
         "accentColor": "#00A8E1",
         "youtubeId": "ZgrCZVjPg9g",
         "embedUrl": "https://www.youtube-nocookie.com/embed/ZgrCZVjPg9g?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/hThgW1MdAS0KZIlJUwBv6csjaMI.jpg",
         "synopsis": "Al cumplir los once años, Harry Potter descubre que es un mago y que es hijo de dos destacados hechiceros. Mientras estudia en la escuela Hogwarts de Magia y Hechicería, poco a poco descubre más la verdad sobre la muerte de sus padres hechiceros."
       }
@@ -2168,7 +2042,7 @@
         "accentColor": "#2563EB",
         "youtubeId": "Uj8YV_nGBk0",
         "embedUrl": "https://www.youtube-nocookie.com/embed/Uj8YV_nGBk0?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/i5dZG5SJ7NuApNneDDeJdz3k0Dl.jpg",
         "synopsis": "Un equipo de agentes especiales del Servicio de Investigación Criminal de la Marina de los Estados Unidos, liderados por el agente especial Leroy Jethro Gibbs (Mark Harmon), investiga los crímenes que se cometen dentro del Cuerpo Naval. Entre los casos está la muerte del ayudante del maletín nuclear del presidente, una situación explosiva a bordo de un buque de guerra de la Armada y la muerte de un famoso durante un show de televisión en una base del cuerpo de marines... La serie nació como un spin-off de algunos personajes presentados previamente en la serie \"JAG: Alerta roja\"."
       },
@@ -2220,46 +2094,6 @@
         "synopsis": "Narra las investigaciones de un equipo del FBI que estudia el perfil psicológico de los criminales más importantes de los Estados Unidos para poder capturarlos. Los agentes especiales Jason Giseon (Mandy Patinkin) y Aaron Hotchner (Thomas Gibson) dirigen el equipo. Cada agente tiene su especialidad. Elle Greenway (Lola Glaudini) tiene una larga experiencia en delitos sexuales, Derek Morgan (Shemar Moore) es un experto en crímenes de carácter obsesivo. Spencer Reid (Mathew Gray Gubler) es un genio incomprendido, cuya torpeza para las relaciones sociales es tan sobresaliente como su cociente intelectual. Y, finalmente, está Jennifer, la novata."
       },
       {
-        "id": "tmdb-tv-1431",
-        "title": "CSI: Las Vegas",
-        "mediaType": "tv",
-        "section": "streaming",
-        "platformId": "paramount",
-        "platformName": "Paramount+",
-        "coFlatrateProviders": [
-          {
-            "providerId": 531,
-            "name": "Paramount+",
-            "catalogPlatformId": "paramount",
-            "accentColor": "#2563EB",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/vwr41qF1boRccLUnglH9c5tO12R.png"
-          },
-          {
-            "providerId": 1853,
-            "name": "Apple TV+",
-            "catalogPlatformId": "appletv",
-            "accentColor": "#A855F7",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
-          }
-        ],
-        "badge": "TOP EN PARAMOUNT+ CO",
-        "type": "Serie en Streaming",
-        "year": "2000",
-        "duration": "Tráiler HD",
-        "rating": "7.6",
-        "genres": [
-          "Crimen",
-          "Drama",
-          "Misterio"
-        ],
-        "accentColor": "#2563EB",
-        "youtubeId": "ApT1EYvrwuk",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/ApT1EYvrwuk?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
-        "synopsis": "El Departamento de la Policía Científica de Las Vegas, dirigido por el veterano Gil Grisson, debe resolver complicados casos de asesinato, robos, suicidios y violentos crímenes que se producen en la ciudad de Las Vegas."
-      },
-      {
         "id": "tmdb-tv-153312",
         "title": "Tulsa King",
         "mediaType": "tv",
@@ -2305,6 +2139,46 @@
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/yzRnj5GMZEjiW9xTGkz8cVNyzH9.jpg",
         "synopsis": "Después de cumplir 25 años en prisión, Dwight Manfredi es exiliado por su jefe de la mafia para establecer una tienda en Oklahoma. Entonces, Dwight construye lentamente un nuevo imperio criminal en Tulsa."
+      },
+      {
+        "id": "tmdb-tv-1431",
+        "title": "CSI: Las Vegas",
+        "mediaType": "tv",
+        "section": "streaming",
+        "platformId": "paramount",
+        "platformName": "Paramount+",
+        "coFlatrateProviders": [
+          {
+            "providerId": 531,
+            "name": "Paramount+",
+            "catalogPlatformId": "paramount",
+            "accentColor": "#2563EB",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/vwr41qF1boRccLUnglH9c5tO12R.png"
+          },
+          {
+            "providerId": 1853,
+            "name": "Apple TV+",
+            "catalogPlatformId": "appletv",
+            "accentColor": "#A855F7",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
+          }
+        ],
+        "badge": "TOP EN PARAMOUNT+ CO",
+        "type": "Serie en Streaming",
+        "year": "2000",
+        "duration": "Tráiler HD",
+        "rating": "7.6",
+        "genres": [
+          "Crimen",
+          "Drama",
+          "Misterio"
+        ],
+        "accentColor": "#2563EB",
+        "youtubeId": "ApT1EYvrwuk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/ApT1EYvrwuk?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
+        "synopsis": "El Departamento de la Policía Científica de Las Vegas, dirigido por el veterano Gil Grisson, debe resolver complicados casos de asesinato, robos, suicidios y violentos crímenes que se producen en la ciudad de Las Vegas."
       },
       {
         "id": "tmdb-movie-550",
@@ -2475,9 +2349,56 @@
         "synopsis": "Sigue las aventuras de Goku y sus amigos mientras enfrentan nuevas amenazas que ponen en peligro a la Tierra. Entre intensas batallas, increíbles transformaciones y grandes dosis de humor, Goku deberá superar sus propios límites para proteger a quienes más quiere."
       },
       {
-        "id": "tmdb-tv-45790",
-        "title": "JoJo's Bizarre Adventure",
+        "id": "tmdb-tv-31572",
+        "title": "Lupin III",
         "mediaType": "tv",
+        "section": "streaming",
+        "platformId": "crunchyroll",
+        "platformName": "Crunchyroll",
+        "coFlatrateProviders": [
+          {
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "providerId": 339,
+            "name": "MovistarTV",
+            "catalogPlatformId": null,
+            "accentColor": "#64748B",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
+          },
+          {
+            "providerId": 283,
+            "name": "Crunchyroll",
+            "catalogPlatformId": "crunchyroll",
+            "accentColor": "#F47521",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
+          }
+        ],
+        "badge": "TOP EN CRUNCHYROLL CO",
+        "type": "Serie en Streaming",
+        "year": "1971",
+        "duration": "Tráiler HD",
+        "rating": "8.0",
+        "genres": [
+          "Animación",
+          "Acción y Aventura",
+          "Sci-Fi & Fantasía"
+        ],
+        "accentColor": "#F47521",
+        "youtubeId": "46hadBOderc",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/46hadBOderc?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/961SQWKlq6EQKN5lvXLR04YxSkw.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/c5t6dlSKxLrkVFRZC7UrbMOSMno.jpg",
+        "synopsis": "Las aventuras del ladrón Arsène Lupin III y de sus amigos, Daisuke Jigen (su mejor amigo), Fujiko Mine (la mujer fatal y el ocasional amor del protagonista) y Goemon Ishikawa XIII (un maestro de la espada, descendiente de Ishikawa Goemon, el legendario bandido japonés), que lo acompañan en diversos golpes, mientras son buscados internacionalmente y perseguidos por el tenaz inspector Kōichi Zenigata, de la Interpol, que es descendiente de Zenigata Heiji. Anime basado en la serie manga creada e ilustrada por Monkey Punch y publicada por la revista japonesa Weekly Manga Action por primera vez el 10 de agosto de 1967."
+      },
+      {
+        "id": "tmdb-movie-1311031",
+        "title": "Demon Slayer: Kimetsu no Yaiba Castillo infinito",
+        "mediaType": "movie",
         "section": "streaming",
         "platformId": "crunchyroll",
         "platformName": "Crunchyroll",
@@ -2488,6 +2409,20 @@
             "catalogPlatformId": "netflix",
             "accentColor": "#E50914",
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "providerId": 337,
+            "name": "Disney+",
+            "catalogPlatformId": "disney",
+            "accentColor": "#06B6D4",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           },
           {
             "providerId": 1899,
@@ -2505,61 +2440,21 @@
           }
         ],
         "badge": "TOP EN CRUNCHYROLL CO",
-        "type": "Serie en Streaming",
-        "year": "2012",
-        "duration": "Tráiler HD",
-        "rating": "8.5",
-        "genres": [
-          "Animación",
-          "Acción y Aventura",
-          "Sci-Fi & Fantasía"
-        ],
-        "accentColor": "#F47521",
-        "youtubeId": "fOvrr5izejw",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/fOvrr5izejw?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
-        "synopsis": "En la Gran Bretaña de finales del siglo XIX, el joven Jonathan Joestar conoce a su nuevo hermano adoptivo, Dio Brando, quien únicamente quiere usurparle el puesto de heredero de la familia Joestar a Jonathan. No obstante, su plan fracasa y decide usar una máscara de piedra de origen mesoamericano que lo convierte en un vampiro, obteniendo la inmortalidad y poderes sobrenaturales. Jonathan, junto a su maestro del Hamon Will A. Zeppeli y a un matón callejero llamado Robert E.O. Speedwagon, deberá detener y destruir a Dio ahora que su objetivo es dominar a todo el mundo. Serie basada en el famoso manga de mismo nombre. La primera temporada abarca dos arcos argumentales diferentes \"Phantom Blood\" y \"Battle Tendency\"."
-      },
-      {
-        "id": "tmdb-movie-372058",
-        "title": "Tu nombre",
-        "mediaType": "movie",
-        "section": "streaming",
-        "platformId": "crunchyroll",
-        "platformName": "Crunchyroll",
-        "coFlatrateProviders": [
-          {
-            "providerId": 339,
-            "name": "MovistarTV",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-          },
-          {
-            "providerId": 283,
-            "name": "Crunchyroll",
-            "catalogPlatformId": "crunchyroll",
-            "accentColor": "#F47521",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
-          }
-        ],
-        "badge": "TOP EN CRUNCHYROLL CO",
         "type": "Película en Streaming",
-        "year": "2016",
+        "year": "2025",
         "duration": "Tráiler HD",
-        "rating": "8.5",
+        "rating": "8.8",
         "genres": [
           "Animación",
-          "Romance",
-          "Drama"
+          "Acción",
+          "Fantasía"
         ],
         "accentColor": "#F47521",
-        "youtubeId": "TYku4P7MHdo",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/TYku4P7MHdo?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/6qt4boe1IWfoffBF2P0QKOCSYUr.jpg",
-        "synopsis": "Taki y Mitsuha descubren un día que durante el sueño sus cuerpos se intercambian, y comienzan a comunicarse por medio de notas. A medida que consiguen superar torpemente un reto tras otro, se va creando entre los dos un vínculo que poco a poco se convierte en algo más romántico."
+        "youtubeId": "sqgSm8fWe1s",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/sqgSm8fWe1s?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/6N21gcFbhT4ocdTU4MGREAaM5Vz.jpg",
+        "synopsis": "Tanjirō Kamado es un chico que se unió a una organización dedicada a cazar demonios después de que su hermana menor, Nezuko, fuera convertida. Mientras los miembros de la organización y los Pilares participaban en un programa de entrenamiento grupal, como preparación para la inminente batalla contra los demonios, Muzan Kibutsuji aparece en la Mansión Ubuyashiki. Con el jefe de la organización en peligro, Tanjirō y los Pilares corren hacia la mansión, pero son arrastrados a un espacio misterioso por obra de Kibutsuji. El lugar al que han caído Tanjirō y los cazadores es el bastión de los demonios: el Castillo Infinito. Así, el campo de batalla queda establecido para dar fin a la guerra entre humanos y demonios."
       }
     ],
     "appletv": [
@@ -2693,13 +2588,20 @@
         "synopsis": "Ted Lasso, un ingenuo entrenador de fútbol americano que decide probar suerte en un club de fútbol inglés aunque no tiene idea de ese deporte. Su inexperiencia despierta recelo y desdén entre jugadores y aficionados. Con un equipo y una ciudad que lo mira con sospecha, ¿Logrará tener éxito?"
       },
       {
-        "id": "tmdb-movie-429617",
-        "title": "Spider-Man: Lejos de casa",
+        "id": "tmdb-movie-76341",
+        "title": "Mad Max: Furia en el camino",
         "mediaType": "movie",
         "section": "streaming",
         "platformId": "appletv",
         "platformName": "Apple TV+",
         "coFlatrateProviders": [
+          {
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
           {
             "providerId": 350,
             "name": "Apple TV+",
@@ -2708,25 +2610,18 @@
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
           },
           {
-            "providerId": 337,
-            "name": "Disney+",
-            "catalogPlatformId": "disney",
-            "accentColor": "#06B6D4",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+            "providerId": 1899,
+            "name": "MAX (HBO)",
+            "catalogPlatformId": "max",
+            "accentColor": "#3B82F6",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
-            "providerId": 167,
-            "name": "Claro video",
+            "providerId": 339,
+            "name": "MovistarTV",
             "catalogPlatformId": null,
             "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png"
-          },
-          {
-            "providerId": 1866,
-            "name": "ViX Premium",
-            "catalogPlatformId": "vix",
-            "accentColor": "#F97316",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/fjP1h6WJhOK3Te2J6VkXuJEjrs7.png"
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
           },
           {
             "providerId": 1889,
@@ -2738,20 +2633,20 @@
         ],
         "badge": "TOP EN APPLE TV+ CO",
         "type": "Película en Streaming",
-        "year": "2019",
+        "year": "2015",
         "duration": "Tráiler HD",
-        "rating": "7.4",
+        "rating": "7.6",
         "genres": [
           "Acción",
           "Aventura",
           "Ciencia Ficción"
         ],
         "accentColor": "#A855F7",
-        "youtubeId": "8MI5d5WXRvM",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/8MI5d5WXRvM?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/34jW8LvjRplM8Pv06cBFDpLlenR.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/x4Ldcddhk8jzn3nqeODA8lHNw9M.jpg",
-        "synopsis": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor."
+        "youtubeId": "MonFNCgK4WE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/MonFNCgK4WE?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/ixSuKuBnSfHmyzZbcWCywOKZ6Ho.jpg",
+        "synopsis": "Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciudadela tiranizada por Immortan Joe, a quien han arrebatado algo irreemplazable. Enfurecido, el Señor de la Guerra moviliza a todas sus bandas y persigue implacablemente a los rebeldes en una \"guerra de la carretera\" de altas revoluciones... Cuarta entrega de la saga post-apocalíptica que resucita la trilogía que a principios de los ochenta protagonizó Mel Gibson."
       }
     ],
     "universal": [
@@ -2997,7 +2892,7 @@
         "youtubeId": "BUayub_LJJw",
         "embedUrl": "https://www.youtube-nocookie.com/embed/BUayub_LJJw?autoplay=1&rel=0&playsinline=1",
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/rd4jQU3OPODqBiMQx6ylEZ3Rxoj.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/6o5cJjA4srfvU52UKWaqPUuPPgl.jpg",
         "synopsis": "Sigue la mítica jornada de Paul Atreides mientras se une con Chani y los Fremen en su camino hacia la venganza contra los conspiradores que destruyeron a su familia. Enfrentado a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por prevenir un terrible futuro que solo él puede prever."
       }
     ],
@@ -3143,6 +3038,73 @@
         "synopsis": "Mia, Miguel, Diego, Roberta, Lupita y Giovanni son alumnos del Elite Way School, una escuela muy exclusiva que beca a algunos estudiantes de escasos recursos. ¿Qué une a ricos y pobres? El amor por la música. Esta historia está llena de amor, mentiras, sexo, verdades, celos, amistad y mucha música."
       },
       {
+        "id": "tmdb-movie-557",
+        "title": "El hombre araña",
+        "mediaType": "movie",
+        "section": "streaming",
+        "platformId": "vix",
+        "platformName": "ViX Premium",
+        "coFlatrateProviders": [
+          {
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "providerId": 1899,
+            "name": "MAX (HBO)",
+            "catalogPlatformId": "max",
+            "accentColor": "#3B82F6",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+          },
+          {
+            "providerId": 339,
+            "name": "MovistarTV",
+            "catalogPlatformId": null,
+            "accentColor": "#64748B",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
+          },
+          {
+            "providerId": 167,
+            "name": "Claro video",
+            "catalogPlatformId": null,
+            "accentColor": "#64748B",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png"
+          },
+          {
+            "providerId": 1866,
+            "name": "ViX Premium",
+            "catalogPlatformId": "vix",
+            "accentColor": "#F97316",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/fjP1h6WJhOK3Te2J6VkXuJEjrs7.png"
+          },
+          {
+            "providerId": 2161,
+            "name": "Sony One Amazon Channel",
+            "catalogPlatformId": null,
+            "accentColor": "#64748B",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/ofyfDA1773lJ4Ti1E3VonJo6upx.png"
+          }
+        ],
+        "badge": "TOP EN VIX PREMIUM CO",
+        "type": "Película en Streaming",
+        "year": "2002",
+        "duration": "Tráiler HD",
+        "rating": "7.4",
+        "genres": [
+          "Acción",
+          "Ciencia Ficción"
+        ],
+        "accentColor": "#F97316",
+        "youtubeId": "t06RUxPbp_c",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/t06RUxPbp_c?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/ecIXQH9IcC6afO9OLkN6tRfBXl5.jpg",
+        "synopsis": "Cuando es mordido por una araña genéticamente modificada, un estudiante de secundaria nerd, tímido y torpe, adquiere habilidades parecidas a las de una araña que eventualmente debe usar para luchar contra el mal como un superhéroe después de que la tragedia cae sobre su familia."
+      },
+      {
         "id": "tmdb-movie-13",
         "title": "Forrest Gump",
         "mediaType": "movie",
@@ -3188,53 +3150,6 @@
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/1u0Ha1Tzuf6rMVJv9rl9tEULEcn.jpg",
         "synopsis": "Forrest Gump (Tom Hanks) sufre desde pequeño un cierto retraso mental. A pesar de todo, gracias a su tenacidad y a su buen corazón será protagonista de acontecimientos cruciales de su país durante varias décadas. Mientras pasan por su vida multitud de cosas en su mente siempre está presente la bella Jenny (Robin Wright), su gran amor desde la infancia, que junto a su madre será la persona más importante en su vida."
-      },
-      {
-        "id": "tmdb-tv-67335",
-        "title": "Sin Senos Sí Hay Paraíso",
-        "mediaType": "tv",
-        "section": "streaming",
-        "platformId": "vix",
-        "platformName": "ViX Premium",
-        "coFlatrateProviders": [
-          {
-            "providerId": 8,
-            "name": "Netflix",
-            "catalogPlatformId": "netflix",
-            "accentColor": "#E50914",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "providerId": 337,
-            "name": "Disney+",
-            "catalogPlatformId": "disney",
-            "accentColor": "#06B6D4",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-          },
-          {
-            "providerId": 457,
-            "name": "ViX Premium",
-            "catalogPlatformId": "vix",
-            "accentColor": "#F97316",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/oaXs0EmYVOYYgNoWHjstC5ciysz.png"
-          }
-        ],
-        "badge": "TOP EN VIX PREMIUM CO",
-        "type": "Serie en Streaming",
-        "year": "2016",
-        "duration": "Tráiler HD",
-        "rating": "7.6",
-        "genres": [
-          "Acción y Aventura",
-          "Crimen",
-          "Drama"
-        ],
-        "accentColor": "#F97316",
-        "youtubeId": "ZEEjuF6McjQ",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/ZEEjuF6McjQ?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/oAkpvVvoyZWMo9cpNk3aQoVKsjM.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/6LYrOhqMjLG7wFWAGpPwvVlGN5V.jpg",
-        "synopsis": "La trágica historia de una joven llamada Catalina Santana cuya ambición es tan fuerte que arriesgará su vida por su obsesión por tener senos más grandes para atraer a los narcotraficantes y tener todos los lujos de este mundo."
       }
     ],
     "plex": [
@@ -3440,8 +3355,8 @@
         "synopsis": "La sangre de Shiki Ichinose es Oni, y la de su padre es Momotaro. Normalmente, los que tienen sangre Momotaro cazan a los Oni, pero el padre de Shiki se negó a matarlo cuando era un bebé. En cambio, adoptó a Shiki y lo crió a pesar de la actitud rebelde y el temperamento peligroso que viene con la sangre Oni. Cuando un miembro de la Agencia Momotaro mata al padre de Shiki, jura vengarlo."
       },
       {
-        "id": "tmdb-movie-11713",
-        "title": "Conexion En China",
+        "id": "tmdb-movie-13597",
+        "title": "Laberinto",
         "mediaType": "movie",
         "section": "streaming",
         "platformId": "plex",
@@ -3455,50 +3370,29 @@
             "tmdbLogoUrl": null
           },
           {
-            "providerId": 339,
-            "name": "MovistarTV",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-          },
-          {
-            "providerId": 692,
-            "name": "Cultpix",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/3aVmoEV7qoykwv3a9KTOWntUiQz.png"
-          },
-          {
-            "providerId": 2623,
-            "name": "Artiflix",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/e1L7WKKO6QQQbNvwmeNtjrkhlxu.png"
-          },
-          {
-            "providerId": 623,
-            "name": "Tencent Video",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/2mEyExltLxPUs9FxwriTBvX0GsN.png"
+            "providerId": 1889,
+            "name": "Universal+",
+            "catalogPlatformId": "universal",
+            "accentColor": "#0EA5E9",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
           }
         ],
         "badge": "TOP EN PLEX PREMIUM CO",
-        "type": "Estreno de Cine",
-        "year": "1972",
+        "type": "Película en Streaming",
+        "year": "1986",
         "duration": "Tráiler HD",
-        "rating": "7.2",
+        "rating": "7.3",
         "genres": [
-          "Drama",
-          "Acción",
-          "Suspenso"
+          "Aventura",
+          "Familia",
+          "Fantasía"
         ],
         "accentColor": "#EAB308",
-        "youtubeId": "oO9PVJdgu4M",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/oO9PVJdgu4M?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/lgk1ptAoo8L5sMtVSadkBcnEUqs.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/nu472WKm52n3ZJvZwPPJ6djrI3V.jpg",
-        "synopsis": "Chen Zhen regresa al recinto internacional de China solo para enterarse de la muerte de su amado maestro. Esto se ve agravado por el continuo hostigamiento racista por parte de la población japonesa en el área. A diferencia de sus amigos, lo enfrenta de frente con su dominio de las artes marciales mientras investiga el asesinato de su maestro."
+        "youtubeId": "8bJy0GF2RZ0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/8bJy0GF2RZ0?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/mGkleIuPO2flRyvP8yBcUykSQsp.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/ij9GS6boWQLgTjBrK5ST8OOXao0.jpg",
+        "synopsis": "Cuento sobre la búsqueda de una chica por su hermano menor que está atrapado en el reino místico de un rey de duendes."
       }
     ]
   }
