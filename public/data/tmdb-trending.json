@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:12:08.360Z",
+  "updatedAt": "2027-01-02T12:48:15.925Z",
   "source": "tmdb-github-actions",
   "streamingItems": [
     {
@@ -39,7 +39,7 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/Hrp973JwGD4?autoplay=1&rel=0&playsinline=1",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/zy6sHYOk3o46jZ0h1AVdpHNV9xD.jpg",
-      "synopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
+      "synopsis": "El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry Potter un mundo de diversión, amistad y magia. Sin embargo, conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
     },
     {
       "id": "tmdb-movie-1620334",
@@ -61,7 +61,7 @@
       "type": "Película en Streaming",
       "year": "2026",
       "duration": "Solo ficha",
-      "rating": "5.8",
+      "rating": "5.7",
       "genres": [
         "Comedia",
         "Suspenso",
@@ -133,7 +133,7 @@
       "type": "Serie en Streaming",
       "year": "1971",
       "duration": "Tráiler HD",
-      "rating": "6.4",
+      "rating": "6.5",
       "genres": [
         "Acción y Aventura",
         "Sci-Fi & Fantasía",
@@ -147,9 +147,9 @@
       "synopsis": "Una de las series japonesas más populares del género Tokusatsu. Se trata de un guerrero biónico con aspecto de langosta, que combate el mal a bordo de su motocicleta Cyclone. El mundo está plagado de agentes de Shocker, una organización terrorista cuyo plan es la dominación del mundo. Shocker secuestra a sus víctimas y las transforma en mutantes y les lava el cerebro. Sin embargo, una de sus víctimas es rescatada, su nombre es Takeshi Hongo y es quien asume la identidad de Kamen Rider Ichigo. Más tarde, Shocker secuestraría a Hayato Ichimonji para transformarlo en un cyborg y derrotar a Kamen Rider Ichigo, pero éste lo rescata, e Ichimonji se convierte en su compañero Kamen Rider Nigo."
     },
     {
-      "id": "tmdb-movie-771",
-      "title": "Mi pobre angelito",
-      "mediaType": "movie",
+      "id": "tmdb-tv-107113",
+      "title": "Solo Asesinatos en el Edificio",
+      "mediaType": "tv",
       "section": "streaming",
       "platformId": "disney",
       "platformName": "Disney+",
@@ -160,77 +160,24 @@
           "catalogPlatformId": "disney",
           "accentColor": "#06B6D4",
           "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-        },
-        {
-          "providerId": 339,
-          "name": "MovistarTV",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-        }
-      ],
-      "badge": "PELÍCULA TOP EN CO",
-      "type": "Película en Streaming",
-      "year": "1990",
-      "duration": "Tráiler HD",
-      "rating": "7.5",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "dzdpqRGA1qc",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/dzdpqRGA1qc?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/aVvL0pdGjX5RRfEvKTmw4Qy9aHm.jpg",
-      "synopsis": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de su vecindario."
-    },
-    {
-      "id": "tmdb-tv-2734",
-      "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
-      "mediaType": "tv",
-      "section": "streaming",
-      "platformId": "netflix",
-      "platformName": "Netflix",
-      "coFlatrateProviders": [
-        {
-          "providerId": 8,
-          "name": "Netflix",
-          "catalogPlatformId": "netflix",
-          "accentColor": "#E50914",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-        },
-        {
-          "providerId": 119,
-          "name": "Prime Video",
-          "catalogPlatformId": "prime",
-          "accentColor": "#00A8E1",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-        },
-        {
-          "providerId": 339,
-          "name": "MovistarTV",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
         }
       ],
       "badge": "SERIE TOP EN CO",
       "type": "Serie en Streaming",
-      "year": "1999",
+      "year": "2021",
       "duration": "Tráiler HD",
-      "rating": "8.0",
+      "rating": "8.4",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
+        "Comedia",
+        "Misterio",
+        "Crimen"
       ],
-      "accentColor": "#E50914",
-      "youtubeId": "sx4n_tSzGGk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/sx4n_tSzGGk?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/2RW2SQQSaCMGwAk5sfvfOisQV4s.jpg",
-      "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
+      "accentColor": "#06B6D4",
+      "youtubeId": "JRgyBaTulbs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/JRgyBaTulbs?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/26ObrOQzHV9Be2IKZ4uQgWjwnid.jpg",
+      "synopsis": "Tres desconocidos con un interés común por los podcasts de crímenes reales se unen para investigar una muerte en el edificio de apartamentos en el que todos viven en Nueva York."
     },
     {
       "id": "tmdb-movie-969681",
@@ -271,6 +218,45 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
       "synopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
+    },
+    {
+      "id": "tmdb-tv-549",
+      "title": "La Ley y el Orden",
+      "mediaType": "tv",
+      "section": "streaming",
+      "platformId": "prime",
+      "platformName": "Prime Video",
+      "coFlatrateProviders": [
+        {
+          "providerId": 119,
+          "name": "Prime Video",
+          "catalogPlatformId": "prime",
+          "accentColor": "#00A8E1",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
+          "providerId": 1889,
+          "name": "Universal+",
+          "catalogPlatformId": "universal",
+          "accentColor": "#0EA5E9",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
+        }
+      ],
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "1990",
+      "duration": "Tráiler HD",
+      "rating": "7.3",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "accentColor": "#00A8E1",
+      "youtubeId": "RzN8cPlcMTU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RzN8cPlcMTU?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bvy6AowxJp5jGhEMlpwesFFYXBL.jpg",
+      "synopsis": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas."
     },
     {
       "id": "tmdb-tv-79744",
@@ -327,8 +313,8 @@
       "synopsis": "Comenzar de nuevo no es fácil, especialmente para el chico de una pequeña ciudad John Nolan que, después de un incidente que cambia su vida, está persiguiendo su sueño de ser un oficial de policía de Los Ángeles. Como el novato más viejo de la fuerza, se ha encontrado con el escepticismo de algunos de los superiores que lo ven como una crisis ambulante."
     },
     {
-      "id": "tmdb-tv-60572",
-      "title": "Pokémon",
+      "id": "tmdb-tv-2734",
+      "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
       "mediaType": "tv",
       "section": "streaming",
       "platformId": "netflix",
@@ -342,6 +328,13 @@
           "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
         {
+          "providerId": 119,
+          "name": "Prime Video",
+          "catalogPlatformId": "prime",
+          "accentColor": "#00A8E1",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
           "providerId": 339,
           "name": "MovistarTV",
           "catalogPlatformId": null,
@@ -351,53 +344,74 @@
       ],
       "badge": "SERIE TOP EN CO",
       "type": "Serie en Streaming",
-      "year": "1997",
+      "year": "1999",
       "duration": "Tráiler HD",
       "rating": "8.0",
       "genres": [
-        "Animación",
-        "Acción y Aventura",
-        "Sci-Fi & Fantasía"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
       "accentColor": "#E50914",
-      "youtubeId": "kfgfQPA6oPI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/kfgfQPA6oPI?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/w57GROjoeTJktLIlINOMYjMJmnZ.jpg",
-      "synopsis": "La serie narra las aventuras del joven entrenador Pokemon de diez años Ash Ketchum, que decide comenzar su aventura para llegar a convertirse un día en un gran Maestro de Pokemon. Para ello deberá recorrer distintas regiones, capturar cuantos más Pokemon pueda, y conseguir las medallas de gimnasio necesarias y así participar en la Liga Pokemon, ganarla y así estar un paso más cerca de convertirse en Maestro Pokemon. Para ello cuenta con la ayuda de Pikachu, su primer Pokemon, que obtuvo de manos del Profesor Oak. En su recorrido conocerá y hará nuevos amigos, que le acompañarán y ayudarán para conseguir alcanzar su sueño."
+      "youtubeId": "sx4n_tSzGGk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sx4n_tSzGGk?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2RW2SQQSaCMGwAk5sfvfOisQV4s.jpg",
+      "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
     },
     {
-      "id": "tmdb-tv-107113",
-      "title": "Solo Asesinatos en el Edificio",
+      "id": "tmdb-tv-5920",
+      "title": "El mentalista",
       "mediaType": "tv",
       "section": "streaming",
-      "platformId": "disney",
-      "platformName": "Disney+",
+      "platformId": "netflix",
+      "platformName": "Netflix",
       "coFlatrateProviders": [
         {
-          "providerId": 337,
-          "name": "Disney+",
-          "catalogPlatformId": "disney",
-          "accentColor": "#06B6D4",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+        },
+        {
+          "providerId": 119,
+          "name": "Prime Video",
+          "catalogPlatformId": "prime",
+          "accentColor": "#00A8E1",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
+          "providerId": 1899,
+          "name": "MAX (HBO)",
+          "catalogPlatformId": "max",
+          "accentColor": "#3B82F6",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+        },
+        {
+          "providerId": 339,
+          "name": "MovistarTV",
+          "catalogPlatformId": null,
+          "accentColor": "#64748B",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
         }
       ],
       "badge": "SERIE TOP EN CO",
       "type": "Serie en Streaming",
-      "year": "2021",
+      "year": "2008",
       "duration": "Tráiler HD",
       "rating": "8.4",
       "genres": [
-        "Comedia",
-        "Misterio",
-        "Crimen"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "JRgyBaTulbs",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/JRgyBaTulbs?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/26ObrOQzHV9Be2IKZ4uQgWjwnid.jpg",
-      "synopsis": "Tres desconocidos con un interés común por los podcasts de crímenes reales se unen para investigar una muerte en el edificio de apartamentos en el que todos viven en Nueva York."
+      "accentColor": "#E50914",
+      "youtubeId": "GXEocd6WZog",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/GXEocd6WZog?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg",
+      "synopsis": "Patrick Jane es un hombre que trabaja como médium televisivo hasta que sufre un duro golpe cuando su mujer e hija son asesinadas. A partir de entonces, decide usar sus habilidades para ayudar a resolver casos de asesinato, trabajando como detective en el Departamento de Investigación de Crímenes de California. El agente Jane será capaz de ver aquello que los demás no pueden y sus poderes de observación y deducción le darán excelentes resultados."
     }
   ],
   "cinemaItems": [
@@ -422,7 +436,7 @@
       "accentColor": "#14B8A6",
       "youtubeId": "ygcH16d4v2w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ygcH16d4v2w?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
       "synopsis": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado."
     },
@@ -488,7 +502,7 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.4",
+      "rating": "7.3",
       "genres": [
         "Comedia",
         "Drama"
@@ -499,6 +513,30 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/txe65aR0g5JiYnHKPjX3E49M5td.jpg",
       "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desatado lo destruya todo."
+    },
+    {
+      "id": "tmdb-movie-1567605",
+      "title": "Ebenezer: Los fantasmas de Navidad",
+      "mediaType": "movie",
+      "section": "cinema",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "ESTRENO / RECIENTE",
+      "type": "Estreno de Cine",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.4",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ],
+      "accentColor": "#14B8A6",
+      "youtubeId": "IM9WKWE3jXc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/IM9WKWE3jXc?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg",
+      "synopsis": "Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentar su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención."
     },
     {
       "id": "tmdb-movie-1368337",
@@ -526,8 +564,8 @@
       "synopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
     },
     {
-      "id": "tmdb-movie-1567605",
-      "title": "Ebenezer: Los fantasmas de Navidad",
+      "id": "tmdb-movie-1400336",
+      "title": "La nueva Focker",
       "mediaType": "movie",
       "section": "cinema",
       "platformId": null,
@@ -537,17 +575,17 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.4",
+      "rating": "6.7",
       "genres": [
-        "Fantasía",
-        "Comedia"
+        "Comedia",
+        "Romance"
       ],
       "accentColor": "#14B8A6",
-      "youtubeId": "IM9WKWE3jXc",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/IM9WKWE3jXc?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg",
-      "synopsis": "Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentar su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención."
+      "youtubeId": "SUDFrAXT4b8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SUDFrAXT4b8?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rRLgL8QjT864c7BjvXFpcwTWBOI.jpg",
+      "synopsis": "Henry, el hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él."
     },
     {
       "id": "tmdb-movie-1562642",
@@ -561,7 +599,7 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.5",
+      "rating": "7.4",
       "genres": [
         "Acción",
         "Suspenso"
@@ -572,29 +610,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
       "synopsis": "Henry «Fitz» Fitzgerald ha pasado años viviendo discretamente, al margen de la sociedad y ocultando un pasado del que muy pocos saben algo. Sin embargo, cuando una poderosa corporación extranjera llega a su localidad natal con la intención de apoderarse de las tierras de sus vecinos para obtener un beneficio económico descomunal, Fitz se ve obligado a revelar quién es en realidad: un exsoldado de las Fuerzas Especiales y desarrollador de armamento avanzado. Provisto de tecnología experimental, letales habilidades de combate y un inquebrantable código de justicia, Fitz emprende una guerra en solitario contra un enemigo que jamás lo vio venir."
-    },
-    {
-      "id": "tmdb-movie-1421903",
-      "title": "Werwulf",
-      "mediaType": "movie",
-      "section": "cinema",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
-      "badge": "ESTRENO / RECIENTE",
-      "type": "Estreno de Cine",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "7.4",
-      "genres": [
-        "Terror"
-      ],
-      "accentColor": "#14B8A6",
-      "youtubeId": "v7D9ebpUTLw",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/v7D9ebpUTLw?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7EzkEMmXhS0w6F4yxiQjnzKqPxK.jpg",
-      "synopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior."
     }
   ],
   "items": [
@@ -635,7 +650,7 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/Hrp973JwGD4?autoplay=1&rel=0&playsinline=1",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/zy6sHYOk3o46jZ0h1AVdpHNV9xD.jpg",
-      "synopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
+      "synopsis": "El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry Potter un mundo de diversión, amistad y magia. Sin embargo, conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
     },
     {
       "id": "tmdb-movie-1620334",
@@ -657,7 +672,7 @@
       "type": "Película en Streaming",
       "year": "2026",
       "duration": "Solo ficha",
-      "rating": "5.8",
+      "rating": "5.7",
       "genres": [
         "Comedia",
         "Suspenso",
@@ -729,7 +744,7 @@
       "type": "Serie en Streaming",
       "year": "1971",
       "duration": "Tráiler HD",
-      "rating": "6.4",
+      "rating": "6.5",
       "genres": [
         "Acción y Aventura",
         "Sci-Fi & Fantasía",
@@ -743,9 +758,9 @@
       "synopsis": "Una de las series japonesas más populares del género Tokusatsu. Se trata de un guerrero biónico con aspecto de langosta, que combate el mal a bordo de su motocicleta Cyclone. El mundo está plagado de agentes de Shocker, una organización terrorista cuyo plan es la dominación del mundo. Shocker secuestra a sus víctimas y las transforma en mutantes y les lava el cerebro. Sin embargo, una de sus víctimas es rescatada, su nombre es Takeshi Hongo y es quien asume la identidad de Kamen Rider Ichigo. Más tarde, Shocker secuestraría a Hayato Ichimonji para transformarlo en un cyborg y derrotar a Kamen Rider Ichigo, pero éste lo rescata, e Ichimonji se convierte en su compañero Kamen Rider Nigo."
     },
     {
-      "id": "tmdb-movie-771",
-      "title": "Mi pobre angelito",
-      "mediaType": "movie",
+      "id": "tmdb-tv-107113",
+      "title": "Solo Asesinatos en el Edificio",
+      "mediaType": "tv",
       "section": "streaming",
       "platformId": "disney",
       "platformName": "Disney+",
@@ -756,77 +771,24 @@
           "catalogPlatformId": "disney",
           "accentColor": "#06B6D4",
           "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-        },
-        {
-          "providerId": 339,
-          "name": "MovistarTV",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-        }
-      ],
-      "badge": "PELÍCULA TOP EN CO",
-      "type": "Película en Streaming",
-      "year": "1990",
-      "duration": "Tráiler HD",
-      "rating": "7.5",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "dzdpqRGA1qc",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/dzdpqRGA1qc?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/aVvL0pdGjX5RRfEvKTmw4Qy9aHm.jpg",
-      "synopsis": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de su vecindario."
-    },
-    {
-      "id": "tmdb-tv-2734",
-      "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
-      "mediaType": "tv",
-      "section": "streaming",
-      "platformId": "netflix",
-      "platformName": "Netflix",
-      "coFlatrateProviders": [
-        {
-          "providerId": 8,
-          "name": "Netflix",
-          "catalogPlatformId": "netflix",
-          "accentColor": "#E50914",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-        },
-        {
-          "providerId": 119,
-          "name": "Prime Video",
-          "catalogPlatformId": "prime",
-          "accentColor": "#00A8E1",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-        },
-        {
-          "providerId": 339,
-          "name": "MovistarTV",
-          "catalogPlatformId": null,
-          "accentColor": "#64748B",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
         }
       ],
       "badge": "SERIE TOP EN CO",
       "type": "Serie en Streaming",
-      "year": "1999",
+      "year": "2021",
       "duration": "Tráiler HD",
-      "rating": "8.0",
+      "rating": "8.4",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
+        "Comedia",
+        "Misterio",
+        "Crimen"
       ],
-      "accentColor": "#E50914",
-      "youtubeId": "sx4n_tSzGGk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/sx4n_tSzGGk?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/2RW2SQQSaCMGwAk5sfvfOisQV4s.jpg",
-      "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
+      "accentColor": "#06B6D4",
+      "youtubeId": "JRgyBaTulbs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/JRgyBaTulbs?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/26ObrOQzHV9Be2IKZ4uQgWjwnid.jpg",
+      "synopsis": "Tres desconocidos con un interés común por los podcasts de crímenes reales se unen para investigar una muerte en el edificio de apartamentos en el que todos viven en Nueva York."
     },
     {
       "id": "tmdb-movie-969681",
@@ -867,6 +829,45 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
       "synopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
+    },
+    {
+      "id": "tmdb-tv-549",
+      "title": "La Ley y el Orden",
+      "mediaType": "tv",
+      "section": "streaming",
+      "platformId": "prime",
+      "platformName": "Prime Video",
+      "coFlatrateProviders": [
+        {
+          "providerId": 119,
+          "name": "Prime Video",
+          "catalogPlatformId": "prime",
+          "accentColor": "#00A8E1",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
+          "providerId": 1889,
+          "name": "Universal+",
+          "catalogPlatformId": "universal",
+          "accentColor": "#0EA5E9",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
+        }
+      ],
+      "badge": "SERIE TOP EN CO",
+      "type": "Serie en Streaming",
+      "year": "1990",
+      "duration": "Tráiler HD",
+      "rating": "7.3",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "accentColor": "#00A8E1",
+      "youtubeId": "RzN8cPlcMTU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RzN8cPlcMTU?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bvy6AowxJp5jGhEMlpwesFFYXBL.jpg",
+      "synopsis": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas."
     },
     {
       "id": "tmdb-tv-79744",
@@ -923,8 +924,8 @@
       "synopsis": "Comenzar de nuevo no es fácil, especialmente para el chico de una pequeña ciudad John Nolan que, después de un incidente que cambia su vida, está persiguiendo su sueño de ser un oficial de policía de Los Ángeles. Como el novato más viejo de la fuerza, se ha encontrado con el escepticismo de algunos de los superiores que lo ven como una crisis ambulante."
     },
     {
-      "id": "tmdb-tv-60572",
-      "title": "Pokémon",
+      "id": "tmdb-tv-2734",
+      "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
       "mediaType": "tv",
       "section": "streaming",
       "platformId": "netflix",
@@ -938,6 +939,13 @@
           "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
         {
+          "providerId": 119,
+          "name": "Prime Video",
+          "catalogPlatformId": "prime",
+          "accentColor": "#00A8E1",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
           "providerId": 339,
           "name": "MovistarTV",
           "catalogPlatformId": null,
@@ -947,53 +955,74 @@
       ],
       "badge": "SERIE TOP EN CO",
       "type": "Serie en Streaming",
-      "year": "1997",
+      "year": "1999",
       "duration": "Tráiler HD",
       "rating": "8.0",
       "genres": [
-        "Animación",
-        "Acción y Aventura",
-        "Sci-Fi & Fantasía"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
       "accentColor": "#E50914",
-      "youtubeId": "kfgfQPA6oPI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/kfgfQPA6oPI?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/w57GROjoeTJktLIlINOMYjMJmnZ.jpg",
-      "synopsis": "La serie narra las aventuras del joven entrenador Pokemon de diez años Ash Ketchum, que decide comenzar su aventura para llegar a convertirse un día en un gran Maestro de Pokemon. Para ello deberá recorrer distintas regiones, capturar cuantos más Pokemon pueda, y conseguir las medallas de gimnasio necesarias y así participar en la Liga Pokemon, ganarla y así estar un paso más cerca de convertirse en Maestro Pokemon. Para ello cuenta con la ayuda de Pikachu, su primer Pokemon, que obtuvo de manos del Profesor Oak. En su recorrido conocerá y hará nuevos amigos, que le acompañarán y ayudarán para conseguir alcanzar su sueño."
+      "youtubeId": "sx4n_tSzGGk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sx4n_tSzGGk?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2RW2SQQSaCMGwAk5sfvfOisQV4s.jpg",
+      "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
     },
     {
-      "id": "tmdb-tv-107113",
-      "title": "Solo Asesinatos en el Edificio",
+      "id": "tmdb-tv-5920",
+      "title": "El mentalista",
       "mediaType": "tv",
       "section": "streaming",
-      "platformId": "disney",
-      "platformName": "Disney+",
+      "platformId": "netflix",
+      "platformName": "Netflix",
       "coFlatrateProviders": [
         {
-          "providerId": 337,
-          "name": "Disney+",
-          "catalogPlatformId": "disney",
-          "accentColor": "#06B6D4",
-          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+          "providerId": 8,
+          "name": "Netflix",
+          "catalogPlatformId": "netflix",
+          "accentColor": "#E50914",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+        },
+        {
+          "providerId": 119,
+          "name": "Prime Video",
+          "catalogPlatformId": "prime",
+          "accentColor": "#00A8E1",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
+          "providerId": 1899,
+          "name": "MAX (HBO)",
+          "catalogPlatformId": "max",
+          "accentColor": "#3B82F6",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+        },
+        {
+          "providerId": 339,
+          "name": "MovistarTV",
+          "catalogPlatformId": null,
+          "accentColor": "#64748B",
+          "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
         }
       ],
       "badge": "SERIE TOP EN CO",
       "type": "Serie en Streaming",
-      "year": "2021",
+      "year": "2008",
       "duration": "Tráiler HD",
       "rating": "8.4",
       "genres": [
-        "Comedia",
-        "Misterio",
-        "Crimen"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
-      "accentColor": "#06B6D4",
-      "youtubeId": "JRgyBaTulbs",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/JRgyBaTulbs?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/26ObrOQzHV9Be2IKZ4uQgWjwnid.jpg",
-      "synopsis": "Tres desconocidos con un interés común por los podcasts de crímenes reales se unen para investigar una muerte en el edificio de apartamentos en el que todos viven en Nueva York."
+      "accentColor": "#E50914",
+      "youtubeId": "GXEocd6WZog",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/GXEocd6WZog?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg",
+      "synopsis": "Patrick Jane es un hombre que trabaja como médium televisivo hasta que sufre un duro golpe cuando su mujer e hija son asesinadas. A partir de entonces, decide usar sus habilidades para ayudar a resolver casos de asesinato, trabajando como detective en el Departamento de Investigación de Crímenes de California. El agente Jane será capaz de ver aquello que los demás no pueden y sus poderes de observación y deducción le darán excelentes resultados."
     },
     {
       "id": "tmdb-movie-1003596",
@@ -1016,7 +1045,7 @@
       "accentColor": "#14B8A6",
       "youtubeId": "ygcH16d4v2w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/ygcH16d4v2w?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
       "synopsis": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado."
     },
@@ -1082,7 +1111,7 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.4",
+      "rating": "7.3",
       "genres": [
         "Comedia",
         "Drama"
@@ -1093,6 +1122,30 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/txe65aR0g5JiYnHKPjX3E49M5td.jpg",
       "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desatado lo destruya todo."
+    },
+    {
+      "id": "tmdb-movie-1567605",
+      "title": "Ebenezer: Los fantasmas de Navidad",
+      "mediaType": "movie",
+      "section": "cinema",
+      "platformId": null,
+      "platformName": "En cines / Sin streaming CO",
+      "coFlatrateProviders": [],
+      "badge": "ESTRENO / RECIENTE",
+      "type": "Estreno de Cine",
+      "year": "2026",
+      "duration": "Tráiler HD",
+      "rating": "7.4",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ],
+      "accentColor": "#14B8A6",
+      "youtubeId": "IM9WKWE3jXc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/IM9WKWE3jXc?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg",
+      "synopsis": "Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentar su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención."
     },
     {
       "id": "tmdb-movie-1368337",
@@ -1120,8 +1173,8 @@
       "synopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
     },
     {
-      "id": "tmdb-movie-1567605",
-      "title": "Ebenezer: Los fantasmas de Navidad",
+      "id": "tmdb-movie-1400336",
+      "title": "La nueva Focker",
       "mediaType": "movie",
       "section": "cinema",
       "platformId": null,
@@ -1131,17 +1184,17 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.4",
+      "rating": "6.7",
       "genres": [
-        "Fantasía",
-        "Comedia"
+        "Comedia",
+        "Romance"
       ],
       "accentColor": "#14B8A6",
-      "youtubeId": "IM9WKWE3jXc",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/IM9WKWE3jXc?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg",
-      "synopsis": "Una emocionante historia de fantasmas ambientada en el Londres de Dickens, que sigue el viaje sobrenatural de un hombre para enfrentar su pasado, presente y futuro mientras lucha por una segunda oportunidad de redención."
+      "youtubeId": "SUDFrAXT4b8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SUDFrAXT4b8?autoplay=1&rel=0&playsinline=1",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rRLgL8QjT864c7BjvXFpcwTWBOI.jpg",
+      "synopsis": "Henry, el hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él."
     },
     {
       "id": "tmdb-movie-1562642",
@@ -1155,7 +1208,7 @@
       "type": "Estreno de Cine",
       "year": "2026",
       "duration": "Tráiler HD",
-      "rating": "7.5",
+      "rating": "7.4",
       "genres": [
         "Acción",
         "Suspenso"
@@ -1166,29 +1219,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
       "synopsis": "Henry «Fitz» Fitzgerald ha pasado años viviendo discretamente, al margen de la sociedad y ocultando un pasado del que muy pocos saben algo. Sin embargo, cuando una poderosa corporación extranjera llega a su localidad natal con la intención de apoderarse de las tierras de sus vecinos para obtener un beneficio económico descomunal, Fitz se ve obligado a revelar quién es en realidad: un exsoldado de las Fuerzas Especiales y desarrollador de armamento avanzado. Provisto de tecnología experimental, letales habilidades de combate y un inquebrantable código de justicia, Fitz emprende una guerra en solitario contra un enemigo que jamás lo vio venir."
-    },
-    {
-      "id": "tmdb-movie-1421903",
-      "title": "Werwulf",
-      "mediaType": "movie",
-      "section": "cinema",
-      "platformId": null,
-      "platformName": "En cines / Sin streaming CO",
-      "coFlatrateProviders": [],
-      "badge": "ESTRENO / RECIENTE",
-      "type": "Estreno de Cine",
-      "year": "2026",
-      "duration": "Tráiler HD",
-      "rating": "7.4",
-      "genres": [
-        "Terror"
-      ],
-      "accentColor": "#14B8A6",
-      "youtubeId": "v7D9ebpUTLw",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/v7D9ebpUTLw?autoplay=1&rel=0&playsinline=1",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7EzkEMmXhS0w6F4yxiQjnzKqPxK.jpg",
-      "synopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior."
     }
   ],
   "highlightsByPlatform": {
@@ -1213,7 +1243,7 @@
         "type": "Película en Streaming",
         "year": "2026",
         "duration": "Solo ficha",
-        "rating": "5.8",
+        "rating": "5.7",
         "genres": [
           "Comedia",
           "Suspenso",
@@ -1225,53 +1255,6 @@
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/4v4Hbkbqphg2MuLmMrgFaqdfBUk.jpg",
         "synopsis": "Una mujer y la examante de su esposo unen fuerzas para vengarse, pero su caótico plan termina convirtiéndose en un conmovedor viaje hacia la amistad y la autoaceptación."
-      },
-      {
-        "id": "tmdb-tv-2734",
-        "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
-        "mediaType": "tv",
-        "section": "streaming",
-        "platformId": "netflix",
-        "platformName": "Netflix",
-        "coFlatrateProviders": [
-          {
-            "providerId": 8,
-            "name": "Netflix",
-            "catalogPlatformId": "netflix",
-            "accentColor": "#E50914",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "providerId": 119,
-            "name": "Prime Video",
-            "catalogPlatformId": "prime",
-            "accentColor": "#00A8E1",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-          },
-          {
-            "providerId": 339,
-            "name": "MovistarTV",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-          }
-        ],
-        "badge": "TOP EN NETFLIX CO",
-        "type": "Serie en Streaming",
-        "year": "1999",
-        "duration": "Tráiler HD",
-        "rating": "8.0",
-        "genres": [
-          "Crimen",
-          "Drama",
-          "Misterio"
-        ],
-        "accentColor": "#E50914",
-        "youtubeId": "sx4n_tSzGGk",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/sx4n_tSzGGk?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/2RW2SQQSaCMGwAk5sfvfOisQV4s.jpg",
-        "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
       },
       {
         "id": "tmdb-tv-79744",
@@ -1328,6 +1311,107 @@
         "synopsis": "Comenzar de nuevo no es fácil, especialmente para el chico de una pequeña ciudad John Nolan que, después de un incidente que cambia su vida, está persiguiendo su sueño de ser un oficial de policía de Los Ángeles. Como el novato más viejo de la fuerza, se ha encontrado con el escepticismo de algunos de los superiores que lo ven como una crisis ambulante."
       },
       {
+        "id": "tmdb-tv-2734",
+        "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
+        "mediaType": "tv",
+        "section": "streaming",
+        "platformId": "netflix",
+        "platformName": "Netflix",
+        "coFlatrateProviders": [
+          {
+            "providerId": 8,
+            "name": "Netflix",
+            "catalogPlatformId": "netflix",
+            "accentColor": "#E50914",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "providerId": 339,
+            "name": "MovistarTV",
+            "catalogPlatformId": null,
+            "accentColor": "#64748B",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
+          }
+        ],
+        "badge": "TOP EN NETFLIX CO",
+        "type": "Serie en Streaming",
+        "year": "1999",
+        "duration": "Tráiler HD",
+        "rating": "8.0",
+        "genres": [
+          "Crimen",
+          "Drama",
+          "Misterio"
+        ],
+        "accentColor": "#E50914",
+        "youtubeId": "sx4n_tSzGGk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/sx4n_tSzGGk?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/2RW2SQQSaCMGwAk5sfvfOisQV4s.jpg",
+        "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
+      },
+      {
+        "id": "tmdb-tv-5920",
+        "title": "El mentalista",
+        "mediaType": "tv",
+        "section": "streaming",
+        "platformId": "netflix",
+        "platformName": "Netflix",
+        "coFlatrateProviders": [
+          {
+            "providerId": 8,
+            "name": "Netflix",
+            "catalogPlatformId": "netflix",
+            "accentColor": "#E50914",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "providerId": 1899,
+            "name": "MAX (HBO)",
+            "catalogPlatformId": "max",
+            "accentColor": "#3B82F6",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+          },
+          {
+            "providerId": 339,
+            "name": "MovistarTV",
+            "catalogPlatformId": null,
+            "accentColor": "#64748B",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
+          }
+        ],
+        "badge": "TOP EN NETFLIX CO",
+        "type": "Serie en Streaming",
+        "year": "2008",
+        "duration": "Tráiler HD",
+        "rating": "8.4",
+        "genres": [
+          "Crimen",
+          "Drama",
+          "Misterio"
+        ],
+        "accentColor": "#E50914",
+        "youtubeId": "GXEocd6WZog",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/GXEocd6WZog?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg",
+        "synopsis": "Patrick Jane es un hombre que trabaja como médium televisivo hasta que sufre un duro golpe cuando su mujer e hija son asesinadas. A partir de entonces, decide usar sus habilidades para ayudar a resolver casos de asesinato, trabajando como detective en el Departamento de Investigación de Crímenes de California. El agente Jane será capaz de ver aquello que los demás no pueden y sus poderes de observación y deducción le darán excelentes resultados."
+      },
+      {
         "id": "tmdb-tv-60572",
         "title": "Pokémon",
         "mediaType": "tv",
@@ -1366,39 +1450,6 @@
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/w57GROjoeTJktLIlINOMYjMJmnZ.jpg",
         "synopsis": "La serie narra las aventuras del joven entrenador Pokemon de diez años Ash Ketchum, que decide comenzar su aventura para llegar a convertirse un día en un gran Maestro de Pokemon. Para ello deberá recorrer distintas regiones, capturar cuantos más Pokemon pueda, y conseguir las medallas de gimnasio necesarias y así participar en la Liga Pokemon, ganarla y así estar un paso más cerca de convertirse en Maestro Pokemon. Para ello cuenta con la ayuda de Pikachu, su primer Pokemon, que obtuvo de manos del Profesor Oak. En su recorrido conocerá y hará nuevos amigos, que le acompañarán y ayudarán para conseguir alcanzar su sueño."
-      },
-      {
-        "id": "tmdb-tv-15226",
-        "title": "C.I.D",
-        "mediaType": "tv",
-        "section": "streaming",
-        "platformId": "netflix",
-        "platformName": "Netflix",
-        "coFlatrateProviders": [
-          {
-            "providerId": 8,
-            "name": "Netflix",
-            "catalogPlatformId": "netflix",
-            "accentColor": "#E50914",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          }
-        ],
-        "badge": "TOP EN NETFLIX CO",
-        "type": "Serie en Streaming",
-        "year": "1998",
-        "duration": "Tráiler HD",
-        "rating": "5.4",
-        "genres": [
-          "Acción y Aventura",
-          "Crimen",
-          "Drama"
-        ],
-        "accentColor": "#E50914",
-        "youtubeId": "7FzohPmliGs",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/7FzohPmliGs?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
-        "synopsis": "Un equipo de hombres y mujeres comprometidos con la investigación de crímenes lo arriesgará todo para resolver los más oscuros casos de Bombay."
       }
     ],
     "disney": [
@@ -1522,8 +1573,8 @@
         "synopsis": "Un equipo de agentes especiales del Servicio de Investigación Criminal de la Marina de los Estados Unidos, liderados por el agente especial Leroy Jethro Gibbs (Mark Harmon), investiga los crímenes que se cometen dentro del Cuerpo Naval. Entre los casos está la muerte del ayudante del maletín nuclear del presidente, una situación explosiva a bordo de un buque de guerra de la Armada y la muerte de un famoso durante un show de televisión en una base del cuerpo de marines... La serie nació como un spin-off de algunos personajes presentados previamente en la serie \"JAG: Alerta roja\"."
       },
       {
-        "id": "tmdb-tv-456",
-        "title": "Los Simpson",
+        "id": "tmdb-tv-1416",
+        "title": "Anatomía según Grey",
         "mediaType": "tv",
         "section": "streaming",
         "platformId": "disney",
@@ -1539,19 +1590,18 @@
         ],
         "badge": "TOP EN DISNEY+ CO",
         "type": "Serie en Streaming",
-        "year": "1989",
+        "year": "2005",
         "duration": "Tráiler HD",
-        "rating": "8.0",
+        "rating": "8.2",
         "genres": [
-          "Animación",
-          "Comedia"
+          "Drama"
         ],
         "accentColor": "#06B6D4",
-        "youtubeId": "_jgYEYERYFQ",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/_jgYEYERYFQ?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/mpizUstxJmMbgMwc8MDEXQ6kXTP.jpg",
-        "synopsis": "La familia Simpson (Homero, Marge, Bart, Lisa y Maggie), y un reparto virtual de miles, viven aventuras cotidianas en Springfield, una ciudad estadounidense promedio."
+        "youtubeId": "VftMccvBNkE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/VftMccvBNkE?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/zOHJKejyjmfu32PdMlXGZKyy3fq.jpg",
+        "synopsis": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar. Pero no estará sola. Un elenco de compañeros de promoción tendrán que superar la misma prueba. Ahora están en el mundo real, son doctores del hospital. Y en un mundo donde la experiencia en el trabajo puede ser un factor de vida o muerte, todos ellos tendrán que lidiar con los altibajos de sus vidas personales."
       },
       {
         "id": "tmdb-movie-771",
@@ -1590,7 +1640,7 @@
         "embedUrl": "https://www.youtube-nocookie.com/embed/dzdpqRGA1qc?autoplay=1&rel=0&playsinline=1",
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/aVvL0pdGjX5RRfEvKTmw4Qy9aHm.jpg",
-        "synopsis": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de su vecindario."
+        "synopsis": "Kevin McCallister, de ocho años, aprovecha al máximo la situación después de que su familia, sin darse cuenta, lo deja solo en casa durante las vacaciones de Navidad. Hasta qué descubre que unos ladrones intentan entrar en su casa."
       }
     ],
     "max": [
@@ -1631,7 +1681,7 @@
         "embedUrl": "https://www.youtube-nocookie.com/embed/Hrp973JwGD4?autoplay=1&rel=0&playsinline=1",
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/zy6sHYOk3o46jZ0h1AVdpHNV9xD.jpg",
-        "synopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
+        "synopsis": "El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry Potter un mundo de diversión, amistad y magia. Sin embargo, conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
       },
       {
         "id": "tmdb-movie-969681",
@@ -1728,6 +1778,37 @@
         "synopsis": "Patrick Jane es un hombre que trabaja como médium televisivo hasta que sufre un duro golpe cuando su mujer e hija son asesinadas. A partir de entonces, decide usar sus habilidades para ayudar a resolver casos de asesinato, trabajando como detective en el Departamento de Investigación de Crímenes de California. El agente Jane será capaz de ver aquello que los demás no pueden y sus poderes de observación y deducción le darán excelentes resultados."
       },
       {
+        "id": "tmdb-tv-1418",
+        "title": "La Teoría del Big Bang",
+        "mediaType": "tv",
+        "section": "streaming",
+        "platformId": "max",
+        "platformName": "MAX (HBO)",
+        "coFlatrateProviders": [
+          {
+            "providerId": 1899,
+            "name": "MAX (HBO)",
+            "catalogPlatformId": "max",
+            "accentColor": "#3B82F6",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+          }
+        ],
+        "badge": "TOP EN MAX (HBO) CO",
+        "type": "Serie en Streaming",
+        "year": "2007",
+        "duration": "Tráiler HD",
+        "rating": "7.9",
+        "genres": [
+          "Comedia"
+        ],
+        "accentColor": "#3B82F6",
+        "youtubeId": "rCj-Fb1OmXg",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/rCj-Fb1OmXg?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/AmLAe6Hm4AqVaLX1Lsc82YnM4C2.jpg",
+        "synopsis": "Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas."
+      },
+      {
         "id": "tmdb-tv-1622",
         "title": "Supernatural",
         "mediaType": "tv",
@@ -1773,52 +1854,6 @@
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/58Qaj36FZDz54H36LsUI8mGiW9y.jpg",
         "synopsis": "Dos hermanos luchan contra fantasmas, demonios y todas las potestades del mal, después que el cielo y el infierno dejan un caos luego de una serie de eventos apocalípticos, donde monstruos, ángeles y demonios deambulan en el caótico territorio."
-      },
-      {
-        "id": "tmdb-movie-693134",
-        "title": "Duna: Parte dos",
-        "mediaType": "movie",
-        "section": "streaming",
-        "platformId": "max",
-        "platformName": "MAX (HBO)",
-        "coFlatrateProviders": [
-          {
-            "providerId": 1899,
-            "name": "MAX (HBO)",
-            "catalogPlatformId": "max",
-            "accentColor": "#3B82F6",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
-          },
-          {
-            "providerId": 339,
-            "name": "MovistarTV",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
-          },
-          {
-            "providerId": 1889,
-            "name": "Universal+",
-            "catalogPlatformId": "universal",
-            "accentColor": "#0EA5E9",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
-          }
-        ],
-        "badge": "TOP EN MAX (HBO) CO",
-        "type": "Película en Streaming",
-        "year": "2024",
-        "duration": "Tráiler HD",
-        "rating": "8.1",
-        "genres": [
-          "Ciencia Ficción",
-          "Aventura"
-        ],
-        "accentColor": "#3B82F6",
-        "youtubeId": "BUayub_LJJw",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/BUayub_LJJw?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/rd4jQU3OPODqBiMQx6ylEZ3Rxoj.jpg",
-        "synopsis": "Sigue la mítica jornada de Paul Atreides mientras se une con Chani y los Fremen en su camino hacia la venganza contra los conspiradores que destruyeron a su familia. Enfrentado a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por prevenir un terrible futuro que solo él puede prever."
       }
     ],
     "prime": [
@@ -1862,20 +1897,13 @@
         "synopsis": "Billy McBride fue alguna vez un abogado poderoso, ahora acabado y desmejorado, pasa más tiempo en un bar que en la corte. Cuando accede renuentemente a iniciar una demanda por homicidio culposo contra el mayor cliente de la gran firma que ayudó a crear, Billy y su peculiar equipo descubren una importante conspiración mortal, que los enfrenta en un juicio de vida o muerte contra el colosal Goliat."
       },
       {
-        "id": "tmdb-tv-2734",
-        "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
+        "id": "tmdb-tv-549",
+        "title": "La Ley y el Orden",
         "mediaType": "tv",
         "section": "streaming",
         "platformId": "prime",
         "platformName": "Prime Video",
         "coFlatrateProviders": [
-          {
-            "providerId": 8,
-            "name": "Netflix",
-            "catalogPlatformId": "netflix",
-            "accentColor": "#E50914",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
           {
             "providerId": 119,
             "name": "Prime Video",
@@ -1884,29 +1912,28 @@
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
-            "providerId": 339,
-            "name": "MovistarTV",
-            "catalogPlatformId": null,
-            "accentColor": "#64748B",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
+            "providerId": 1889,
+            "name": "Universal+",
+            "catalogPlatformId": "universal",
+            "accentColor": "#0EA5E9",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
           }
         ],
         "badge": "TOP EN PRIME VIDEO CO",
         "type": "Serie en Streaming",
-        "year": "1999",
+        "year": "1990",
         "duration": "Tráiler HD",
-        "rating": "8.0",
+        "rating": "7.3",
         "genres": [
           "Crimen",
-          "Drama",
-          "Misterio"
+          "Drama"
         ],
         "accentColor": "#00A8E1",
-        "youtubeId": "sx4n_tSzGGk",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/sx4n_tSzGGk?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/2RW2SQQSaCMGwAk5sfvfOisQV4s.jpg",
-        "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
+        "youtubeId": "RzN8cPlcMTU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/RzN8cPlcMTU?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/bvy6AowxJp5jGhEMlpwesFFYXBL.jpg",
+        "synopsis": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas."
       },
       {
         "id": "tmdb-tv-79744",
@@ -1963,13 +1990,20 @@
         "synopsis": "Comenzar de nuevo no es fácil, especialmente para el chico de una pequeña ciudad John Nolan que, después de un incidente que cambia su vida, está persiguiendo su sueño de ser un oficial de policía de Los Ángeles. Como el novato más viejo de la fuerza, se ha encontrado con el escepticismo de algunos de los superiores que lo ven como una crisis ambulante."
       },
       {
-        "id": "tmdb-tv-549",
-        "title": "La Ley y el Orden",
+        "id": "tmdb-tv-2734",
+        "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
         "mediaType": "tv",
         "section": "streaming",
         "platformId": "prime",
         "platformName": "Prime Video",
         "coFlatrateProviders": [
+          {
+            "providerId": 8,
+            "name": "Netflix",
+            "catalogPlatformId": "netflix",
+            "accentColor": "#E50914",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
           {
             "providerId": 119,
             "name": "Prime Video",
@@ -1978,28 +2012,29 @@
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
-            "providerId": 1889,
-            "name": "Universal+",
-            "catalogPlatformId": "universal",
-            "accentColor": "#0EA5E9",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
+            "providerId": 339,
+            "name": "MovistarTV",
+            "catalogPlatformId": null,
+            "accentColor": "#64748B",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/9YQ72ILfrdPmu6i7EETd7JYQa0U.png"
           }
         ],
         "badge": "TOP EN PRIME VIDEO CO",
         "type": "Serie en Streaming",
-        "year": "1990",
+        "year": "1999",
         "duration": "Tráiler HD",
-        "rating": "7.3",
+        "rating": "8.0",
         "genres": [
           "Crimen",
-          "Drama"
+          "Drama",
+          "Misterio"
         ],
         "accentColor": "#00A8E1",
-        "youtubeId": "RzN8cPlcMTU",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/RzN8cPlcMTU?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/bvy6AowxJp5jGhEMlpwesFFYXBL.jpg",
-        "synopsis": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas."
+        "youtubeId": "sx4n_tSzGGk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/sx4n_tSzGGk?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/2RW2SQQSaCMGwAk5sfvfOisQV4s.jpg",
+        "synopsis": "Serie surgida a la sombra de \"Law & Order\". Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles."
       },
       {
         "id": "tmdb-movie-671",
@@ -2104,53 +2139,6 @@
         "synopsis": "Un equipo de agentes especiales del Servicio de Investigación Criminal de la Marina de los Estados Unidos, liderados por el agente especial Leroy Jethro Gibbs (Mark Harmon), investiga los crímenes que se cometen dentro del Cuerpo Naval. Entre los casos está la muerte del ayudante del maletín nuclear del presidente, una situación explosiva a bordo de un buque de guerra de la Armada y la muerte de un famoso durante un show de televisión en una base del cuerpo de marines... La serie nació como un spin-off de algunos personajes presentados previamente en la serie \"JAG: Alerta roja\"."
       },
       {
-        "id": "tmdb-tv-4057",
-        "title": "Mentes Criminales",
-        "mediaType": "tv",
-        "section": "streaming",
-        "platformId": "paramount",
-        "platformName": "Paramount+",
-        "coFlatrateProviders": [
-          {
-            "providerId": 337,
-            "name": "Disney+",
-            "catalogPlatformId": "disney",
-            "accentColor": "#06B6D4",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-          },
-          {
-            "providerId": 531,
-            "name": "Paramount+",
-            "catalogPlatformId": "paramount",
-            "accentColor": "#2563EB",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/vwr41qF1boRccLUnglH9c5tO12R.png"
-          },
-          {
-            "providerId": 1853,
-            "name": "Apple TV+",
-            "catalogPlatformId": "appletv",
-            "accentColor": "#A855F7",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
-          }
-        ],
-        "badge": "TOP EN PARAMOUNT+ CO",
-        "type": "Serie en Streaming",
-        "year": "2005",
-        "duration": "Tráiler HD",
-        "rating": "8.3",
-        "genres": [
-          "Crimen",
-          "Drama",
-          "Misterio"
-        ],
-        "accentColor": "#2563EB",
-        "youtubeId": "NTYxiJBbEZk",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/NTYxiJBbEZk?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/3UyUgPfcs7ByA9hxbhWSW98xdpg.jpg",
-        "synopsis": "Narra las investigaciones de un equipo del FBI que estudia el perfil psicológico de los criminales más importantes de los Estados Unidos para poder capturarlos. Los agentes especiales Jason Giseon (Mandy Patinkin) y Aaron Hotchner (Thomas Gibson) dirigen el equipo. Cada agente tiene su especialidad. Elle Greenway (Lola Glaudini) tiene una larga experiencia en delitos sexuales, Derek Morgan (Shemar Moore) es un experto en crímenes de carácter obsesivo. Spencer Reid (Mathew Gray Gubler) es un genio incomprendido, cuya torpeza para las relaciones sociales es tan sobresaliente como su cociente intelectual. Y, finalmente, está Jennifer, la novata."
-      },
-      {
         "id": "tmdb-tv-1405",
         "title": "Dexter",
         "mediaType": "tv",
@@ -2196,6 +2184,53 @@
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/4uHT4OKnaa6o8xcE5EdFuy3GavQ.jpg",
         "synopsis": "Dexter Morgan, un analista de patrones de salpicaduras de sangre de la Policía Metropolitana de Miami, también lleva una vida secreta como asesino en serie, persiguiendo a criminales que han escapado a la justicia."
+      },
+      {
+        "id": "tmdb-tv-4057",
+        "title": "Mentes Criminales",
+        "mediaType": "tv",
+        "section": "streaming",
+        "platformId": "paramount",
+        "platformName": "Paramount+",
+        "coFlatrateProviders": [
+          {
+            "providerId": 337,
+            "name": "Disney+",
+            "catalogPlatformId": "disney",
+            "accentColor": "#06B6D4",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+          },
+          {
+            "providerId": 531,
+            "name": "Paramount+",
+            "catalogPlatformId": "paramount",
+            "accentColor": "#2563EB",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/vwr41qF1boRccLUnglH9c5tO12R.png"
+          },
+          {
+            "providerId": 1853,
+            "name": "Apple TV+",
+            "catalogPlatformId": "appletv",
+            "accentColor": "#A855F7",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
+          }
+        ],
+        "badge": "TOP EN PARAMOUNT+ CO",
+        "type": "Serie en Streaming",
+        "year": "2005",
+        "duration": "Tráiler HD",
+        "rating": "8.3",
+        "genres": [
+          "Crimen",
+          "Drama",
+          "Misterio"
+        ],
+        "accentColor": "#2563EB",
+        "youtubeId": "NTYxiJBbEZk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/NTYxiJBbEZk?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/3UyUgPfcs7ByA9hxbhWSW98xdpg.jpg",
+        "synopsis": "Narra las investigaciones de un equipo del FBI que estudia el perfil psicológico de los criminales más importantes de los Estados Unidos para poder capturarlos. Los agentes especiales Jason Giseon (Mandy Patinkin) y Aaron Hotchner (Thomas Gibson) dirigen el equipo. Cada agente tiene su especialidad. Elle Greenway (Lola Glaudini) tiene una larga experiencia en delitos sexuales, Derek Morgan (Shemar Moore) es un experto en crímenes de carácter obsesivo. Spencer Reid (Mathew Gray Gubler) es un genio incomprendido, cuya torpeza para las relaciones sociales es tan sobresaliente como su cociente intelectual. Y, finalmente, está Jennifer, la novata."
       },
       {
         "id": "tmdb-tv-153312",
@@ -2253,6 +2288,13 @@
         "platformName": "Paramount+",
         "coFlatrateProviders": [
           {
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
             "providerId": 531,
             "name": "Paramount+",
             "catalogPlatformId": "paramount",
@@ -2305,7 +2347,7 @@
         "type": "Serie en Streaming",
         "year": "1971",
         "duration": "Tráiler HD",
-        "rating": "6.4",
+        "rating": "6.5",
         "genres": [
           "Acción y Aventura",
           "Sci-Fi & Fantasía",
@@ -2373,6 +2415,13 @@
         "platformId": "crunchyroll",
         "platformName": "Crunchyroll",
         "coFlatrateProviders": [
+          {
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
           {
             "providerId": 283,
             "name": "Crunchyroll",
@@ -2553,38 +2602,6 @@
         "synopsis": "Esta ingeniosa serie de espionaje sigue a un equipo disfuncional de agentes del MI5, y a su insoportable jefe, el famoso Jackson Lamb, mientras exploran el engañoso mundo del espionaje para defender a Inglaterra de perversos enemigos."
       },
       {
-        "id": "tmdb-tv-97546",
-        "title": "Ted Lasso",
-        "mediaType": "tv",
-        "section": "streaming",
-        "platformId": "appletv",
-        "platformName": "Apple TV+",
-        "coFlatrateProviders": [
-          {
-            "providerId": 350,
-            "name": "Apple TV+",
-            "catalogPlatformId": "appletv",
-            "accentColor": "#A855F7",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
-          }
-        ],
-        "badge": "TOP EN APPLE TV+ CO",
-        "type": "Serie en Streaming",
-        "year": "2020",
-        "duration": "Tráiler HD",
-        "rating": "8.4",
-        "genres": [
-          "Drama",
-          "Comedia"
-        ],
-        "accentColor": "#A855F7",
-        "youtubeId": "7tBKRmdM0g8",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/7tBKRmdM0g8?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/6YUzArR2TElmGMj1HmnnfVlgunL.jpg",
-        "synopsis": "Ted Lasso, un ingenuo entrenador de fútbol americano que decide probar suerte en un club de fútbol inglés aunque no tiene idea de ese deporte. Su inexperiencia despierta recelo y desdén entre jugadores y aficionados. Con un equipo y una ciudad que lo mira con sospecha, ¿Logrará tener éxito?"
-      },
-      {
         "id": "tmdb-tv-125988",
         "title": "Silo",
         "mediaType": "tv",
@@ -2615,6 +2632,38 @@
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/s4yRu8IRcMLbfoUsO4q9Yuci4F0.jpg",
         "synopsis": "En un futuro arruinado y tóxico, existe una comunidad en un enorme silo subterráneo cientos de pisos bajo tierra. Ahí, hombres y mujeres viven en una sociedad llena de reglas que creen que están hechas para protegerlos."
+      },
+      {
+        "id": "tmdb-tv-97546",
+        "title": "Ted Lasso",
+        "mediaType": "tv",
+        "section": "streaming",
+        "platformId": "appletv",
+        "platformName": "Apple TV+",
+        "coFlatrateProviders": [
+          {
+            "providerId": 350,
+            "name": "Apple TV+",
+            "catalogPlatformId": "appletv",
+            "accentColor": "#A855F7",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
+          }
+        ],
+        "badge": "TOP EN APPLE TV+ CO",
+        "type": "Serie en Streaming",
+        "year": "2020",
+        "duration": "Tráiler HD",
+        "rating": "8.4",
+        "genres": [
+          "Drama",
+          "Comedia"
+        ],
+        "accentColor": "#A855F7",
+        "youtubeId": "7tBKRmdM0g8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/7tBKRmdM0g8?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/6YUzArR2TElmGMj1HmnnfVlgunL.jpg",
+        "synopsis": "Ted Lasso, un ingenuo entrenador de fútbol americano que decide probar suerte en un club de fútbol inglés aunque no tiene idea de ese deporte. Su inexperiencia despierta recelo y desdén entre jugadores y aficionados. Con un equipo y una ciudad que lo mira con sospecha, ¿Logrará tener éxito?"
       },
       {
         "id": "tmdb-movie-429617",
@@ -2680,6 +2729,45 @@
     ],
     "universal": [
       {
+        "id": "tmdb-tv-549",
+        "title": "La Ley y el Orden",
+        "mediaType": "tv",
+        "section": "streaming",
+        "platformId": "universal",
+        "platformName": "Universal+",
+        "coFlatrateProviders": [
+          {
+            "providerId": 119,
+            "name": "Prime Video",
+            "catalogPlatformId": "prime",
+            "accentColor": "#00A8E1",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "providerId": 1889,
+            "name": "Universal+",
+            "catalogPlatformId": "universal",
+            "accentColor": "#0EA5E9",
+            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
+          }
+        ],
+        "badge": "TOP EN UNIVERSAL+ CO",
+        "type": "Serie en Streaming",
+        "year": "1990",
+        "duration": "Tráiler HD",
+        "rating": "7.3",
+        "genres": [
+          "Crimen",
+          "Drama"
+        ],
+        "accentColor": "#0EA5E9",
+        "youtubeId": "RzN8cPlcMTU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/RzN8cPlcMTU?autoplay=1&rel=0&playsinline=1",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/bvy6AowxJp5jGhEMlpwesFFYXBL.jpg",
+        "synopsis": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas."
+      },
+      {
         "id": "tmdb-tv-79744",
         "title": "The Rookie",
         "mediaType": "tv",
@@ -2732,45 +2820,6 @@
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
         "posterUrl": "https://image.tmdb.org/t/p/w500/g39Rn6PcZjK2yLzz5Z5oBKSpsZR.jpg",
         "synopsis": "Comenzar de nuevo no es fácil, especialmente para el chico de una pequeña ciudad John Nolan que, después de un incidente que cambia su vida, está persiguiendo su sueño de ser un oficial de policía de Los Ángeles. Como el novato más viejo de la fuerza, se ha encontrado con el escepticismo de algunos de los superiores que lo ven como una crisis ambulante."
-      },
-      {
-        "id": "tmdb-tv-549",
-        "title": "La Ley y el Orden",
-        "mediaType": "tv",
-        "section": "streaming",
-        "platformId": "universal",
-        "platformName": "Universal+",
-        "coFlatrateProviders": [
-          {
-            "providerId": 119,
-            "name": "Prime Video",
-            "catalogPlatformId": "prime",
-            "accentColor": "#00A8E1",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-          },
-          {
-            "providerId": 1889,
-            "name": "Universal+",
-            "catalogPlatformId": "universal",
-            "accentColor": "#0EA5E9",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
-          }
-        ],
-        "badge": "TOP EN UNIVERSAL+ CO",
-        "type": "Serie en Streaming",
-        "year": "1990",
-        "duration": "Tráiler HD",
-        "rating": "7.3",
-        "genres": [
-          "Crimen",
-          "Drama"
-        ],
-        "accentColor": "#0EA5E9",
-        "youtubeId": "RzN8cPlcMTU",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/RzN8cPlcMTU?autoplay=1&rel=0&playsinline=1",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/bvy6AowxJp5jGhEMlpwesFFYXBL.jpg",
-        "synopsis": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas."
       },
       {
         "id": "tmdb-tv-124364",
@@ -3008,13 +3057,6 @@
             "catalogPlatformId": "vix",
             "accentColor": "#F97316",
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/oaXs0EmYVOYYgNoWHjstC5ciysz.png"
-          },
-          {
-            "providerId": 1889,
-            "name": "Universal+",
-            "catalogPlatformId": "universal",
-            "accentColor": "#0EA5E9",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
           }
         ],
         "badge": "TOP EN VIX PREMIUM CO",
@@ -3090,6 +3132,13 @@
         "platformName": "ViX Premium",
         "coFlatrateProviders": [
           {
+            "providerId": 457,
+            "name": "ViX Premium",
+            "catalogPlatformId": "vix",
+            "accentColor": "#F97316",
+            "tmdbLogoUrl": null
+          },
+          {
             "providerId": 119,
             "name": "Prime Video",
             "catalogPlatformId": "prime",
@@ -3116,13 +3165,6 @@
             "catalogPlatformId": null,
             "accentColor": "#64748B",
             "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png"
-          },
-          {
-            "providerId": 1866,
-            "name": "ViX Premium",
-            "catalogPlatformId": "vix",
-            "accentColor": "#F97316",
-            "tmdbLogoUrl": "https://image.tmdb.org/t/p/w92/fjP1h6WJhOK3Te2J6VkXuJEjrs7.png"
           },
           {
             "providerId": 2161,
@@ -3241,7 +3283,7 @@
         "youtubeId": "ym8b4UJDqcw",
         "embedUrl": "https://www.youtube-nocookie.com/embed/ym8b4UJDqcw?autoplay=1&rel=0&playsinline=1",
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg",
-        "posterUrl": "https://image.tmdb.org/t/p/w500/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/zMir2gKPoJj4Qa8H9X6Xmn9cWmr.jpg",
         "synopsis": "El inspector Tom Barnaby investiga crímenes que ocurren en el alejado y rico condado inglés de Midsomer, un lugar aparentemente pintoresco y tranquilo pero que está lleno de excéntricos amorales y clasistas con toda clase de vicios."
       },
       {
